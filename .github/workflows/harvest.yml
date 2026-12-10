@@ -1,4 +1,4 @@
-name: Unified Radar Harvester v2.0 (TG + RSS + Reddit + X + GitHub Trending)
+name: Unified Radar Harvester v2.1 (TG + Underground RSS + PoC/Nuclei + Reddit + X + Major Breaches)
 
 on:
   schedule:
@@ -11,18 +11,18 @@ permissions:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 7
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run Unified Harvester v2.0
+      - name: Run Unified Harvester v2.1
         run: python harvest.py
       - name: Commit radar-harvest.xml
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add radar-harvest.xml
-          git diff --staged --quiet || git commit -m "Update unified radar harvest v2.0"
+          git diff --staged --quiet || git commit -m "Update unified radar harvest v2.1"
           git push
