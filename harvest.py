@@ -1,7 +1,6 @@
 import concurrent.futures
 import html
 import json
-import os
 import re
 import time
 import urllib.parse
@@ -84,8 +83,271 @@ X_RSS_MIRRORS = [
     "https://lightbrd.com/{user}/rss",
 ]
 
+# All 61 curated RSS/Atom feeds scanned concurrently every 30 minutes
+RSS_FEEDS = [
+    {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+        "name": "Google Research",
+        "url": "https://research.google/blog/rss/"
+    },
+    {
+        "name": "Google AI",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
+    },
+    {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+        "name": "Mistral AI News",
+        "url": "https://mistral.ai/news/rss"
+    },
+    {
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/feed/"
+    },
+    {
+        "name": "AWS Machine Learning",
+        "url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+        "name": "Cloudflare AI",
+        "url": "https://blog.cloudflare.com/tag/ai/rss/"
+    },
+    {
+        "name": "Apple Machine Learning Research",
+        "url": "https://machinelearning.apple.com/rss.xml"
+    },
+    {
+        "name": "GitHub AI and ML",
+        "url": "https://github.blog/ai-and-ml/feed/"
+    },
+    {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    },
+    {
+        "name": "Ars Technica AI",
+        "url": "https://arstechnica.com/ai/feed/"
+    },
+    {
+        "name": "WIRED AI",
+        "url": "https://www.wired.com/feed/tag/ai/latest/rss"
+    },
+    {
+        "name": "MIT Technology Review AI",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+    },
+    {
+        "name": "MIT News AI",
+        "url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/feed/"
+    },
+    {
+        "name": "MarkTechPost",
+        "url": "https://www.marktechpost.com/feed/"
+    },
+    {
+        "name": "arXiv Artificial Intelligence",
+        "url": "https://rss.arxiv.org/rss/cs.AI"
+    },
+    {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+        "name": "Simon Willison — LLMs",
+        "url": "https://simonwillison.net/tags/llms.atom"
+    },
+    {
+        "name": "Ahead of AI — Sebastian Raschka",
+        "url": "https://magazine.sebastianraschka.com/feed"
+    },
+    {
+        "name": "Interconnects — AI analysis",
+        "url": "https://www.interconnects.ai/feed"
+    },
+    {
+        "name": "Import AI — Jack Clark",
+        "url": "https://importai.substack.com/feed"
+    },
+    {
+        "name": "Anthropic News (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/anthropic-news.xml"
+    },
+    {
+        "name": "Anthropic Research (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/anthropic-research.xml"
+    },
+    {
+        "name": "Claude News (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/claude-news.xml"
+    },
+    {
+        "name": "Cohere Blog (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/cohere-blog.xml"
+    },
+    {
+        "name": "AISI Blog (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/aisi-blog.xml"
+    },
+    {
+        "name": "Cosine Blog (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/cosine-blog.xml"
+    },
+    {
+        "name": "TLDR AI (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/tldr-ai.xml"
+    },
+    {
+        "name": "SpaceX AI News (AI RSS Feeds)",
+        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/spacex-ai-news.xml"
+    },
+    {
+        "name": "Product Hunt AI",
+        "url": "https://www.producthunt.com/feed?category=artificial-intelligence"
+    },
+    {
+        "name": "The Rundown AI",
+        "url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml"
+    },
+    {
+        "name": "The Hacker News (AI Security)",
+        "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/rss.xml"
+    },
+    {
+        "name": "SecurityWeek (AI Threats)",
+        "url": "https://www.securityweek.com/feed/"
+    },
+    {
+        "name": "Habr InfoSec (RU)",
+        "url": "https://habr.com/ru/rss/hubs/infosecurity/articles/all/"
+    },
+    {
+        "name": "Xakep.ru (RU)",
+        "url": "https://xakep.ru/feed/"
+    },
+    {
+        "name": "Awesome Uncensored AI Models (GitHub)",
+        "url": "https://github.com/Anil-matcha/awesome-uncensored-ai-models/commits.atom"
+    },
+    {
+        "name": "Awesome AI Pentesting (GitHub)",
+        "url": "https://github.com/skyvanguard/awesome-ai-pentesting/commits.atom"
+    },
+    {
+        "name": "Awesome LLM Red Teaming (GitHub)",
+        "url": "https://github.com/user1342/Awesome-LLM-Red-Teaming/commits.atom"
+    },
+    {
+        "name": "Awesome LLM Security Tools (GitHub)",
+        "url": "https://github.com/d1pakda5/awesome-llm-security-tool/commits.atom"
+    },
+    {
+        "name": "Red-Team ArXiv Paper Updates (GitHub)",
+        "url": "https://github.com/chen37058/Red-Team-Arxiv-Paper-Update/commits.atom"
+    },
+    {
+        "name": "DeepDarkCTI Dark Web Sources (GitHub)",
+        "url": "https://github.com/fastfire/deepdarkCTI/commits.atom"
+    },
+    {
+        "name": "Exploit-DB Official RSS",
+        "url": "https://www.exploit-db.com/rss.xml"
+    },
+    {
+        "name": "BleepingComputer Security",
+        "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+        "name": "Packet Storm Exploits",
+        "url": "https://rss.packetstormsecurity.com/files/tags/exploit/"
+    },
+    {
+        "name": "Zero Day Initiative (ZDI)",
+        "url": "https://www.zerodayinitiative.com/rss/published/"
+    },
+    {
+        "name": "OpenNet.ru InfoSec (RU)",
+        "url": "https://www.opennet.ru/opennews/opennews_sec.rss"
+    },
+    {
+        "name": "Qoder Official Announcements",
+        "url": "https://forum.qoder.com/c/announcements/7.rss"
+    },
+    {
+        "name": "Agentic Index Coding Agents",
+        "url": "https://agenticindex.io/feeds/coding-agents.xml"
+    },
+    {
+        "name": "FreeTokens AI Credits (GitHub)",
+        "url": "https://github.com/luongnv89/freetokens/commits.atom"
+    },
+    {
+        "name": "Free AI API Quotas (GitHub)",
+        "url": "https://github.com/alexlifexyz/free-ai-quota/commits.atom"
+    },
+    {
+        "name": "Free LLM API Resources (GitHub)",
+        "url": "https://github.com/raullenchai/free-llm-api-resources/commits.atom"
+    },
+    {
+        "name": "Free AI APIs 100+ (GitHub)",
+        "url": "https://github.com/OuterSpacee/free-ai-apis/commits.atom"
+    },
+    {
+        "name": "Free AI API Credits Dir (GitHub)",
+        "url": "https://github.com/abhiworkspace-atomic/free-ai-api-credits/commits.atom"
+    },
+    {
+        "name": "Awesome Free AI Credits (GitHub)",
+        "url": "https://github.com/aifree-dev/awesome-free-ai-credits/commits.atom"
+    },
+    {
+        "name": "Bootstrapped AI Credits (GitHub)",
+        "url": "https://github.com/aidenixai/bootstrapped-credits/commits.atom"
+    },
+    {
+        "name": "GitHub Black Friday Deals (mRs)",
+        "url": "https://github.com/mRs-/Black-Friday-Deals/commits/master.atom"
+    },
+    {
+        "name": "GitHub Black Friday Deals (Pimjo)",
+        "url": "https://github.com/Pimjo/black-friday-deals/commits/main.atom"
+    }
+]
+
+GITHUB_TRENDING_URLS = [
+    "https://github.com/trending?since=daily",
+    "https://github.com/trending/python?since=daily",
+]
+
 MAX_AGE_HOURS = 36
-MAX_OUTPUT_ITEMS = 110
+VIRAL_WINDOW_HOURS = 18
+MAX_OUTPUT_ITEMS = 150
+
+STOPWORDS = {
+    "the", "and", "for", "with", "from", "that", "this", "have", "your", "into",
+    "about", "more", "new", "now", "how", "why", "what", "will", "just", "over",
+    "free", "open", "source", "model", "models", "tool", "tools", "using", "based",
+    "release", "released", "update", "updated", "launch", "launched", "announcing",
+    "introducing", "today", "first", "latest", "best", "guide", "news", "post",
+    "github", "reddit", "telegram", "http", "https", "www", "com", "org", "net",
+}
 
 
 def http_get(url: str, timeout: int = 12, accept: str = "*/*") -> str:
@@ -98,7 +360,7 @@ def http_get(url: str, timeout: int = 12, accept: str = "*/*") -> str:
         },
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        raw = resp.read(1_500_000)
+        raw = resp.read(1_800_000)
         return raw.decode("utf-8", errors="replace")
 
 
@@ -111,6 +373,20 @@ def parse_compact_count(raw: str) -> int:
     val = float(m.group(1))
     mult = 1_000_000 if m.group(2) == "M" else (1_000 if m.group(2) == "K" else 1)
     return int(val * mult)
+
+
+def parse_any_date(raw: str):
+    s = (raw or "").strip()
+    if not s:
+        return None
+    try:
+        return parsedate_to_datetime(s).astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        return datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(timezone.utc)
+    except Exception:
+        return None
 
 
 def telegram_plain_text(fragment: str) -> str:
@@ -136,6 +412,43 @@ def telegram_plain_text(fragment: str) -> str:
     s = html.unescape(s)
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in s.splitlines()]
     return "\n".join(ln for ln in lines if ln).strip()
+
+
+def extract_telegram_images(block: str) -> list:
+    photo_block = re.sub(
+        r"<(?:a|i)\b[^>]*tgme_widget_message_user_photo[\s\S]*?</(?:a|i)>",
+        "",
+        block,
+        flags=re.I,
+    )
+    images = []
+    seen = set()
+
+    def _add(raw_u: str):
+        u = html.unescape((raw_u or "").strip())
+        if u.startswith(("http://", "https://")) and u not in seen:
+            seen.add(u)
+            images.append(u)
+
+    for pat in (
+        r'tgme_widget_message_(?:photo_wrap|video_thumb|grouped_wrap|document_thumb)[^>]*style=["\'][^"\']*background-image\s*:\s*url\([\'"]?(https?://[^\'"\)\s]+)[\'"]?\)',
+        r'style=["\'][^"\']*background-image\s*:\s*url\([\'"]?(https?://[^\'"\)\s]+)[\'"]?\)[^>]*tgme_widget_message_(?:photo_wrap|video_thumb|grouped_wrap)',
+    ):
+        for m in re.finditer(pat, photo_block, re.I):
+            _add(m.group(1))
+
+    if not images:
+        for pat in (
+            r'<video\b[^>]*poster=["\'](https?://[^"\']+)["\']',
+            r'link_preview_image[^>]*style=["\'][^"\']*background-image\s*:\s*url\([\'"]?(https?://[^\'"\)\s]+)[\'"]?\)',
+            r'background-image\s*:\s*url\([\'"]?(https?://cdn\d*\.telesco\.pe/[^\'"\)\s]+)[\'"]?\)',
+            r'<img\b[^>]*src=["\'](https?://cdn\d*\.telesco\.pe/[^"\']+)["\']',
+        ):
+            m = re.search(pat, photo_block, re.I)
+            if m:
+                _add(m.group(1))
+                break
+    return images[:8]
 
 
 def fetch_telegram_channel(handle: str, cutoff: datetime):
@@ -178,13 +491,8 @@ def fetch_telegram_channel(handle: str, cutoff: datetime):
             continue
 
         t_m = re.search(r'<time\b[^>]*datetime=["\']([^"\']+)["\']', block, re.I)
-        if not t_m:
-            continue
-        try:
-            dt = datetime.fromisoformat(t_m.group(1).replace("Z", "+00:00")).astimezone(timezone.utc)
-        except Exception:
-            continue
-        if dt < cutoff:
+        dt = parse_any_date(t_m.group(1)) if t_m else None
+        if not dt or dt < cutoff:
             continue
 
         v_m = re.search(
@@ -196,21 +504,15 @@ def fetch_telegram_channel(handle: str, cutoff: datetime):
         if views < min_views:
             continue
 
-        photo_block = re.sub(r"<(?:a|i)\b[^>]*tgme_widget_message_user_photo[\s\S]*?</(?:a|i)>", "", block, flags=re.I)
-        img_m = (
-            re.search(r'tgme_widget_message_(?:photo_wrap|video_thumb|grouped_wrap)[^>]*style=["\'][^"\']*background-image\s*:\s*url\([\'"]?(https?://[^\'"\)\s]+)[\'"]?\)', photo_block, re.I)
-            or re.search(r'<video\b[^>]*poster=["\'](https?://[^"\']+)["\']', photo_block, re.I)
-            or re.search(r'background-image\s*:\s*url\([\'"]?(https?://cdn\d*\.telesco\.pe/[^\'"\)\s]+)[\'"]?\)', photo_block, re.I)
-        )
-        image_url = html.unescape(img_m.group(1)) if img_m else ""
-
+        images = extract_telegram_images(block)
         first_line = next((ln.strip() for ln in body.splitlines() if len(ln.strip()) >= 12), body[:140])
         out.append({
             "title": f"[@{handle}] {first_line[:180]}",
             "link": f"https://t.me/{post_id}",
             "description": f"{body[:2200]}\n\nSource: Telegram @{handle} · {views:,} views",
             "pubDate": dt,
-            "image": image_url,
+            "images": images,
+            "source_id": f"tg:{handle.lower()}",
             "score": (500 if is_sec else 0) + min(views, 30000) / 50.0,
         })
     return out[-6:]
@@ -246,12 +548,14 @@ def fetch_reddit_subreddit(sub: str, cutoff: datetime):
         ext_url = (p.get("url_overridden_by_dest") or p.get("url") or "").strip()
         selftext = (p.get("selftext") or "").strip()[:1600]
 
-        image_url = ""
+        images = []
         preview_imgs = ((p.get("preview") or {}).get("images") or [])
         if preview_imgs and isinstance(preview_imgs[0], dict):
-            image_url = ((preview_imgs[0].get("source") or {}).get("url") or "").strip()
+            u = ((preview_imgs[0].get("source") or {}).get("url") or "").strip()
+            if u.startswith(("http://", "https://")):
+                images.append(u)
         elif re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)", ext_url, re.I):
-            image_url = ext_url
+            images.append(ext_url)
 
         desc_parts = [selftext] if selftext else []
         if ext_url and ext_url != permalink:
@@ -263,7 +567,8 @@ def fetch_reddit_subreddit(sub: str, cutoff: datetime):
             "link": ext_url if (ext_url.startswith("http") and "reddit.com" not in ext_url and "redd.it" not in ext_url) else permalink,
             "description": "\n\n".join(desc_parts)[:2200],
             "pubDate": dt,
-            "image": image_url,
+            "images": images,
+            "source_id": f"reddit:{sub.lower()}",
             "score": 250 + min(ups, 5000) / 5.0,
         })
     return out[:6]
@@ -297,20 +602,17 @@ def fetch_x_account(user: str, mirror_tpl: str, cutoff: datetime):
         if not title or title.startswith("RT by ") or title.startswith("R to "):
             continue
         link = (item.findtext("link") or "").strip()
-        # Normalize mirror link back to official x.com URL
         m_status = re.search(r"/([a-zA-Z0-9_]+)/status/(\d+)", link)
         canonical_x = f"https://x.com/{m_status.group(1)}/status/{m_status.group(2)}" if m_status else link
-        pub_raw = (item.findtext("pubDate") or "").strip()
-        try:
-            dt = parsedate_to_datetime(pub_raw).astimezone(timezone.utc)
-        except Exception:
-            continue
-        if dt < cutoff:
+        dt = parse_any_date(item.findtext("pubDate") or "")
+        if not dt or dt < cutoff:
             continue
 
         desc_html = item.findtext("description") or ""
-        img_m = re.search(r'<img\b[^>]*src=["\'](https?://[^"\']+)["\']', desc_html, re.I)
-        image_url = html.unescape(img_m.group(1)) if img_m else ""
+        images = [
+            html.unescape(m.group(1))
+            for m in re.finditer(r'<img\b[^>]*src=["\'](https?://[^"\']+)["\']', desc_html, re.I)
+        ][:4]
         clean_desc = telegram_plain_text(desc_html)
         if len(clean_desc) < 35:
             continue
@@ -320,51 +622,259 @@ def fetch_x_account(user: str, mirror_tpl: str, cutoff: datetime):
             "link": canonical_x,
             "description": f"{clean_desc[:2000]}\n\nSource: X @{user}",
             "pubDate": dt,
-            "image": image_url,
+            "images": images,
+            "source_id": f"x:{user.lower()}",
             "score": 400.0,
         })
     return out[:4]
 
 
+def fetch_rss_feed(feed: dict, cutoff: datetime):
+    url = feed["url"]
+    name = feed["name"]
+    try:
+        xml_txt = http_get(url, timeout=11, accept="application/rss+xml,application/atom+xml,application/xml,text/xml")
+    except Exception:
+        return []
+
+    blocks = re.findall(r"<item\b[\s\S]*?</item>|<entry\b[\s\S]*?</entry>", xml_txt, re.I)
+    out = []
+    host = urllib.parse.urlparse(url).netloc.lower().removeprefix("www.")
+    for block in blocks[:25]:
+        t_m = re.search(r"<title\b[^>]*>([\s\S]*?)</title>", block, re.I)
+        title = telegram_plain_text(re.sub(r"<!\[CDATA\[|\]\]>", "", t_m.group(1)) if t_m else "").replace("\n", " ").strip()
+        if len(title) < 14:
+            continue
+
+        raw_link = ""
+        l_tag = re.search(r"<link\b([^>]*)/?\s*>", block, re.I)
+        if l_tag and l_tag.group(1):
+            href = re.search(r'\bhref=["\']([^"\']+)["\']', l_tag.group(1), re.I)
+            if href:
+                raw_link = html.unescape(href.group(1)).strip()
+        if not raw_link:
+            l_m = re.search(r"<link\b[^>]*>([\s\S]*?)</link>|<guid\b[^>]*>([\s\S]*?)</guid>", block, re.I)
+            if l_m:
+                raw_link = html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (l_m.group(1) or l_m.group(2) or "")).strip())
+        link = urllib.parse.urljoin(url, raw_link) if raw_link else ""
+        if not link.startswith(("http://", "https://")):
+            continue
+
+        dt = None
+        for tag in ("pubDate", "published", "updated", "dc:date", "date"):
+            dm = re.search(rf"<{tag}\b[^>]*>([\s\S]*?)</{tag}>", block, re.I)
+            if dm:
+                dt = parse_any_date(re.sub(r"<!\[CDATA\[|\]\]>", "", dm.group(1)))
+                if dt:
+                    break
+        if not dt or dt < cutoff:
+            continue
+
+        summary = ""
+        for tag in ("content:encoded", "description", "summary", "content"):
+            sm = re.search(rf"<{tag}\b[^>]*>([\s\S]*?)</{tag}>", block, re.I)
+            if sm:
+                summary = telegram_plain_text(re.sub(r"<!\[CDATA\[|\]\]>", "", sm.group(1)))
+                if len(summary) >= 20:
+                    break
+
+        images = []
+        for pat in (
+            r'<media:content\b[^>]*\burl=["\'](https?://[^"\']+)["\']',
+            r'<media:thumbnail\b[^>]*\burl=["\'](https?://[^"\']+)["\']',
+            r'<enclosure\b[^>]*\btype=["\']image/[^"\']+["\'][^>]*\burl=["\'](https?://[^"\']+)["\']',
+            r'<img\b[^>]*\bsrc=["\'](https?://[^"\']+)["\']',
+        ):
+            for im in re.finditer(pat, block, re.I):
+                u = html.unescape(im.group(1)).strip()
+                if u.startswith(("http://", "https://")) and u not in images:
+                    images.append(u)
+                if len(images) >= 4:
+                    break
+            if images:
+                break
+
+        out.append({
+            "title": f"[{name}] {title[:190]}",
+            "link": link,
+            "description": f"{summary[:2000]}\n\nSource: {name}" if summary else f"{title}\n\nSource: {name}",
+            "pubDate": dt,
+            "images": images,
+            "source_id": f"rss:{host}",
+            "score": 380.0,
+        })
+        if len(out) >= 4:
+            break
+    return out
+
+
+def fetch_github_trending(now: datetime):
+    out = []
+    seen_repos = set()
+    ai_sec_re = re.compile(
+        r"\b(ai|llm|gpt|claude|gemini|deepseek|qwen|agent|mcp|rag|ollama|vllm|comfyui|flux|diffusion|"
+        r"security|exploit|pentest|cve|vulnerability|red[- ]?team|scanner|osint|reverse|malware|jailbreak|uncensored)\b",
+        re.I,
+    )
+    for url in GITHUB_TRENDING_URLS:
+        try:
+            page = http_get(url, timeout=12, accept="text/html")
+        except Exception:
+            continue
+        articles = re.findall(r'<article\b[^>]*class=["\'][^"\']*Box-row[^"\']*["\'][^>]*>[\s\S]*?</article>', page, re.I)
+        for art in articles[:18]:
+            rm = re.search(r'<h2\b[^>]*>[\s\S]*?href=["\']/([^/"\']+/[^/"\']+)["\']', art, re.I)
+            if not rm:
+                continue
+            full_name = rm.group(1).strip()
+            if full_name.lower() in seen_repos:
+                continue
+            pm = re.search(r"<p\b[^>]*>([\s\S]*?)</p>", art, re.I)
+            desc = telegram_plain_text(pm.group(1)) if pm else ""
+            if not ai_sec_re.search(f"{full_name} {desc}"):
+                continue
+            today_m = re.search(r"([\d,]+)\s+stars\s+today", art, re.I)
+            stars_today = parse_compact_count(today_m.group(1)) if today_m else 0
+            if stars_today < 40:
+                continue
+            seen_repos.add(full_name.lower())
+            repo_url = f"https://github.com/{full_name}"
+            out.append({
+                "title": f"[GitHub Trending] {full_name} (+{stars_today} stars today)",
+                "link": repo_url,
+                "description": f"{desc}\n\nGitHub Trending Daily: {full_name} (+{stars_today} stars today)\n{repo_url}",
+                "pubDate": now,
+                "images": [f"https://opengraph.githubassets.com/1/{full_name}"],
+                "source_id": "gh:trending",
+                "score": 450.0 + min(stars_today, 2000) / 4.0,
+            })
+    return out[:10]
+
+
+def extract_story_keys(item: dict):
+    text = f"{item.get('title', '')} {item.get('description', '')[:500]}"
+    cves = {c.upper() for c in re.findall(r"\bCVE-\d{4}-\d{4,7}\b", text, re.I)}
+    gh_repos = {
+        f"{m.group(1).lower()}/{m.group(2).removesuffix('.git').lower()}"
+        for m in re.finditer(r"https?://(?:www\.)?github\.com/([a-zA-Z0-9_.-]+)/([a-zA-Z0-9_.-]+)", f"{item.get('link', '')} {text}", re.I)
+        if m.group(1).lower() not in ("topics", "trending", "search", "explore", "orgs", "users")
+    }
+    clean_title = re.sub(r"^\[[^\]]+\]\s*", "", item.get("title", "")).lower()
+    tokens = {
+        t for t in re.findall(r"[a-z][a-z0-9_.-]{2,}", clean_title)
+        if t not in STOPWORDS and not t.isdigit()
+    }
+    return cves, gh_repos, tokens
+
+
+def detect_viral_surges(items: list, now: datetime) -> int:
+    """Cluster recent stories across independent sources and flag items corroborated in >= 3 sources."""
+    viral_cutoff = now - timedelta(hours=VIRAL_WINDOW_HOURS)
+    recent_indices = [idx for idx, it in enumerate(items) if it["pubDate"] >= viral_cutoff]
+    meta = [extract_story_keys(items[idx]) for idx in recent_indices]
+
+    cve_sources = {}
+    gh_sources = {}
+    for pos, idx in enumerate(recent_indices):
+        src = items[idx].get("source_id", f"idx:{idx}")
+        cves, gh_repos, _ = meta[pos]
+        for c in cves:
+            cve_sources.setdefault(c, set()).add(src)
+        for r in gh_repos:
+            gh_sources.setdefault(r, set()).add(src)
+
+    viral_flagged = 0
+    for pos, idx in enumerate(recent_indices):
+        cves, gh_repos, tokens = meta[pos]
+        matched_sources = {items[idx].get("source_id", f"idx:{idx}")}
+        for c in cves:
+            matched_sources |= cve_sources.get(c, set())
+        for r in gh_repos:
+            matched_sources |= gh_sources.get(r, set())
+
+        if len(tokens) >= 3:
+            for pos2, idx2 in enumerate(recent_indices):
+                if pos == pos2:
+                    continue
+                src2 = items[idx2].get("source_id", f"idx:{idx2}")
+                if src2 in matched_sources:
+                    continue
+                _, _, tokens2 = meta[pos2]
+                if len(tokens2) < 3:
+                    continue
+                inter = len(tokens & tokens2)
+                if inter >= 2:
+                    union = len(tokens | tokens2)
+                    if union and (inter / union) >= 0.42:
+                        matched_sources.add(src2)
+
+        count = len(matched_sources)
+        if count >= 3:
+            items[idx]["viral_sources"] = count
+            items[idx]["score"] = float(items[idx].get("score", 0)) + 1500.0 + (count * 250.0)
+            viral_flagged += 1
+    return viral_flagged
+
+
 def main():
     started = time.time()
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     collected = {}
 
-    # 1. Parallel Telegram harvest (all 77 channels!)
+    def _add_items(batch):
+        added = 0
+        for it in batch or []:
+            link = it["link"]
+            if link not in collected or float(it.get("score", 0)) > float(collected[link].get("score", 0)):
+                collected[link] = it
+                added += 1
+        return added
+
+    # 1. Parallel Telegram harvest (all 77 channels with multi-photo album support!)
     tg_count = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
         futs = [pool.submit(fetch_telegram_channel, ch, cutoff) for ch in TELEGRAM_CHANNELS]
         for f in concurrent.futures.as_completed(futs):
-            for it in f.result() or []:
-                collected[it["link"]] = it
-                tg_count += 1
+            tg_count += _add_items(f.result())
 
-    # 2. Parallel Reddit harvest (all 9 subreddits!)
+    # 2. Parallel RSS/Atom harvest (all 61 curated feeds!)
+    rss_count = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+        futs = [pool.submit(fetch_rss_feed, feed, cutoff) for feed in RSS_FEEDS]
+        for f in concurrent.futures.as_completed(futs):
+            rss_count += _add_items(f.result())
+
+    # 3. Parallel Reddit harvest (all 9 subreddits!)
     rd_count = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         futs = [pool.submit(fetch_reddit_subreddit, sub, cutoff) for sub in REDDIT_SUBREDDITS]
         for f in concurrent.futures.as_completed(futs):
-            for it in f.result() or []:
-                collected[it["link"]] = it
-                rd_count += 1
+            rd_count += _add_items(f.result())
 
-    # 3. Free X (Twitter) harvest via active public RSS mirror
+    # 4. Free X (Twitter) harvest via active public RSS mirror
     x_count = 0
     mirror = pick_working_x_mirror()
     if mirror:
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
             futs = [pool.submit(fetch_x_account, u, mirror, cutoff) for u in X_ACCOUNTS]
             for f in concurrent.futures.as_completed(futs):
-                for it in f.result() or []:
-                    collected[it["link"]] = it
-                    x_count += 1
+                x_count += _add_items(f.result())
 
-    # Sort by recency + priority score and write unified RSS 2.0 XML
-    now = datetime.now(timezone.utc)
+    # 5. GitHub Trending Daily
+    gh_count = _add_items(fetch_github_trending(now))
+
+    # 6. Viral Surge Detection across independent sources
+    all_items = list(collected.values())
+    viral_count = detect_viral_surges(all_items, now)
+
+    # Sort by viral surge + recency + source score
     items = sorted(
-        collected.values(),
-        key=lambda x: (x["pubDate"].timestamp() / 1800.0) + (x.get("score", 0) / 250.0),
+        all_items,
+        key=lambda x: (
+            1 if int(x.get("viral_sources", 0)) >= 3 else 0,
+            (x["pubDate"].timestamp() / 1800.0) + (float(x.get("score", 0)) / 250.0),
+        ),
         reverse=True,
     )[:MAX_OUTPUT_ITEMS]
 
@@ -373,20 +883,24 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.0</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
-        "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 9 Reddit communities, and top X AI/Security accounts</description>",
+        "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 61 RSS feeds, 9 Reddit communities, 16 X accounts, and GitHub Trending with Viral Surge Detection</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
     ]
     for it in items:
+        v_cnt = int(it.get("viral_sources", 0))
+        title_out = f"[VIRAL x{v_cnt}] {it['title']}" if v_cnt >= 3 else it["title"]
         lines.append("    <item>")
-        lines.append(f"      <title>{escape(it['title'])}</title>")
+        lines.append(f"      <title>{escape(title_out)}</title>")
         lines.append(f"      <link>{escape(it['link'])}</link>")
         lines.append(f'      <guid isPermaLink="true">{escape(it["link"])}</guid>')
         lines.append(f"      <pubDate>{escape(format_datetime(it['pubDate']))}</pubDate>")
+        if v_cnt >= 3:
+            lines.append(f"      <category>VIRAL:{v_cnt}</category>")
         lines.append(f"      <description>{escape(it['description'])}</description>")
-        if it.get("image"):
-            lines.append(f'      <media:content url="{escape(it["image"])}" medium="image" />')
+        for img_url in (it.get("images") or [])[:8]:
+            lines.append(f'      <media:content url="{escape(img_url)}" medium="image" />')
         lines.append("    </item>")
     lines.append("  </channel>")
     lines.append("</rss>")
@@ -396,7 +910,8 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest complete in {elapsed:.1f}s -> TG={tg_count}, Reddit={rd_count}, X={x_count}, "
+        f"Harvest v2.0 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, "
+        f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, ViralSurges={viral_count}, "
         f"saved {len(items)} items to radar-harvest.xml"
     )
 
