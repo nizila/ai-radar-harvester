@@ -1,10 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>Unified AI &amp; Security Radar Harvester</title>
+    <title>Unified AI &amp; Security Radar Harvester v2.0</title>
     <link>https://github.com/nizila/ai-radar-harvester</link>
-    <description>Concurrent 30-minute harvest of 77 Telegram channels, 9 Reddit communities, and top X AI/Security accounts</description>
-    <lastBuildDate>Thu, 10 Dec 2026 18:51:34 +0000</lastBuildDate>
+    <description>Concurrent 30-minute harvest of 77 Telegram channels, 61 RSS feeds, 9 Reddit communities, 16 X accounts, and GitHub Trending with Viral Surge Detection</description>
+    <lastBuildDate>Thu, 10 Dec 2026 19:25:24 +0000</lastBuildDate>
+    <item>
+      <title>[GitHub Trending] hindsightai/hindsight (+2236 stars today)</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <guid isPermaLink="true">https://github.com/hindsightai/hindsight</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>Hindsight: Agent Memory That Learns
+
+GitHub Trending Daily: hindsightai/hindsight (+2236 stars today)
+https://github.com/hindsightai/hindsight</description>
+      <media:content url="https://opengraph.githubassets.com/1/hindsightai/hindsight" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] XiaomingX/ai-money-maker-handbook (+1193 stars today)</title>
+      <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
+      <guid isPermaLink="true">https://github.com/XiaomingX/ai-money-maker-handbook</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
+
+GitHub Trending Daily: XiaomingX/ai-money-maker-handbook (+1193 stars today)
+https://github.com/XiaomingX/ai-money-maker-handbook</description>
+      <media:content url="https://opengraph.githubassets.com/1/XiaomingX/ai-money-maker-handbook" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] PurpleDoubleD/locally-uncensored (+1094 stars today)</title>
+      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
+      <guid isPermaLink="true">https://github.com/PurpleDoubleD/locally-uncensored</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+
+GitHub Trending Daily: PurpleDoubleD/locally-uncensored (+1094 stars today)
+https://github.com/PurpleDoubleD/locally-uncensored</description>
+      <media:content url="https://opengraph.githubassets.com/1/PurpleDoubleD/locally-uncensored" medium="image" />
+    </item>
     <item>
       <title>[@exploitex] Девушкам не могут угодить даже нейросети.</title>
       <link>https://t.me/exploitex/38518</link>
@@ -13,8 +46,282 @@
       <description>Девушкам не могут угодить даже нейросети.
 @exploitex
 
-Source: Telegram @exploitex · 14,100 views</description>
+Source: Telegram @exploitex · 27,900 views</description>
       <media:content url="https://cdn4.telesco.pe/file/nPCU_l2VjaUhAocL-B2aW_w0uXCiAtXaXYVleH6Q-viWqsGySAhgyOWXoHbRfyJzOhI8h5pLWo5BrJ0W-lIXeiVSTafuXbO1ZPwpz44oGgilPDSTqnb-UCD2u62yo3PVgNnpWMOIeO7fdpsp_ZQXXWEV1Sf2lsZo9MbkPm4WIigiHPTAt6vdVf5MEeEnFGGpUcu2OgniCoZxHlkcga5S-xluv2KsDgMK9v4qsmVO82qqwzsQgneGKFAgbCPOYwjIiplLP5VO5C5N8tMiztI1BEPTi51j5IwOECRrzXOjm0pSYjjdRS-Pexlze_WQLMTjF8TW_P6MPEtMZG5T4P7N4A.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] langbot-app/LangBot (+845 stars today)</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+
+GitHub Trending Daily: langbot-app/LangBot (+845 stars today)
+https://github.com/langbot-app/LangBot</description>
+      <media:content url="https://opengraph.githubassets.com/1/langbot-app/LangBot" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] mksglu/context-mode (+438 stars today)</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+
+GitHub Trending Daily: mksglu/context-mode (+438 stars today)
+https://github.com/mksglu/context-mode</description>
+      <media:content url="https://opengraph.githubassets.com/1/mksglu/context-mode" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] NousResearch/hermes-agent (+376 stars today)</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>The agent that grows with you
+
+GitHub Trending Daily: NousResearch/hermes-agent (+376 stars today)
+https://github.com/NousResearch/hermes-agent</description>
+      <media:content url="https://opengraph.githubassets.com/1/NousResearch/hermes-agent" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] koala73/worldmonitor (+357 stars today)</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid isPermaLink="true">https://github.com/koala73/worldmonitor</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+
+GitHub Trending Daily: koala73/worldmonitor (+357 stars today)
+https://github.com/koala73/worldmonitor</description>
+      <media:content url="https://opengraph.githubassets.com/1/koala73/worldmonitor" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] MiniMax-AI/minimax-code (+200 stars today)</title>
+      <link>https://github.com/MiniMax-AI/minimax-code</link>
+      <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+
+GitHub Trending Daily: MiniMax-AI/minimax-code (+200 stars today)
+https://github.com/MiniMax-AI/minimax-code</description>
+      <media:content url="https://opengraph.githubassets.com/1/MiniMax-AI/minimax-code" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] jamiepine/voicebox (+192 stars today)</title>
+      <link>https://github.com/jamiepine/voicebox</link>
+      <guid isPermaLink="true">https://github.com/jamiepine/voicebox</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>The open-source AI voice studio. Clone, dictate, create.
+
+GitHub Trending Daily: jamiepine/voicebox (+192 stars today)
+https://github.com/jamiepine/voicebox</description>
+      <media:content url="https://opengraph.githubassets.com/1/jamiepine/voicebox" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] google/artemis (+119 stars today)</title>
+      <link>https://github.com/google/artemis</link>
+      <guid isPermaLink="true">https://github.com/google/artemis</guid>
+      <pubDate>Thu, 10 Dec 2026 19:25:24 +0000</pubDate>
+      <description>ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.
+
+GitHub Trending Daily: google/artemis (+119 stars today)
+https://github.com/google/artemis</description>
+      <media:content url="https://opengraph.githubassets.com/1/google/artemis" medium="image" />
+    </item>
+    <item>
+      <title>[Hugging Face Blog] The Open Data Behind Nemotron Models</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+      <description>The Open Data Behind Nemotron Models
+
+Source: Hugging Face Blog</description>
+    </item>
+    <item>
+      <title>[AWS Machine Learning] Track agent failures with continuous insights in Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:11:01 +0000</pubDate>
+      <description>&lt;p&gt;Teams that run AI agents in production evaluate sessions every day. They want to know which types of failure their agent has and how often each one occurs. They want to know whether a change to a prompt, a tool, or a model created a failure type more often or less. They also want to know when a new failure type appears and when an old one stops occurring.&lt;/p&gt;
+&lt;p&gt;Batch insights help you understand what went wrong in a set of sessions, but they make it difficult to track the same problem over time. Each batch is analyzed independently: failures are detected, similar issues are grouped into named insights, and root causes are identified. Because insights are created separately for each batch, their names, IDs, and groupings can change between runs. For example, the same recurring problem “Hotel Inventory Partner Timeout” might appear under different names (Figure 1, Batch insights). This means you need to manually match insights across batches to understand whether an issue is recurring, improving, or getting worse.&lt;/p&gt;
+&lt;p&gt;Today we are announcing continuous insights, a new capability in &lt;a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore&lt;/a&gt; optimization.&lt;/p&gt;
+&lt;p&gt;Continuous insights helps you track recurring problems over time (Figure 1, Continuous insights). Starting with your initial evaluated sessions, it creates a set of insights and updates them as new sessions arrive. New failures from upcoming sessions are added to the matching existing insights. When enough similar failures fall outside the existing insights, they form a new one (Figure 2). Each insight keeps a consistent name and ID. You can track how often a problem occurs across releases, spot emerging issues, and see whether a fix reduces the problem you intended to address.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;“Our clients in regulated industries need AI agents they can trust with sensitive work. Amazon Bedrock AgentCore Continuous Insights turns individual fail
+
+Source: AWS Machine Learning</description>
+    </item>
+    <item>
+      <title>[The Decoder] UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation</title>
+      <link>https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/</link>
+      <guid isPermaLink="true">https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:01:31 +0000</pubDate>
+      <description>Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright.
+The article UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation (https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/) appeared first on The Decoder (https://the-decoder.com).
+
+Source: The Decoder</description>
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png" medium="image" />
+    </item>
+    <item>
+      <title>[AWS Machine Learning] Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:52:09 +0000</pubDate>
+      <description>&lt;p&gt;Teams building and deploying AI models need to find, reuse, and govern the assets behind those models. Those assets are scattered across services. Tables live in the data lake, features in a feature store, models in a registry, evaluation results in notebooks, and the business context that explains them in team wikis and people’s heads. Data scientists can spend days finding data they trust, and teams rebuild features, datasets, and evaluations that another team already created.&lt;/p&gt;
+&lt;p&gt;The same fragmentation slows governance. Risk and compliance reviewers need to know which data trained a model, how it was evaluated, who approved it, and which model version made a prediction. Without an end-to-end record that connects source data to features, models, evaluations, and endpoints, teams piece those answers together from several systems. Each review turns into manual detective work, and teams can’t readily demonstrate compliance when auditors ask. From data preparation through experimentation, evaluation, and deployment, data scientists and machine learning (ML) engineers need one place to see what already exists. They also need to know whether it fits their use case and how it was built.&lt;/p&gt;
+&lt;p&gt;Today, we’re announcing that Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Once &lt;a href="https://docs.aws.amazon.com/glue/latest/dg/catalog-auto-discovery.html" target="_blank" rel="noopener"&gt;opt-in&lt;/a&gt;, SageMaker AI automatically catalogs your models, feature groups, evaluators, and datasets in Glue Data Catalog, with lineage from source data through training and deployment. In Amazon SageMaker AI Studio, you discover AI assets alongside the cataloged tables they came from, verify how each asset was built, and reuse it for ML and generative AI tasks. When you connect the catalog to AWS Context, data scientists, ML engineers, and their AI agents can search for assets by business meaning and trace any model back to its source data.&lt;/p&gt;
+&lt;h2 id="
+
+Source: AWS Machine Learning</description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Gemini in Chrome can now automatically apply saved AI skills</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+      <description>You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.
+
+Source: TechCrunch AI</description>
+    </item>
+    <item>
+      <title>[The Hacker News (AI Security)] Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</title>
+      <link>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</guid>
+      <pubDate>Thu, 10 Dec 2026 18:44:25 +0000</pubDate>
+      <description>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
+Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
+"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated
+
+Source: The Hacker News (AI Security)</description>
+      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[WIRED AI] Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans</title>
+      <link>https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:38:50 +0000</pubDate>
+      <description>The risks of secret, machine-only language are only getting stronger as AI models get smarter.
+
+Source: WIRED AI</description>
+      <media:content url="https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@denissexy] О, проактивный агент от Claude вышел во всем мире:</title>
+      <link>https://t.me/denissexy/11864</link>
+      <guid isPermaLink="true">https://t.me/denissexy/11864</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:42 +0000</pubDate>
+      <description>О, проактивный агент от Claude вышел во всем мире:
+https://claude.com/resources/articles/claude-duet-waitlist-lifted
+
+Source: Telegram @denissexy · 10,700 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/ceoCIRq6XSMzWuNEvNj9eL2eQEbN4HaoNC5jGKSxKyPxCdHE1TDKeC3rR2wPeWIqYMO4qDme6lnrtPtHiUSDYeKNPnclveDuMcIodg-LNTPandzlTj3DtLVgKVD58r3EBxPsL3AJTOaS6D2gBiqa4OVQe5j9zH16DLmpuNiUXxcWKFEm6XyjNoED1Y84Mru0uN7K9NAPxDJN3zN7LfbLwagfZLgVneIxTlUZYYWg7vIu1_dF0KCsSHVkKd5TGuEHB92WP48FwGf3y9w8DnUCBgShs7ttZ8vhdN5Lt4z4cuq8rbvW-orc8HA_qSTPV9j3EV59JY-vfIfGX1b5CyyXwQ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
+      <link>https://t.me/GithubRedTeam/115574</link>
+      <guid isPermaLink="true">https://t.me/GithubRedTeam/115574</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:20 +0000</pubDate>
+      <description>🚨 GitHub 监控消息提醒
+🚨 发现关键词： #RCE #CVE #POC
+📦 项目名称： NemesIIS-PowerShell (https://github.com/0xSebin/NemesIIS-PowerShell)
+👤 项目作者： 0xSebin (https://github.com/0xSebin)
+🛠 开发语言： PowerShell
+⭐ Star数量： 0 | 🍴 Fork数量： 0
+📅 更新时间： 2026-12-10 17:44:52
+📝 项目描述：
+PowerShell PoC for CVE-2026-142748 (NemesIIS) - pre-auth RCE on IIS/ASP.NET with 55 WinSxS payloads
+🔗 点击访问项目地址 (https://github.com/0xSebin/NemesIIS-PowerShell)
+
+Source: Telegram @GithubRedTeam · 43 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/LIvvPNNG94_RNN3KcSGxcC9pi6PrWR2J7r3ts_KRBxT0X7Qtk4hk76x9sPxTSq9Jfn2aM6uiZM3U0a7AoRBtQwTzqQan9IKfruIUrH0KTKR-ERVdNAznXXEfrTrtr7Wn1zM3lSEVqIzmIu24SGtfc9dLXji_rJoS0wojaobnb6ByAp22As0Bs071f_wzI-5c2TNB6Q8qEUTiJZUxhVghdww6707X2A3w_plNHVNHE3DuIdQzoLQhCCUz8S22dFOEMhIAGHz2Ha51V1XpdKIQtPl7VXXNizO0MldMgOJTcCPMZ26yatItVS3ajoXxkumhKNOizD_O8qW_4jwRp3zE4A.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[The Hacker News (AI Security)] Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</title>
+      <link>https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</guid>
+      <pubDate>Thu, 10 Dec 2026 18:18:28 +0000</pubDate>
+      <description>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
+The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
+"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an
+
+Source: The Hacker News (AI Security)</description>
+      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@lobushkin] Любовь к Родине у каждого своя: для кого-то она связана с людьми, для кого-то – с местами и личными историями. На Всероссийском патриотическом форуме Роспатриотцентра в Национально</title>
+      <link>https://t.me/lobushkin/9258</link>
+      <guid isPermaLink="true">https://t.me/lobushkin/9258</guid>
+      <pubDate>Thu, 10 Dec 2026 19:01:01 +0000</pubDate>
+      <description>Любовь к Родине у каждого своя: для кого-то она связана с людьми, для кого-то – с местами и личными историями. На Всероссийском патриотическом форуме Роспатриотцентра в Национальном центре «Россия» автор канала «Жили-были с Ирэн Рашен» Ирина Губенко рассказала, как найти искренние слова о любви к своей стране и какие истории героев ее интервью особенно запомнились.
+@lobushkin
+
+Source: Telegram @lobushkin · 348 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/dKV6B_XyB2gtlqTq5LAH-ufz6qGgjgAxnt2KTg4h21AG1ewoWN0ACHCvXifHHltCvlh0Gswkswh1qNtZATC4nC1AAyEh1HHeh4CRLR3NOkETqTBBrlFhE4UBz9m-Se79k-4mSTpMACbCNTYNC7-I67zWVRZK_e5BE-SdI3V_hPFRR0gwvpvz6ZsPX4Itex0nwUchg_tVvot9WW-TUDGUbUFAsDG9g1EjJeCTR4VuNYGrg57GJz-o0tAeDuoXJF05isbHKm6bumpkcBw7mLtagzCIcI_mfB9moVD1NfLZivl615mIpA6a9G1oKZjI7ed9_7TC6ZtVriQi3kzGrFUQqQ" medium="image" />
+    </item>
+    <item>
+      <title>[Habr InfoSec (RU)] Японская WHI Holdings отложила IPO на $652 млн из‑за утечки данных</title>
+      <link>https://habr.com/ru/articles/1118614/</link>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1118614/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:12:29 +0000</pubDate>
+      <description>Поставщик ПО WHI Holdings отложил IPO из‑за утечки: злоумышленники получили доступ к данным сотрудников 10 клиентов WHI, включая информацию о зарплатах и ​​результатах оценки эффективности. Запланированная сделка по размещению оценивалась в около $652 млн.
+Читать далее (https://habr.com/ru/articles/1118614/?utm_campaign=1118614&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut)
+
+Source: Habr InfoSec (RU)</description>
+      <media:content url="https://habrastorage.org/extt/73/bc/44/73bc443399e3e4959c3108ec10c8d5b7.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@lobushkin] Т-Банк сегодня вручает премию «Выгода» российским компаниям за эффективность в финтех-медиа</title>
+      <link>https://t.me/lobushkin/9257</link>
+      <guid isPermaLink="true">https://t.me/lobushkin/9257</guid>
+      <pubDate>Thu, 10 Dec 2026 18:55:52 +0000</pubDate>
+      <description>Т-Банк сегодня вручает премию «Выгода» российским компаниям за эффективность в финтех-медиа
+Награды распределили в 18 номинациях. «Самокат» стал лидером по общей сумме выплаченного клиентам кэшбэка, «СберЗдоровье» — по выплатам в акции «Кэшбэк дня». «М.Видео» отметили за развитие витрины «Шопинг» и совместные проекты, Tasty Coffee — за игровые спецпроекты, включая «5 букв».
+Редакция канала «Лобушкин» будет вести трансляцию с этого максимально делового и вполне светского события.
+@lobushkin
+
+Source: Telegram @lobushkin · 451 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/WR5QZk16umHIv9aXzvRvPfRPg_FfZSX6nzlNVWdLRvA7fBrqkKVVyPFcCDt-CiHUBXj5bR9-ZLoYO-jq1Qz-jUcgE49KiVOP0wT4Of_UswJQROBBjCxBklKCzJxpA8zZk6wwtHg4PSdflI-upOzNAmPyRgrn8D4RtbUru1eqMg_Hotyd2BLTBzWs-Wb3gGZKqu8duPtxjEAL4K8JRh-0gzsKQhQ654eo9DFFIPOgWJ3NugdQF0jKJPexStdNtXpcKg2vVSxM0vx1-GtBItwkvsGXefyVSIg_OJXOeGHnBbe0BJaaPry1qsftEEJz_gZ0m2lNCDcSTcdWF9aKZwR0MQ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@gonzo_ML] Популярная нынче тема про переписывание весов модели напрямую, без всякого обучения градиентными методами. В недавней работе, с которой всё началось (https://rikiyat.github.io/blog</title>
+      <link>https://t.me/gonzo_ML/6337</link>
+      <guid isPermaLink="true">https://t.me/gonzo_ML/6337</guid>
+      <pubDate>Thu, 10 Dec 2026 18:54:39 +0000</pubDate>
+      <description>Популярная нынче тема про переписывание весов модели напрямую, без всякого обучения градиентными методами. В недавней работе, с которой всё началось (https://rikiyat.github.io/blog/weight-space-programming/), для работы с весами малой модели использовалась проприетарная GPT-6 Astra. Здесь веса правит такая же модель, как и у самого пациента (Qwen3.5 2B-27B).
+Мне больше всего понравилось это: "У 2B падает 90% кода, а сама модель отрицает наличие у себя весов" . Будь как 2B!
+Language Models Can Rewrite Their Own Weights
+Jiajun Fan, Neil He, Changyi Yang, Andy Mao, Xi Zhu, Chaoran Cheng, Kaiqu Liang, Shuaike Shen, Zetian Li, Ruihan Guo, Ge Liu
+Paper: https://arxiv.org/abs/2611.21885
+Review: https://arxiviq.substack.com/p/language-models-can-rewrite-their
+Code: N/A
+Model: N/A
+Главное: Языковая модель среднего размера способна проверять свои активации и править веса без градиентов. Пока такие патчи в основном убирают обрывы генерации, а не дают новых навыков.
+ЧТО сделали: Авторы собрали среду самопереписывания без градиентов: открытая модель изучает свои веса и активации, пишет патчи на Python и сравнивает их с исходной версией без сильного учителя.
+ЧТО получили: Модель 27B прибавила до 6,6 пункта относительно базовых весов на новых задачах по математике в независимых перезапусках; меньшие версии не справились в одиночных прогонах. Текстовая починка от целой копии вернула повреждённому двойнику 83% точности на изображениях.
+ПОЧЕМУ это важно: Правки сохраняются, легко проверяются и не удорожают инференс. Однако авторы не сравнили метод с настройкой декодирования и случайными правками, не проверили побочное забывание, а сессии всегда начинаются с базовых весов.
+Переписывать свои веса (если вы уверены, что они у вас есть) тут: https://t.me/gonzo_ML_podcasts/4871
+
+Source: Telegram @gonzo_ML · 536 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/bGaaYAriN74lHIWO1gdTtjr3e1o9hXyxxZU8Y0uuQeNjKM_fsms2IP733w6la1wuSpiMqFxglrB7pMslMJJXEGtkQuL2yzkYIEXMLKrcIlgK9zSWysAGVqNxJRomYgTqLI3KkZJeWvhCNRni4IWqlOXoJD3Rdkb9BbL2p0M_LBLGhnZvZUe9bBfqrx9F88ib3S_FWwBFX5SVWSIk4WO9rIEl1VhL_M5AfK-swvSFwClpJlcCqT0dsZXWriHHyZ9JPAvmWSgZB1nT6K9ueNDfqBf_5Qyt3G3g29G5nyvC8MqRyJSeyaiwGokSgigxP5GR1bwDDn79LjC2nubEJheiNg.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@zaihuapd] 🤖 Anthropic 推出主动型代理应用 Claude Duet Anthropic 开启 Claude Duet 研究预览，这款独立应用已上线 iOS、Android 和 claude.ai，先向美国 Pro 与 Max 订阅用户开放，需加入等候名单。它基于 Claude Opus 5.5，每日推送简报，并在后台代为执行任务。 在发送消息、付款、签署文件</title>
+      <link>https://t.me/zaihuapd/45702</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45702</guid>
+      <pubDate>Thu, 10 Dec 2026 18:51:40 +0000</pubDate>
+      <description>🤖 Anthropic 推出主动型代理应用 Claude Duet Anthropic 开启 Claude Duet 研究预览，这款独立应用已上线 iOS、Android 和 claude.ai，先向美国 Pro 与 Max 订阅用户开放，需加入等候名单。它基于 Claude Opus 5.5，每日推送简报，并在后台代为执行任务。 在发送消息、付款、签署文件或删除前，它会先展示即将执行的操作并等待批准；证券交易、账户间转账即便获授权也不允许。 Anthropic 🌸 科技圈· 茶馆 · 投稿
+
+Source: Telegram @zaihuapd · 1,010 views</description>
+      <media:content url="https://cdn1.telesco.pe/file/U6kS_JpRKIPU2AXQtJoRexHNz7JeaUVoMgLy7MvrUJiXPjHCkbKgnSVwGufscxTRtyAnG-HFaUhvEAY6Z4bcrnXUR9v19Ryjng5BgdYlsWw7vZYtwgOkUqrcLeZeb5HNNmjXndgKmpTz3A6W4dFb3cqlmh2gShfvOG_HVLH2E6Iyq599E1B884iYvmWYAZCd5Qgl-hNYs1cS-n0bqGz60mH_oZAuijT5hUWo4BrHIlxvjFgWZGJm0G_g06eIL-9SBF_bBnxLnkR5ce9kMpqPIKGqBkXaqoALCJ-Qy6hsvqrM6GLnjmxwj9QVcwMeJY6Mo1oJdUTJC022N3OHmWJh2A.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[The Hacker News (AI Security)] ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:02 +0000</pubDate>
+      <description>How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.
+There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some
+
+Source: The Hacker News (AI Security)</description>
+      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png" medium="image" />
     </item>
     <item>
       <title>[@lobushkin] На Всероссийском патриотическом форуме Роспатриотцентра в Национальном центре «Россия» пообщались с политологом, руководителем департамента внешних коммуникаций КГ «Полилог» Алекса</title>
@@ -25,8 +332,19 @@ Source: Telegram @exploitex · 14,100 views</description>
 Узнали, кто из гостей подкаста «Наши слоны (https://vk.ru/elephantry)» запомнился ему больше всего, что объединяет людей с разными взглядами на мир и какую роль общие ценности и культурный код играют в формировании образа будущего страны.
 @lobushkin
 
-Source: Telegram @lobushkin · 261 views</description>
+Source: Telegram @lobushkin · 887 views</description>
       <media:content url="https://cdn4.telesco.pe/file/hVJy1M9ovHI-7iEGk26F-3brH1iqJA1hRYJlbpf6wR6NOvi3fdUcGdddhOr3SY6uqny6C9BQXCIiEYNRYOvOVXVnLDEFR6s-KFXvMHma96PiprBAsYJXZkPKw8fRGiZZcONvfiEMJho2FFvMsymm2HIrNE_Kh17-at5tQM1RAKnByubeTZSwyQAuCLtrrMnmDViB-Oem-JKzXBwY2UZE2bvkkE0ewc1l08l3GPt469fe7mnLDBGyrhFCtIy7_Pbq3MpOEXewI3_UfBagTrIQXwPop9mNpinxjXQrlttJR2IVFL5C4k23f2eIfZZjCfjGM4LOCbE3DOMOsBfbsVaMug" medium="image" />
+    </item>
+    <item>
+      <title>[The Hacker News (AI Security)] Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
+      <link>https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</guid>
+      <pubDate>Thu, 10 Dec 2026 17:43:18 +0000</pubDate>
+      <description>Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.
+The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the
+
+Source: The Hacker News (AI Security)</description>
+      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg" medium="image" />
     </item>
     <item>
       <title>[@exploitex] ⚡️ Первый трейлер полнометражного фильма «Как приручить дракона 2» — продолжение заглянет в кинотеатры в июне 2027 года.</title>
@@ -37,20 +355,18 @@ Source: Telegram @lobushkin · 261 views</description>
 Это мы ждем.
 @exploitex
 
-Source: Telegram @exploitex · 43,800 views</description>
+Source: Telegram @exploitex · 51,700 views</description>
       <media:content url="https://cdn4.telesco.pe/file/IDeZHjnrnBlJ9ytWyqCQjTEQsOsr7JmQOPl7GCHeUWUZ940YDOKqjyVWcpEJ7HWNbjcTiw2ATybn4Vi-Y8xRKOTPsooJM1K52Iz5d96f_LF2SFESBAAHn_p1tZhnNOJZaXQze5MEocnRq67-4O3XpQAAS1fl9q6eB_uq957Cg1HWS1jZ9R5-hWoyU_ZEcVzAqe-2C72pnN9aKHHxJjf3Z686wzFUO9oI3Ptk1a1btuCmdSqBC8nWWxXAsbbr9qXZmJZAMUzSSJdUc7XUcg8DRwurd5KnGKeYh4ohvJtDPjau0L-Q5jn1frkCoJrZxLBA2dZ15RjG9q7jdAyqVbhT_g" medium="image" />
     </item>
     <item>
-      <title>[@exploitex] «Рыцарь семи королевств» — вышел первый трейлер второго сезона.</title>
-      <link>https://t.me/exploitex/38516</link>
-      <guid isPermaLink="true">https://t.me/exploitex/38516</guid>
-      <pubDate>Thu, 10 Dec 2026 16:06:52 +0000</pubDate>
-      <description>«Рыцарь семи королевств» — вышел первый трейлер второго сезона.
-Шоу вернется 21 февраля.
-@exploitex
+      <title>[The Verge AI] Cryptography for normies</title>
+      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 17:37:01 +0000</pubDate>
+      <description>Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]
 
-Source: Telegram @exploitex · 45,300 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/rFgldAv_vAp1ULu1jMH7MuMgkNhhGnRYGns4JlSX7FMMz0LZ1fXURMTYOHfniWX_zBseB0ONWlGflYI_g2yvlkLYbx9i8ORBioa0M6MqwYaqwzrBNuyM0-t5LkvMSGBoJ7CEUcAlIZCWyVztiEw28TN34PesNHb_trkkNDDoFnTmGmjwCnzbEW7_ygz5KTJyoeubWiyTDqkosaaIZ67uMHXMi3O12HineMG-uP7kDlPOh2e0G73Anp1eZ33i3TSc6Lb--aAKWO9dqsaT2NkTcooawkxanbipmhRV8mDOgeIixQAiYjUrGM33QJ5_KzdXIsCFZT_2KGGijaINjyCyIQ" medium="image" />
+Source: The Verge AI</description>
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" />
     </item>
     <item>
       <title>[@ai_machinelearning_big_data] 🔥 Google выпустила две новые модели распознавания речи Gemini с поддержкой аудиозаписей до 8 часов</title>
@@ -79,8 +395,31 @@ https://blog.google/innovation-and-ai/models-and-research/gemini-models
 @ai_machinelearning_big_data
 #Gemini #tts
 
-Source: Telegram @ai_machinelearning_big_data · 6,580 views</description>
+Source: Telegram @ai_machinelearning_big_data · 8,350 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Hft3lHxK3lnyTjkyCBlZUT2Y318ToCsLGrKoK1-ecDmGZrIRtzkW6Vty1lQW9oxemtB6uu67G8lsoljwVO69c2iRDfBItQLU1pXNsxMItmPKPKk-1W6jfWZzb4WH2Vr0LwSCKPFHTsmB6TczKYXr3J85eDhYCktQSXxn3tMnGYaXrKZ9NapeKErToH2GqXRIKie5hJWddauzItnNRmlrzlnD4MXZDSieIBChvl6O76uiNTzzO6VQIUc4SZuDEKNlb-IpUKYsOR2cqSj29fQr-vDuz0Uwggwunp9euNvOIG8j3ZgxiZhGRGszMpj7D65SWR765tbkmi-5T-w4Z2fkHA.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/SY2xyHnU5gv9lEyNiZgSmyVb10RvyN15fVX-LCHGhmVr10YAZo_f7d_5w2gLQp2IqvhHCGXjXx3JYdAmVbGnuLFdGrkiZECAEfh_dw33Xe-w40NBRZesoWQIlBM_zGjsc2vf0BQHt7rvQVh2wjY2qWp0tQV7FW9cX64w8zxkN9ah8TznPbwpysezoumeM0VLth2Bfei2spRjUbfIcR4bJjIWmW1djDP21c4wo8d5gRP7Sy3NgyvRo0x7PjnAcxRSETjEbe-YS50PS6-hPZagT1Udr_FbBq7u3JEAVXDRGO7AhM8J6q-K023Xc-i-9fj2IZsWg2Calw4dQAdrQpSYaQ.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/SnHm3dHCEtl4OpEbhcAlR2llZLklU5VDIhP0_jyAUgkzC-kNlnMKR63gNLo2PHn2TA2YQMyyTdkUORTITWHYKHYb-DklEzmYP0DOCU-YgxZo6PgZ4pbP2ur5FdKCoHEq9lI_1cAARaJP3A9QozGSgZHKyJPik8mMqJqFKRfGr3u4V7izRvhbWROjN_zBiMy_-mF1X0nqKX8Lg-jYQahq2T7maR239YHX9611jo3iiCp5Cz03q_jtPfHOIiymMw3bpKAsIZ4FI9VUZqjnrE0GNSCPX99K1ekDKEUp8f_0Yy8fYO2qpoPSgDRAJP9WHhWeEoZJDJOgdr6KcohGDIV12A.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@exploitex] «Рыцарь семи королевств» — вышел первый трейлер второго сезона.</title>
+      <link>https://t.me/exploitex/38516</link>
+      <guid isPermaLink="true">https://t.me/exploitex/38516</guid>
+      <pubDate>Thu, 10 Dec 2026 16:06:52 +0000</pubDate>
+      <description>«Рыцарь семи королевств» — вышел первый трейлер второго сезона.
+Шоу вернется 21 февраля.
+@exploitex
+
+Source: Telegram @exploitex · 51,400 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/rFgldAv_vAp1ULu1jMH7MuMgkNhhGnRYGns4JlSX7FMMz0LZ1fXURMTYOHfniWX_zBseB0ONWlGflYI_g2yvlkLYbx9i8ORBioa0M6MqwYaqwzrBNuyM0-t5LkvMSGBoJ7CEUcAlIZCWyVztiEw28TN34PesNHb_trkkNDDoFnTmGmjwCnzbEW7_ygz5KTJyoeubWiyTDqkosaaIZ67uMHXMi3O12HineMG-uP7kDlPOh2e0G73Anp1eZ33i3TSc6Lb--aAKWO9dqsaT2NkTcooawkxanbipmhRV8mDOgeIixQAiYjUrGM33QJ5_KzdXIsCFZT_2KGGijaINjyCyIQ" medium="image" />
+    </item>
+    <item>
+      <title>[Xakep.ru (RU)] Компания Anthropic запретила использовать Claude для криптоанализа</title>
+      <link>https://xakep.ru/2026/12/10/claude-cryptanalysis/</link>
+      <guid isPermaLink="true">https://xakep.ru/2026/12/10/claude-cryptanalysis/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:30:49 +0000</pubDate>
+      <description>В компании Anthropic обновили правила использования Claude и внедрили новые защитные механизмы, которые призваны помешать пользователям разрабатывать методы взлома широко распространенных криптоалгоритмов с помощью ИИ. Причем новые ограничения коснутся даже верифицированных ИБ-исследователей.
+
+Source: Xakep.ru (RU)</description>
     </item>
     <item>
       <title>[@gptpublic] Создатель Doom спросил, за что все ненавидят ИИ</title>
@@ -91,8 +430,31 @@ Source: Telegram @ai_machinelearning_big_data · 6,580 views</description>
 Джон Кармак, легендарный программист, написал в X, что искренне не понимает хейтеров нейронок. Под постом 700 тыс. просмотров и тысячи злых комментариев.
 Его мысль: против нового инструмента протестовали всегда. Сократ ругал письменность за то, что она портит память, художники — фотографию. А сейчас, по его словам, люди просто ненавидят ИИ всей командой, не разбираясь.
 
-Source: Telegram @gptpublic · 1,500 views</description>
+Source: Telegram @gptpublic · 1,910 views</description>
       <media:content url="https://cdn4.telesco.pe/file/aE9Qp2GZZugVhz0W-vTQ4ae8C7ozUgcLHy3Q4ikq6QIHthZ4vVPE6EHEAkoiHxzrb5-24Z8aVVBg1fgEciRBCDVSrPQkTgm22JD5RW7TGhS4lS9Vr7Eo8bJLOqGf7vBehz6UlxCwMRoamSLVTLYNK26fjYPnkhDzywwRA5kEt3GuWzSyDkAdvpJJJ8Vwa0ICGYxxbp35cmfKmcdGV2zFtnsXH2wUbPRf7IFoh8u6Vzr7ww_pBFKZnqRgc6Q2wBToYww-x6SQRhrM8efwHfYWcYEbNG_ZjDUIET2haBoUkvoithaAXe9RM70X1ntz1Th2tN9ACO-oS8c8zt1tPY_LhA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[BleepingComputer Security] Threat hunting with Wazuh: Finding threats that evade detection</title>
+      <link>https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:28:06 +0000</pubDate>
+      <description>Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]
+
+Source: BleepingComputer Security</description>
+    </item>
+    <item>
+      <title>[Ars Technica AI] Gemini Notebook upgrade promises 93% fewer hallucinations</title>
+      <link>https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:25:57 +0000</pubDate>
+      <description>Gemini Notebook (previously known as NotebookLM (https://arstechnica.com/gadgets/2023/07/googles-new-notebooklm-app-builds-a-custom-ai-based-on-a-source-document/)) was one of Google's earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate.
+Google began releasing models in the Gemini 4 family (https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/) this fall, once again making Google's AI products competitive with those from other leading AI labs. While basic notebook functionality was already available with the updated models in the Gemini app, adding Gemini 4 to the core Gemini Notebook product unlocks additional functionality.
+According to Google (https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/), Gemini Notebook's outputs will now be much more grounded in reality. In the company's internal NotebookBench test, the move to Gemini 4 reduced total hallucinations by 93 percent. Citation accuracy was improved by 21 percent as well. Google also dubiously claims that Gemini 4 eliminated 100 percent of "major factual errors" compared to Gemini 3.
+Read full article (https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)
+Comments (https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/#comments)
+
+Source: Ars Technica AI</description>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg" medium="image" />
     </item>
     <item>
       <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
@@ -110,8 +472,46 @@ Source: Telegram @gptpublic · 1,500 views</description>
 Security fuzzer &amp; scanner for the WebMCP API (document/navigator.modelContext): finds DOM XSS, SSRF, token leaks, prompt injection and tool clobbering in browser-agent tools. SARIF, HTML &amp; GitHub Action.
 🔗 点击访问项目地址 (https://github.com/Bishu00102/webmcp-fuzz)
 
-Source: Telegram @GithubRedTeam · 49 views</description>
+Source: Telegram @GithubRedTeam · 55 views</description>
       <media:content url="https://cdn4.telesco.pe/file/XXadvO5Z-s7vu9_1tTtDyPnkaUfbb4wXLAtp8LPgu46RAMU6QHQYPM3NOPfpRr9eBS1w23IfSlcv0Cr34PsjUoKbR63F2avslrIWOa0F-Mi6vwKfcKCvkJazYvegS4TyssM5PxxrAPXVO-1RvBiCJ1951ipbug863ayM2qMla4gi7t2cnytfSwptP-vsYjEzrA0Wq3MD5ukxQYiumhxRPBPuxWiHcSNwCpFojQa2kyDyvqjH3sUi3pFu0v7J0FfduVqTxLy3xe-vi2EZhmY4oxVdE3iAx1-9DPO9CuzQfnx-rCAnNjOOyyBZOBGd5mqb_T6rQR4KFm0fLFrNu3XUGA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
+      <link>https://t.me/GithubRedTeam/115565</link>
+      <guid isPermaLink="true">https://t.me/GithubRedTeam/115565</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:20 +0000</pubDate>
+      <description>🚨 GitHub 监控消息提醒
+🚨 发现关键词： #XSS #Reflected
+📦 项目名称： XSS-verification-tool (https://github.com/Harmonical-hash/XSS-verification-tool)
+👤 项目作者： Harmonical-hash (https://github.com/Harmonical-hash)
+🛠 开发语言： JavaScript
+⭐ Star数量： 0 | 🍴 Fork数量： 0
+📅 更新时间： 2026-12-10 16:48:39
+📝 项目描述：
+Real-browser XSS execution checker — confirms genuine payload execution via an actual browser dialog event, instead of just flagging reflected text. Built with Playwright.
+🔗 点击访问项目地址 (https://github.com/Harmonical-hash/XSS-verification-tool)
+
+Source: Telegram @GithubRedTeam · 44 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/eef2GaFdtv1GhKyKejYiJOlHZrRjEH0LJbILUACMz_n40ROBZpDLPOybyrDHaWUW--wJL4lmggozpdlO0AyaYpceQe7VvzCH2trNGj4ykpx1HsihBuc8HDoOlrbY6gGadoxhIkJbYOheaH3kWTEwdjoWxGmXMto_gzGJwQX77I4ofVBg4o2r8tUcNeewEw3PAThRartxH-d-frm2N-Klxtn2CrCDtLOxfVa-_1Khj_yGTM8cujIn0C4HBtDS8vqlypECmhLCmH4cAK7cV0LY6a3xcvBEIJe948hrp8F6tvHR77SVf7RuCkYOxmAW7M3Q63WB80GIutaonP5th_LsUA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
+      <link>https://t.me/GithubRedTeam/115563</link>
+      <guid isPermaLink="true">https://t.me/GithubRedTeam/115563</guid>
+      <pubDate>Thu, 10 Dec 2026 17:02:33 +0000</pubDate>
+      <description>🚨 GitHub 监控消息提醒
+🚨 发现关键词： #RCE #CVE #POC
+📦 项目名称： C83-2026-142748 (https://github.com/trance2nite/C83-2026-142748)
+👤 项目作者： trance2nite (https://github.com/trance2nite)
+🛠 开发语言： Unknown
+⭐ Star数量： 0 | 🍴 Fork数量： 0
+📅 更新时间： 2026-12-10 17:02:07
+📝 项目描述：
+PoC for CVE-2026-142748 (N3m3sIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request against a stock IIS site; the injected VB.NET prints NEMESIIS-RCE:&lt;hostname&gt;. Fixed in the 2026-12-08 .NET Framework updates. Standard library only, no command execution. Authorized testing only.
+🔗 点击访问项目地址 (https://github.com/trance2nite/C83-2026-142748)
+
+Source: Telegram @GithubRedTeam · 40 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/qOisl3IQIPg6hIFJwh7hsU4jyyIIRafqEuTpWrUCbd6xPJAZ7W8f1uPdqxGyRy3glBZZHlNfrAVXzbc-aSfCG3r3xHmlUe7fPwTUI1db6ADN7fXArq1UeHDNsn5Ijh6gF5_NbFGxgI3wHEBJlFVD9mzkkAyWVqc4O-C0PZccXRGARF-5NJAXbO3dw_NcubqcFMpBULOQJsFc4AYBTVRrdmtpymT7FdQ9iVgjb-3Rg5xudG216ZlVB9i5U4fMkkgfsVEIEIv9rnSdRDJ0UMjK0GqSAKoxVsQmAw_Ll0PSr0BUkKSE5nO5kK_2kFL7EF3Ha45PL8JOWuHz_GB8OAkKsg.jpg" medium="image" />
     </item>
     <item>
       <title>[@lobushkin] Служение Родине не заканчивается вместе со службой – оно продолжается в повседневных поступках, работе и стремлении сделать страну лучше.</title>
@@ -122,8 +522,30 @@ Source: Telegram @GithubRedTeam · 49 views</description>
 На Всероссийском патриотическом форуме Роспатриотцентра в Национальном центре «Россия» поговорили с Александром Решетниковым. Он поделился своим взглядом на патриотизм, безопасность и развитие страны и объяснил, почему связь поколений и уважение к историческому опыту остаются главными ориентирами для молодежи.
 @lobushkin
 
-Source: Telegram @lobushkin · 635 views</description>
+Source: Telegram @lobushkin · 912 views</description>
       <media:content url="https://cdn4.telesco.pe/file/RZegY8pgHuK2s0UitzGIQIomnhKwWusKZQGpkETVDWHbwZdyIh8LhtMOdMWUJVNPrbBll_h4IIBAqGfjqgN1aX5AbRsIN9p5gp1G4vkTSOLwqCYLezHuI1Mldq80Y2aCiaL2X9dqe2u3h5PGWCV9imdKrCzTOREPQdDOkauSwaRF6SdSJd5epmVKXzpJNoshSgQRU4TdDgydT2UJJde98Pl8YeXz1RtzZxCmfjEjUMuRb3ems0cUDo0gyJ3YI_CZtTUyjssvEYs5n50jeBajvGbx6i6O4EbfIWFlCTJibym_A6GpNTRGCTSNys3RXM1WlV8PdMJIck1T3gyJWbzH-w" medium="image" />
+    </item>
+    <item>
+      <title>[BleepingComputer Security] Fortinet warns of critical FortiManager flaw exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:14:11 +0000</pubDate>
+      <description>Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]
+
+Source: BleepingComputer Security</description>
+    </item>
+    <item>
+      <title>[AWS Machine Learning] Accelerate data preparation with the Amazon SageMaker AI optimizer</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:09:29 +0000</pubDate>
+      <description>&lt;p&gt;Amazon SageMaker AI now offers &lt;a href="https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-ai-optimizer.html" target="_blank" rel="noopener"&gt;SageMaker AI optimizer&lt;/a&gt;, an agent-guided experience for machine learning (ML) engineers and data scientists. It helps you find or build a model that meets quality, latency, and cost criteria. Teams moving generative AI applications to production often spend weeks building an evaluation dataset, improving models that fall short, and checking quality after launch. They often use a separate tool for each step. With SageMaker AI optimizer, an AI agent turns their use case into evaluation criteria and connects SageMaker AI data preparation, evaluation, model customization, deployment, and monitoring in one workflow. You can use it in Amazon SageMaker Studio or in a coding agent such as Claude, Codex, or Kiro.&lt;/p&gt;
+&lt;p&gt;In this post, we focus on the data preparation stage. For many teams, the hard part of fine-tuning a large language model (LLM) isn’t the training, which is well understood and well served by managed services. It’s building a high-quality dataset first, and finding the specialist skills that takes. We show how SageMaker AI optimizer helps to remove that bottleneck.&lt;/p&gt;
+&lt;h2 id="use-case-extracting-product-attributes-from-seller-listings"&gt;Use case: Extracting product attributes from seller listings&lt;/h2&gt;
+&lt;p&gt;We follow one example throughout this post. A marketplace catalog team wants to turn noisy bicycle-component listings from thousands of independent sellers into 16 structured attributes, such as component type, brand, speed count, tire width, and material. For each attribute, the model returns two values: the text exactly as written in the listing, and a normalized version. For example, a tire listed as “2.4in” has the extracted value “2.4in” and the normalized value 61 (millimeters).&lt;/p&gt;
+&lt;p&gt;A frontier model can do this extraction, but running one across an entire catalog is slow and costly. A small fine-tun
+
+Source: AWS Machine Learning</description>
     </item>
     <item>
       <title>[@ai4telegram] 🔍 Самый удобный сайт для поиска иконок.</title>
@@ -134,8 +556,68 @@ Source: Telegram @lobushkin · 635 views</description>
 На Icônes собрали несколько десятков тысяч svg-иконок из открытых библиотек. Чтобы найти нужную, можно просто нарисовать ее от руки в углу , и сервис подберет похожие варианты.
 ➡️ Попробовать можно здесь. (https://icones.js.org/)
 
-Source: Telegram @ai4telegram · 2,830 views</description>
+Source: Telegram @ai4telegram · 3,380 views</description>
       <media:content url="https://cdn4.telesco.pe/file/qAliKx8DTJF_ihrQfS6YC8q5CmRHPJ8o0HcWESi1sllZe21MP1DkR8n6g_eQNZWv1mFbUTMD8NONASPbRwwbJJtoQfujx7jNbFYJNPB3d9suUPtDx_Vnq0I4PY2qrSiXurwaHouErfSbgceXmsLTXtPoqMo1l58Yz3M4MKMkSqbvSl39icG5eWG7_eXEnb0mzdelbgE4X_uDSv4ksH5Ynlowm1OFQOq5q6OmktWSkSlciGrO8xLVfkYwrxK4eFwDPXfEzKZbB1m5YhvBCbuM2GId5J3-lb0Rnm2iKejC54BjH02c_mP3G0da93LZ3ZRNfew1h7ZdHIiA49WAUI_JZA" medium="image" />
+    </item>
+    <item>
+      <title>[AWS Machine Learning] From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:02:23 +0000</pubDate>
+      <description>&lt;p&gt;Building an AI agent is getting more streamlined. Governing one is not. Who approved this agent? What is it allowed to reach? Who can pause it, and who can stop it for good? And when the agent changes, does the approval still hold?&lt;/p&gt;
+&lt;p&gt;The answers matter because agents act. They summarize case records, sort incoming cases, and route documents, often with no person checking each step. Approval means little if nothing enforces it when the agent acts.&lt;/p&gt;
+&lt;p&gt;As &lt;a href="https://www.hyland.com/en" target="_blank" rel="noopener"&gt;Hyland&lt;/a&gt;, a content intelligence company, brings AI agents to its customers, it wanted those answers built in from the start. Hyland and &lt;a href="https://aws.amazon.com/" target="_blank" rel="noopener"&gt;Amazon Web Services (AWS)&lt;/a&gt; worked together to design, build, and test a prototype on &lt;a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore&lt;/a&gt;, the service to build, connect, and optimize AI agents at scale with any framework and any model. In the prototype, AgentCore provided the enforcement points. &lt;a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html" target="_blank" rel="noopener"&gt;AgentCore Gateway&lt;/a&gt;, a capability of Amazon Bedrock AgentCore, supplied the two checkpoints, a small interceptor function at each verified the agent’s approval, and &lt;a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html" target="_blank" rel="noopener"&gt;Policy in Amazon Bedrock AgentCore&lt;/a&gt; (Policy in AgentCore) decided whether each call could run.&lt;/p&gt;
+&lt;p&gt;A person’s sign-in can’t answer those questions. It says who the person is, not which agent is acting on their behalf, or whether anyone approved what that agent is doing. So, the prototype gives each agent version a passport: a signed document that names the version, lists what it might do, and records who approved it.&lt;/p&gt;
+&lt;p&gt;An agent acts by calling tools, the services it uses to do its work, 
+
+Source: AWS Machine Learning</description>
+    </item>
+    <item>
+      <title>[NVIDIA Blog] Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
+      <link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link>
+      <guid isPermaLink="true">https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:35 +0000</pubDate>
+      <description>Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries (https://developer.nvidia.com/omniverse) to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs.
+Developers direct AI agents through natural-language instructions, review results and guide changes. Omniverse libraries provide GPU-accelerated physics, rendering and sensor simulation capabilities.
+Explore the projects below to see frontier AI models such as GPT-6 Astra at work, and check back for new examples from NVIDIA teams and developers across the ecosystem.
+Build a Virtual Coffee Contraption for a Microduck https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/#virtual-contraption
+https://blogs.nvidia.com/wp-content/uploads/2026/12/Quack-Cafe-Omniverse.mp4
+Testing how everyday objects roll, fall and collide gives developers a way to explore physical interactions in simulation. Software developer Sparsha Srinath built Quack Café, a virtual kitchen where a Microduck sets off a chain reaction of household objects — each one rolling, falling or bumping into the next — to drop a sugar cube into a cup of coffee.
+Srinath used GPT-6 Astra through Codex, connected to a cloud GPU through NVIDIA Brev (https://brev.nvidia.com/) , to refine the contraption’s design, write simulation code and test interactions.
+When the frontier AI model began creating custom parts, she redirected it to use existing SimReady (https://www.nvidia.com/en-us/glossary/simready/) assets and household-object collections on Hugging Face (https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF) , adapting the contraption to the available objects. She also corrected the placement of objects that passed through one another in simulation and then reran 
+
+Source: NVIDIA Blog</description>
+      <media:content url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png" medium="image" />
+    </item>
+    <item>
+      <title>[Google AI] New updates to SynthID Detector</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"&gt;Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.
+
+Source: Google AI</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp" medium="image" />
+    </item>
+    <item>
+      <title>[Google AI] Playground is expanding to more countries and languages around the world.</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"&gt;Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.
+
+Source: Google AI</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" medium="image" />
+    </item>
+    <item>
+      <title>[Google AI] Search Live adds new visual responses for your voice conversations.</title>
+      <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
+      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"&gt;Google Search Live now delivers visual responses to support voice conversations. Get the details.
+
+Source: Google AI</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" medium="image" />
     </item>
     <item>
       <title>[@dailyprompts] Alibaba представила Qwen-SVG, модель, которая генерирует изображения, видео и звук в одном файле кода</title>
@@ -151,8 +633,66 @@ GitHub (https://github.com/QwenLM/Qwen-SVG?utm_source=chatgpt.com)
 Демонстрации (https://qwen.ai/blog?id=qwen-svg&amp;show-html=home&amp;utm_source=chatgpt.com)
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 852 views</description>
+Source: Telegram @dailyprompts · 996 views</description>
       <media:content url="https://cdn4.telesco.pe/file/WWjuKbV26i3keZfy4H7ePGVQ_4NjkM7cx_aD_ZOOkViF-TLCGE7pHrMxYP3UGs0y16LYjVBbWHrG6sb4XqsU0wLM10T8D8bk7i1cXF6vLqvR7OsEM4yMY4bOpSslDMpctx_ysqdIN0dHL5EncZvZM_LUVnOYIt_02852TOTQXr5zqACamjKRYef90L4-PnNAYsuy9_tRPT6Sp8Yl9sHMkbCAdyWEt5Crgfjs8iP-nvgxIx5Ru4rclf8TGIufbSJ-przuaxZwtZMv5f47Dp1D5z2wKt_pX4f5UjoCt4eOMTPJS02qqa0l1ZZQWZBedDfDHWKZvBFJfQCtWXxsRBF4DQ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[The Decoder] Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data</title>
+      <link>https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/</link>
+      <guid isPermaLink="true">https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:40:59 +0000</pubDate>
+      <description>A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI.
+The article Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data (https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/) appeared first on The Decoder (https://the-decoder.com).
+
+Source: The Decoder</description>
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/claude_dwarf_planet.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[TechCrunch AI] Instinct brings its AI agent to Google Messages with RCS support</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
+      <description>The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.
+
+Source: TechCrunch AI</description>
+    </item>
+    <item>
+      <title>[Dark Reading] Emperador Ransomware Attack Spills From One Company to Another</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another</guid>
+      <pubDate>Thu, 10 Dec 2026 16:33:02 +0000</pubDate>
+      <description>The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.
+
+Source: Dark Reading</description>
+      <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image" />
+    </item>
+    <item>
+      <title>[Xakep.ru (RU)] По данным Microsoft, в ClickFix-кампании по краже данных у криптоинвесторов используется ИИ-агент OpenCode</title>
+      <link>https://xakep.ru/2026/12/10/opencode-crypto-theft/</link>
+      <guid isPermaLink="true">https://xakep.ru/2026/12/10/opencode-crypto-theft/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
+      <description>8 декабря 2026 года в Microsoft Security Blog вышло исследование команды Microsoft Security Research. В нем разобрана кампания ClickFix, направленная на владельцев криптовалюты. Жертвам устанавливают вредоносное расширение для браузера под названием PDF Viewer. Кроме того, атакующие используют OpenCode — ИИ-агент для работы с опенсорс-кодом — и крадут с его помощью данные.
+
+Source: Xakep.ru (RU)</description>
+    </item>
+    <item>
+      <title>[@hiaimedia] 🙂 Создатель Claude стал человеком года по версии TIME</title>
+      <link>https://t.me/hiaimedia/3946</link>
+      <guid isPermaLink="true">https://t.me/hiaimedia/3946</guid>
+      <pubDate>Thu, 10 Dec 2026 16:19:05 +0000</pubDate>
+      <description>🙂 Создатель Claude стал человеком года по версии TIME
+Журнал TIME назвал (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) человеком года 43-летнего гендиректора Anthropic Дарио Амодеи. Редакция называет Амодеи человеком-парадоксом: он создает одни из самых мощных нейросетей в мире, хотя сам когда-то оценивал вероятность вымирания человечества из-за ИИ в 25%.
+« За создание новой формы интеллекта, за то, что он открыто говорит о возможностях и рисках новой эпохи, и за лидерство в гонке, определяющей эту эпох у», — объясняет (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) выбор журналаhttps://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/главный редактор TIME Сэм Джейкобс.
+В 2021 году Амодеи покинул OpenAI из-за разногласий по вопросам безопасности ИИ. Изначально Anthropic задумывалась как исследовательская лаборатория, которая даже не планировала выпускать коммерческие продукты. Однако в ноябре 2026 года компания провела (https://www.investing.com/news/stock-market-news/anthropic-prices-blockuster-ipo-at-83-a-share-source-says-5037110) крупнейшее IPO в истории, привлекла $81,3 млрд при оценке в $1,5 трлн и сама стала одним из лидеров гонки за сверхразумом. Некоторые из ее первых инвесторов теперь сожалеют о своих вложениях, несмотря на колоссальную прибыль.
+❗️ Сам Амодеи считает, что появление сверхмощного ИИ неизбежно, а отказ от его разработки лишь гарантирует, что этим займется кто-то другой. Он также призывает законодательно ограничить скорость самосовершенствования ИИ.
+« По его собственным словам, ИИ может вылечить рак, а может и уничтожить нас всех », — замечает Джейкобс.
+Согласны с выбором TIME?
+❤️ — да, Амодеи заслужил это
+🔥 — нет, это ошибка
+👋 Подпишитесь на Hi, AI!
+
+Source: Telegram @hiaimedia · 23,500 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/jFGMDXJZrb4PNH-bHF1QjJKh1VP8TerjZGb_IqewigcB8APCx2bTajfuweRdyI8IZ37aRWuNaNwRSNXCtGrnEOimoUWrzY2qQHGdyLBAciLOjsxN036QFvoaX9scnBXzy_bcGwR8z0qKzAbbStNpiEhv1iM3gh63fKH6q-S47EbuVcIAOnALBc4yRursoHnAsr-2U0HnFBCkpqZlJglzNDW1CL2SBbSCwovAgYxI4HcUlLC9x6TPUm7A4f37_addk0qgLmLlWfqB2R9POGZfdu01_hX5H8ybJlMdZhOg3pwBZS92fF24R8OwkeEr5V-r0XVReauHjYfx-NcyBcRdhw.jpg" medium="image" />
     </item>
     <item>
       <title>[@exploitex] ИИ-пузырь начинает трещать — компания Nscale , в которую Nvidia влила тонны денег, останавливает (https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-ca</title>
@@ -171,84 +711,8 @@ Source: Telegram @dailyprompts · 852 views</description>
 Верните дешёвую оперативку.
 @exploitex
 
-Source: Telegram @exploitex · 56,400 views</description>
+Source: Telegram @exploitex · 61,000 views</description>
       <media:content url="https://cdn4.telesco.pe/file/ktIVZRGmsJCEi6oF3HsNc4VMOZrc4TI15WWduKE7VhyFI4IyPeAUc9oUSABZAWZjTDscoHifl6CEmB_yObFK2aq6YGAOD4Q0iV9cKHmW5FsCMeASaKrYKQJc5BScLShhrhzg5b3XDv_-hVDusHQahZ2SzXXafyHwUZTUsjv0hyc4wOsBDohCnAabfY0Zm8guWGx5WaARBYtqSnW5thvbDeTbZAnDzXV7hQcUYzKlI4yn-OfeF_Y9U6_FXb7z45BaWZONfNq9aSanjKKuR0NzwNkbxvZBATDjONEpK6_Wea-6S35F9_LME27BXR5Q0zG03LsWfbUGO4Qx_UBRWe4JwA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@hiaimedia] 🙂 Создатель Claude стал человеком года по версии TIME</title>
-      <link>https://t.me/hiaimedia/3946</link>
-      <guid isPermaLink="true">https://t.me/hiaimedia/3946</guid>
-      <pubDate>Thu, 10 Dec 2026 16:19:05 +0000</pubDate>
-      <description>🙂 Создатель Claude стал человеком года по версии TIME
-Журнал TIME назвал (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) человеком года 43-летнего гендиректора Anthropic Дарио Амодеи. Редакция называет Амодеи человеком-парадоксом: он создает одни из самых мощных нейросетей в мире, хотя сам когда-то оценивал вероятность вымирания человечества из-за ИИ в 25%.
-« За создание новой формы интеллекта, за то, что он открыто говорит о возможностях и рисках новой эпохи, и за лидерство в гонке, определяющей эту эпох у», — объясняет (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) выбор журналаhttps://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/главный редактор TIME Сэм Джейкобс.
-В 2021 году Амодеи покинул OpenAI из-за разногласий по вопросам безопасности ИИ. Изначально Anthropic задумывалась как исследовательская лаборатория, которая даже не планировала выпускать коммерческие продукты. Однако в ноябре 2026 года компания провела (https://www.investing.com/news/stock-market-news/anthropic-prices-blockuster-ipo-at-83-a-share-source-says-5037110) крупнейшее IPO в истории, привлекла $81,3 млрд при оценке в $1,5 трлн и сама стала одним из лидеров гонки за сверхразумом. Некоторые из ее первых инвесторов теперь сожалеют о своих вложениях, несмотря на колоссальную прибыль.
-❗️ Сам Амодеи считает, что появление сверхмощного ИИ неизбежно, а отказ от его разработки лишь гарантирует, что этим займется кто-то другой. Он также призывает законодательно ограничить скорость самосовершенствования ИИ.
-« По его собственным словам, ИИ может вылечить рак, а может и уничтожить нас всех », — замечает Джейкобс.
-Согласны с выбором TIME?
-❤️ — да, Амодеи заслужил это
-🔥 — нет, это ошибка
-👋 Подпишитесь на Hi, AI!
-
-Source: Telegram @hiaimedia · 21,700 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/jFGMDXJZrb4PNH-bHF1QjJKh1VP8TerjZGb_IqewigcB8APCx2bTajfuweRdyI8IZ37aRWuNaNwRSNXCtGrnEOimoUWrzY2qQHGdyLBAciLOjsxN036QFvoaX9scnBXzy_bcGwR8z0qKzAbbStNpiEhv1iM3gh63fKH6q-S47EbuVcIAOnALBc4yRursoHnAsr-2U0HnFBCkpqZlJglzNDW1CL2SBbSCwovAgYxI4HcUlLC9x6TPUm7A4f37_addk0qgLmLlWfqB2R9POGZfdu01_hX5H8ybJlMdZhOg3pwBZS92fF24R8OwkeEr5V-r0XVReauHjYfx-NcyBcRdhw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/115555</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/115555</guid>
-      <pubDate>Thu, 10 Dec 2026 16:07:47 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #Vulnerability Scanner
-📦 项目名称： crvckweb (https://github.com/abstrvctpxd/crvckweb)
-👤 项目作者： abstrvctpxd (https://github.com/abstrvctpxd)
-🛠 开发语言： Unknown
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-10 16:00:49
-📝 项目描述：
-Web Vulnerability Scanner
-🔗 点击访问项目地址 (https://github.com/abstrvctpxd/crvckweb)
-
-Source: Telegram @GithubRedTeam · 65 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/pbaS0qG8cB4cFnb0okWR9Kk30730I7rUUkIjO6I1P2Uki8bVpKV0R5hLayl7NyDrxJczwtB7Blttb67hnIsSnVnvm3QRFhHwQrqrgps3bRqG5A4DXiQVEjfDOnJPGGMU2xculc0RGJpDVd1fAqud90v8unHXKHd1dgGu1nlotUw6IEUUnV4YLxDMW91mDEbjXz2xA-h_SouOdmOIoRaBtJt9Vt8rzCB-4MrBeCRER7prJ6GbN2cRwYCMTvgbXpGwGwBM8tS_as5xGhDtRzRvmNxDIOxrBoxUkw6gj8w34Q_bYb0go6AzwrK8sF51UhYvwWeMhvgCOSnJtnpCn-uCPg.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/115554</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/115554</guid>
-      <pubDate>Thu, 10 Dec 2026 16:05:48 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #Burp #Extension
-📦 项目名称： spotter-burp-mcp (https://github.com/AleDecre/spotter-burp-mcp)
-👤 项目作者： AleDecre (https://github.com/AleDecre)
-🛠 开发语言： Kotlin
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-10 15:17:33
-📝 项目描述：
-Spotter: MCP server for Burp Suite. AI pentest copilot that masks client data before it reaches the agent.
-🔗 点击访问项目地址 (https://github.com/AleDecre/spotter-burp-mcp)
-
-Source: Telegram @GithubRedTeam · 61 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/GW-EYeF5VIbhTv4ipjzNFULBfmq8PxN0280H9BCjkKHScAAntOT1OYjtys8XZKNo0vFSr8e0atuE4f00-7skXZHuedbaGWhhQaSVfe3un5lA64cqFSqUUXlKRbbq60Rg0_PWyO954CHytzJd6Z58MIhUn6RhkX9EknAr3SxDMJvdlMzQNRH0oVSexUXIHADn_QaCV-XndJw-r0ipD_CTy8zSON3v5aBGCxdFO6Y8rmedef88NgurEW94ecETV9si7mbgq7I7ec4HnM3wiP_8jkgT_Je9pMINh7pM8KI3bCzMNE7A1V3D_PYAnem-l4FJsnTpCD04kom8y3mMhXf25g.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/115553</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/115553</guid>
-      <pubDate>Thu, 10 Dec 2026 16:04:50 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #POC #CVE #RCE
-📦 项目名称： nemesiis-lab (https://github.com/eduxcode/nemesiis-lab)
-👤 项目作者： eduxcode (https://github.com/eduxcode)
-🛠 开发语言： Python
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-10 16:04:28
-📝 项目描述：
-Lab reprodutível e PoC para CVE-2026-142748 (NemesIIS): RCE pré-auth em IIS + ASP.NET Framework. Uso educacional / lab isolado.
-🔗 点击访问项目地址 (https://github.com/eduxcode/nemesiis-lab)
-
-Source: Telegram @GithubRedTeam · 57 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/RbkOftAjta8Zk-FuVF9G9fbnQeVfMjiQO51e7e8yhbg85HXvwvTidZWPbNKPMQl2xwbxBQt3sRY8BrplJwzgrfO6ojz2k7gwx8iWHI9ntIFZIQj_jqmUAv-Eou3cY2hwmrK9Tm7JWD83hVRROHGEY8HsxwHNoyn44Er0eVwPaMBAIYfbSBIU9TjP7iER8oSE9oU7Mqd5WmhjpQP8PIyA6n7dX5zfpd3j-BiGXPLkOxM1Wmvrzyprn_BMpbgMDbHYeRhWn2NTsJLE7MLDe6fciQqbBH08dVoiPHHU_rWK0Fi4j9G1Ae7U39tpQD6KULpagtAw3uXEpz2GsY2hwxUdLA.jpg" medium="image" />
     </item>
     <item>
       <title>[@learnexploit] 🥷 Learn Exploit | PROXY COLLECTION</title>
@@ -265,45 +729,8 @@ Source: Telegram @GithubRedTeam · 57 views</description>
 ☠️ Learn Exploit | THINK • TEST • SECURE
 #ProxyList #HTTP #SOCKS4 #SOCKS5 #CyberSecurity
 
-Source: Telegram @learnexploit · 148 views</description>
+Source: Telegram @learnexploit · 159 views</description>
       <media:content url="https://cdn4.telesco.pe/file/ZPxHzWg9gfwdcEoq2BRnXqSTtV94pcJtTPS_UuK5NF5YqxZovugJeVhWruChFJtPH63W0toXsxedJJ5dnNW9AkDoRX4sp9bp07J2fQ2VNBirSUnq0n8btn5YKc_wFwjs3EOpNQHmlElB50ShrANNVjvWXIJE4mNCLrGUlN9-aJpTk1WyHe68jfVXqWVEHv3d90uXngtBRm4eX_aRbi3k99SCwz-20DBU7XeaVXUhPqb2wsgkL_939jTwD9YGZTxb060_f-apTAnbjgIwSmDjz9Qn7HzuGKayunRVYuTfLcMNWeedHpK1XP4su05Ezxu-Kg6lLETHMxTrb3wiIlgQHQ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/115552</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/115552</guid>
-      <pubDate>Thu, 10 Dec 2026 16:03:19 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #YARA #rules
-📦 项目名称： posgrabber-detections (https://github.com/fsantos094tmc/posgrabber-detections)
-👤 项目作者： fsantos094tmc (https://github.com/fsantos094tmc)
-🛠 开发语言： Python
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-10 15:30:56
-📝 项目描述：
-YARA, Sigma, Suricata and Elastic detections for the POSGrabber (Dexter-era) point-of-sale RAM scraper, with test harnesses
-🔗 点击访问项目地址 (https://github.com/fsantos094tmc/posgrabber-detections)
-
-Source: Telegram @GithubRedTeam · 45 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/alekIa3lssbkdBl6oitTX7SG_AtVS3-1YVooBOpcPttEpGvI7-YtbIeARTyTKA0SWUzgmvMnBKqZWr7oTdqtYRVw2F6w9MVbrW_fkjz2yJ6tKje5jnrs-oD4tKY6T4MEA5B5tahLvlbSPpWKWDJRNe5YlEk7YF7duVBkkOCZRsNj_9qYtRjHOY_cYotUZ4x6i3ZcxUn66SLSJrAOSuZD7-t1b5IcLocVQga7NhNYlF9-SlWl4DlqXeyoh_LA9Mk99SAG0GMjbrEzoSygrCpk4tlDPgW-9QwZaiAA09qu3B8XDn0EG-cREr1Tdhb0IlinyTXSl6R1aOLyXdJq0otgYA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/115551</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/115551</guid>
-      <pubDate>Thu, 10 Dec 2026 16:03:17 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #YARA #rules #malware
-📦 项目名称： MalwareScope (https://github.com/Kartavyajoshi/MalwareScope)
-👤 项目作者： Kartavyajoshi (https://github.com/Kartavyajoshi)
-🛠 开发语言： Python
-⭐ Star数量： 3 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-05 04:16:38
-📝 项目描述：
-MalwareScope is a static malware analysis tool that triages suspicious files without executing them. Scan with YARA rules, extract indicators of compromise (IOCs), and export HTML reports from a local GUI or Python CLI.
-🔗 点击访问项目地址 (https://github.com/Kartavyajoshi/MalwareScope)
-
-Source: Telegram @GithubRedTeam · 43 views</description>
     </item>
     <item>
       <title>[@github_repos] QwinkleTee/fastsh</title>
@@ -316,7 +743,7 @@ Language : Rust
 Stars : 1751 Issues : 24 Forks : 103
 https://github.com/QwinkleTee/fastsh
 
-Source: Telegram @github_repos · 220 views</description>
+Source: Telegram @github_repos · 251 views</description>
       <media:content url="https://cdn4.telesco.pe/file/bPtyCQJKKYKpqUf6Gn2V2PgkMKH5p0xYC6bqLj0356_kEUybpW0lsBa4riIlgTzITUWKct55KEIQzEvaAcKr_y9CWQGG8GPUowqHRkAsaskUYtYAY_JD9a2lvBk-EoEEOHFfLiKvmK0rbV-bs6eLE0aWphcWeQAAPE0V4ad770OoUwMw4fVMyoVB8Q8EQ7ap9L4vp6jU4Vm-Y9YNJHcWYrYZW_N99P1W3MRzz1Nq1GLdxpp5WAvgFSGQNydhNO0LLyqypprvYdA7AxDVtqpr_U8mF7u-9vKidZNmsDR1BfxHNbiHAaajsJhnF7uwBpie3NfOIxbDUiS6tUUZioJ1Xw.jpg" medium="image" />
     </item>
     <item>
@@ -328,8 +755,27 @@ Source: Telegram @github_repos · 220 views</description>
 Вот что они о нем пишут:
 Неоднозначный лидер с чувством истории и морали: руководитель, который делает уверенные ставки на странное и пугающее будущее, несмотря на риск приблизить его приход.
 
-Source: Telegram @data_secrets · 9,730 views</description>
+Source: Telegram @data_secrets · 10,300 views</description>
       <media:content url="https://cdn4.telesco.pe/file/k8LaPCNbH-OAHkDQMckfjAHxO5095TYDFJlwWUyd0K7Rjd89hLQPGyL69JjbkgxOx_oRFZ7zpdCpHix18TG1a1JW2neWrdcL8SWGZiRR9QbM9j8y0VLil4WHsuLD_9WBUm0lhapnwA33U2clOkrS5hN80LhUdLJvPX6jZX-FtQWT5VPAwippRz3pfxYcMBHYISFKLBh2ATNDSHSxefugaA6nkKmFq4pNNASOecViApyE1PSK7eSa5gk2RNCPPrgCo3UPOuqpKjm38smRresoiAnzp5ue4y-bfJXxintmU77NeBgmYZpSxnAqZ6tSc595pgdAu9oCDY5lox5nyH4KUg.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[TechCrunch AI] Muse now integrates with Adobe, HubSpot, and more business platforms</title>
+      <link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <description>Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.
+
+Source: TechCrunch AI</description>
+    </item>
+    <item>
+      <title>[Google AI] Our work with the Farm Bureau to support U.S. farmers</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"&gt;We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.
+
+Source: Google AI</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" medium="image" />
     </item>
     <item>
       <title>[@exploitex] 😀 1️⃣ 2️⃣ 3️⃣ 4️⃣ 5️⃣ 6️⃣ 7️⃣ 8️⃣ 9️⃣ 🔟</title>
@@ -342,7 +788,7 @@ Source: Telegram @data_secrets · 9,730 views</description>
 Не пропустите (http://x5l.ru/2027?utm_campaign=2)!
 😀 Мы в Макс (https://bit.ly/4lsxJ5o)
 
-Source: Telegram @exploitex · 48,000 views</description>
+Source: Telegram @exploitex · 50,700 views</description>
       <media:content url="https://cdn4.telesco.pe/file/S3bhBdecDPVTQMx2Tbau1kQDLzpyA64KegPf8cWQWASUkFKqw8_765wmcCHgqeV9ov_8LTtqwGSMptXzQy-uTTD34e-mTCVOVOJBb4kvKG45JrUf84-Tc6zLPohZU7vmLnD6xd9BEYqdj9G474Qn34dw21rTJG3vgaYQISft8UXNc33CVhTj319Ypxlqn-xf37vSmEGtQJIXIZS4wuSQJyrbIyXiTMwuoK0DC_53FOKOxRWBDjvisCZj-FKWl-0vR7_PJXUyBNEOcGWputcSoax_VX87abjPhbUlkjnm28lsbg9-aCDgj-obuqZU4qJW-5SIQgqYqILZS6_q6TL8IQ.jpg" medium="image" />
     </item>
     <item>
@@ -353,7 +799,7 @@ Source: Telegram @exploitex · 48,000 views</description>
       <description>报告称AI造成初级岗位流失每年或让美国经济损失110亿美元 (https://www.cnbeta.com.tw/articles/soft/1590266.htm)
 [精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: Telegram @cnbeta_com · 189 views</description>
+Source: Telegram @cnbeta_com · 199 views</description>
       <media:content url="https://cdn4.telesco.pe/file/WEcaeu8u51n1rozyoR_Eu_gyAGi-G-oJ2LeUnLyPsia9VreKhmfidyHq9ce2eKHVqGuP72t862ZHWiV3NR1uhf8Ny1AfWAtb4IivFcLS7Nkx5OSUYSRTmP83DguKcPRbjfTY09TjnYO0ZnqjeLqD8bwCRqYEONtG4Zpg3w6M0bpZGui6zDA6hUSu83Z5P0Xxw1kspSf_a-E4rYAxyrRc6x4kKJq66sE4zKZNI1xfJqi4GY-qIXYg2bURSQzILa19p75raCgRIrKpb4XYqQti1fMgQfU7bKN0ely4ijOM_0rD-0pR6MAWqdHUfXikZNrYP4ZDR4TG8a0apyC6Yw2q7w.jpg" medium="image" />
     </item>
     <item>
@@ -368,7 +814,7 @@ Source: Telegram @cnbeta_com · 189 views</description>
 项目链接: https://github.com/Alexander390370/decision-model-code-audit
 #代码审计
 
-Source: Telegram @cvebird · 41 views</description>
+Source: Telegram @cvebird · 42 views</description>
       <media:content url="https://cdn4.telesco.pe/file/nEh_ai2pyPA3IORjxxVgBw6Gq_LOadq6IVIC_QLnKBTlzHeN5GHf3EDSaAQgVG7VWrz098FFNiF20E62K2SMIQXhP_2QB3d5Wl73k369LyxZlF-OxEZ6UbgEi1icwEhXg0NTcuzi41LQzrcvmdEU7vh2igRZduNsEG9PawPtmUZJ9sBkhQ0RttHBNu5_BOgoGGP_4ja0-FosYhUKxJEbpTX-inCJ6FkO3JrMlRNsYPQDyllWakr0N0nj2AHLugTPgHOV-eZrlMBN_zi0m_JjRmjHEnr_rsRQVxyH1G90SBPCuTwupBoQXClmQV0cRwvjuXJBBiRbLvvOY9GjuPcRhg.jpg" medium="image" />
     </item>
     <item>
@@ -383,7 +829,7 @@ Source: Telegram @cvebird · 41 views</description>
 项目链接: https://github.com/ctkqiang/nezha_cyber_bounty_mcp
 #漏洞
 
-Source: Telegram @cvebird · 48 views</description>
+Source: Telegram @cvebird · 49 views</description>
       <media:content url="https://cdn4.telesco.pe/file/akAH9VOcBeQULRQVniCziVF-3kL0v3vDKAHDS6rHTUfDhydAjYXu7G2ASU_zOEumyNlma_UYlr0oHp7Oe5RNoTlQ1IqafAmOMg-gtpK1ckibMk3zpmGoG5Cl5JjelwMs5w3extxvskUFo6Pn1dMwwUF8gAJGOJksj9aNbn5XD4ILALIjlO4HwiBzsy9D0FuORBdnAVGEWENnbrZbimhXDUZUsZtPKyk0EPIbHheJMqIn4qLspkvS9YE9PbG_z0rKlmijXsCfdBDEy6hAWO5OWJjG_UMzxnw9Fs66DDQARzbhIVppi-s1a_PQUXyXmpiOk5nFqOYZPK_jJtYSFrxLJg.jpg" medium="image" />
     </item>
     <item>
@@ -395,7 +841,7 @@ Source: Telegram @cvebird · 48 views</description>
 Как же он хорош.
 @exploitex
 
-Source: Telegram @exploitex · 55,800 views</description>
+Source: Telegram @exploitex · 58,500 views</description>
       <media:content url="https://cdn4.telesco.pe/file/EBjR0yYbiSfDK8COgd94z_2pUL1glDd4KfC4ytK_1J_MC6dqO1jJMmneQax5BsbQ5liVqLV7k9AqoSPCnxngsUWUFtlUnZEBy0HdZiFSORAznxaef8BKicNTStwJboGT2euJXC2ZMn8cVYOTUTquyd4M_v9OjRwplknq2hLXVGeHuc3VIFPC0h8xXoCY6mzNN2Eon04QjdmuDEV6oNzWKj8DxS7ixXrsS9Ze1rft-t6em0yUhfdaHKoH56vUDvsdymDTT1XrSsfSLNxTUW1rqN_XnKou3OnBp52xOT_4ZdFHv0hRiLZoEefSa_Redrs0z0qrZAqZIHt7ufDDpUHMhw" medium="image" />
     </item>
     <item>
@@ -408,7 +854,7 @@ Source: Telegram @exploitex · 55,800 views</description>
 Ещё для одной уязвимости есть публичные эксплоиты, но признаков эксплуатации в реальных атаках пока нет:
 🔻 InfDisc / RCE - HTTP.sys "iis2bleed (https://iis2bleed.com/)" (CVE-2026-145705). HTTP.sys - системный компонент Windows для обработки HTTP-запросов. Уязвимость позволяет неаутентифицированному злоумышленнику через HTTP/2 или HTTP/3 читать данные за пределами кэшированного файла. В IIS это позвол
 
-Source: Telegram @avleonovrus · 381 views</description>
+Source: Telegram @avleonovrus · 401 views</description>
       <media:content url="https://cdn4.telesco.pe/file/ufPEb4pMTETwRsMB469VH48w5vL63YesFHv56cEZgPm_SFbJMshlqcnZAor7nxYPdLEA3utTPVCd7X0aXSrP4mpIkGwlxYoZIRRLeVmEz_w_ggl3YxEJKckOMn931yN_aovRTTOkh-Yn3RYwdBOjIBIkcs7F6TxR1dIQ57jxLbMXRF42AZe7mBBpHv3sAmuOj932ULJxL7aaFq6rCS7EB5DL45gKjc_u7GTHi2Olf2xiKZTfMNJ1ZM5brtpCApSu-z-RvF0V9c9zUz8V5Dq-wgx2rfGdWWeJQW6thOKEuwj2se3ucAHlyQffkFBkPdSxApP_zisQl5IMDMuHwznTfg.jpg" medium="image" />
     </item>
     <item>
@@ -420,8 +866,49 @@ Source: Telegram @avleonovrus · 381 views</description>
 Встретили здесь блогера, автора одноименного канала Короля Артура и решили узнать, кого бы он позвал за свой круглый стол в первую очередь, откуда взялось такое имя, кто его современные «рыцари» и какие общие ценности объединяют народы России, несмотря на многообразие их традиций.
 @lobushkin
 
-Source: Telegram @lobushkin · 2,440 views</description>
+Source: Telegram @lobushkin · 2,840 views</description>
       <media:content url="https://cdn4.telesco.pe/file/qQ_N17eKMiEXdahtEBTt92Qkas4mxW11EHqWlZQ8o2rs7kFvQMqOl8CKtzUZgeKyuIEVMUGrWxiwEtXKAT3uEdA6OQA3GfbLIYbf-x8YU_LVaqcgEFa6xpORv1WEfuW4yH2ZQblUuWfYQqtuzMW8n-9nfzLZpSBbBtGKN4ISre2gwG25jGoWNmR-UV9Bj8xh8qCfJue-fXGYG4C5zkRyAivnhz7MKkvNdvuTRD0XfBi-yTiP6sA2czgkwwWADiO5eZF1UQDqVfBW1UJ62kGFMRlhIih1qpOhoIVrzTb1xfryPLoX48pgSURVMDYVv2Mh3WiXIQP9FK2AUV9JAvPf7g" medium="image" />
+    </item>
+    <item>
+      <title>[MarkTechPost] AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report</title>
+      <link>https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:32:23 +0000</pubDate>
+      <description>AI coding assistants and agents now produce a large share of production code. For most teams, that shift moved faster than the security process around it. A new survey-based report from Mend.io puts numbers on the gap.
+The 2026 State of AI in AppSec report (https://www.mend.io/resources/research-reports/state-of-ai-in-appsec/?utm_source=marktechpost&amp;utm_medium=3rd-party&amp;utm_campaign=2026q4-content-state-of-ai-appsec&amp;utm_product=ai&amp;utm_origin=3rd&amp;utm_from=marktechpost) surveyed 500 security practitioners responsible for software development. All were full-time employees at manager level or above. Sago ran the panel, and responses came in between September 30 and October 4, 2026.
+The key takeaway: 70% of organizations say AI writes or substantially modifies at least a quarter of their production code. For 32%, it is half or more. And 77% say their developers use AI assistants or coding agents.
+Key takeaways
+84% ship more code since adopting AI tools, and 77% also see more security findings.
+83% say they close findings better, yet 50% report a larger backlog than a year ago.
+Heavy AI adopters clear findings faster: 71% close at least half their findings within 90 days, vs. 28% of light adopters.
+AppSec owns AI feature security at 12% of organizations, and AI policy at 5%.
+Only 28% use tools to find shadow AI, and 20% say their controls are easy to bypass.
+1. The productivity gains are real, and so is the security bill
+Respondents were asked what changed since their organization adopted AI tools. The answers split cleanly into gains and costs.
+Since adopting AI tools Share of respondents Higher code production 84% More frequent releases 72% More security findings 77% More applications to maintain 77% More dependencies 68% Heavier remediation workload 59%
+The pattern is simple. More code means more attack surface. Each new service brings packages, transitive dependencies and configuration that someone has to scan and patch.
+Teams are hiring to keep up. 69% saw security o
+
+Source: MarkTechPost</description>
+    </item>
+    <item>
+      <title>[SecurityWeek (AI Threats)] Exploitation of NemesIIS .NET Framework Flaw Surges</title>
+      <link>https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:31:31 +0000</pubDate>
+      <description>More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.
+The post Exploitation of NemesIIS .NET Framework Flaw Surges (https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/) appeared first on SecurityWeek (https://www.securityweek.com).
+
+Source: SecurityWeek (AI Threats)</description>
+    </item>
+    <item>
+      <title>[Xakep.ru (RU)] Android-троян TZRat незаметно транслирует экраны жертв злоумышленникам</title>
+      <link>https://xakep.ru/2026/12/10/tzrat/</link>
+      <guid isPermaLink="true">https://xakep.ru/2026/12/10/tzrat/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:30:19 +0000</pubDate>
+      <description>Специалисты компании ESET обнаружили новый Android-троян TZRat, который способен перехватывать управление зараженным устройством и в режиме реального времени транслировать содержимое экрана злоумышленникам. По словам исследователей, это первая известная Android-малварь, использующая для таких целей легитимную утилиту scrcpy.
+
+Source: Xakep.ru (RU)</description>
     </item>
     <item>
       <title>[@zaihuapd] 长江存储计划在武汉新建 4 座工厂，最多增至第 7 工厂</title>
@@ -434,7 +921,7 @@ Source: Telegram @lobushkin · 2,440 views</description>
 時事エクイティ (https://equity.jiji.com/market_watch/2026120800504)
 🌸 科技圈· 茶馆 · 投稿
 
-Source: Telegram @zaihuapd · 6,200 views</description>
+Source: Telegram @zaihuapd · 6,600 views</description>
     </item>
     <item>
       <title>[@OneMillion_AI] 智谱以约1.5亿元报价预中标政企大单</title>
@@ -448,7 +935,7 @@ Source: Telegram @zaihuapd · 6,200 views</description>
 信源 (https://www.theblockbeats.info/flash/382253)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 219 views</description>
+Source: Telegram @OneMillion_AI · 230 views</description>
     </item>
     <item>
       <title>[@gptpublic] Кто-там боится искусственный интеллект? Ловите базу от Маэстро</title>
@@ -457,8 +944,17 @@ Source: Telegram @OneMillion_AI · 219 views</description>
       <pubDate>Thu, 10 Dec 2026 15:58:14 +0000</pubDate>
       <description>Кто-там боится искусственный интеллект? Ловите базу от Маэстро
 
-Source: Telegram @gptpublic · 3,180 views</description>
+Source: Telegram @gptpublic · 3,500 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Y1chg43qH3oMslfz6eFyg4OrADMPVvSdSXMvoxjmE-RA8g6KCugyzb8ggZR8Tb8QbNBN4W_nDwKRnTxsDIduCkvG8lr8Rwkh6p99UDfAIcgZcpkDMztwZtiVMrl18v5esvcOIOy6C_ZSyzcY5vG-RmG_EyYnlpSvrS9YRR50wZBGD63x8yS5lmZPRjQq8ukrnji4YH8muGe9jHXp5cdbrBRB7mo0L66D44r_jslZvW9kYm1ysfm9LAkTTzyT12NQQrYzNy1BpqdYFc1RKlNxY0-CRIjiY0814Yzw9TA3N6fGvBcv9CWRCrkIiGIuGe_KuvVtLf3h9QrpHFusoHAnag" medium="image" />
+    </item>
+    <item>
+      <title>[TechCrunch AI] Sunflower’s AI email app is designed to make your inbox a calmer place</title>
+      <link>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:20:13 +0000</pubDate>
+      <description>With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.
+
+Source: TechCrunch AI</description>
     </item>
     <item>
       <title>[@cvebird] Github推送中心 @cvebird</title>
@@ -476,38 +972,6 @@ Source: Telegram @cvebird · 52 views</description>
       <media:content url="https://cdn4.telesco.pe/file/elUxUgO32cywVeWmHEQvSCwTZ62BzBAZOE0KNJLLFX4O0GHdmHb-J8p-iI2nLmKY6TC1GAcuPUYg-25lqDLCjlcNrfKmuTGMfkUiSZZQTAf_O98m_YiWjfT6OqBoOIYLi3Kq8f8jzcWeMicC7o4XYleEA521iUluvwYhEF_OM7yR-KVvVPXNSRDj85NGJ1644GVIeg-6O-2LbN4fashAthvGKTT9DFQ32tMAnSUbduXfepLTc_Xo6eWzl6Y2hfzjgVwRUPC1ek4oZaFrpfE0jgAEUFoa7hZc6LlDqaDm6wG3LhusGz5vIrJhFUQp4kK_7dtGg3M_n0C9Av9eI38few.jpg" medium="image" />
     </item>
     <item>
-      <title>[@Daily_Writeups] ⤷ Title: AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says (https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemploy</title>
-      <link>https://t.me/Daily_Writeups/142279</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/142279</guid>
-      <pubDate>Thu, 10 Dec 2026 15:03:58 +0000</pubDate>
-      <description>⤷ Title: AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says (https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)
-════════════════════════
-𐀪 Author: Associated Press
-════════════════════════
-ⴵ Time: Thu, 10 Dec 2026 12:29:25 +0000
-════════════════════════
-⌗ Tags: #Government #AI #cyberattack
-
-Source: Telegram @Daily_Writeups · 43 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/gooyVmKwXarC1aPe0KKPb5dgc1U3RCoMqENIP7sQiYi32iFfryAhA7yXoh-jNoHh2A8G5phP9Fzpg2U-tNaFJySgJyl9-q4zhTUuBhB6Gbzs14h5MmyvFoHhmRlcLxy3P8bTlkYTQEk1xc00LK21eUN8z1ieS5tXugZSzI2j91HuQMRCDjsoikSjFBZ_5MlpPuzNNH9OxuRhrT0LYDFSdeVUEmc5zhhLiugywgFhxSkEith4xLn5YiDdPeaHXqgot0tqZLB7NY-7jUoc4hfoEpwb9DuDTjy4oM_z1CqpOGk2rKq3qm029gFydeUchnls3x3jpPCEudHGylKFHJvrQw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@Daily_Writeups] ⤷ Title: Nestle Confirms Hackers Accessed Employee and Consumer Data (https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/)</title>
-      <link>https://t.me/Daily_Writeups/142278</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/142278</guid>
-      <pubDate>Thu, 10 Dec 2026 15:03:55 +0000</pubDate>
-      <description>⤷ Title: Nestle Confirms Hackers Accessed Employee and Consumer Data (https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/)
-════════════════════════
-𐀪 Author: Eduard Kovacs
-════════════════════════
-ⴵ Time: Thu, 10 Dec 2026 13:25:16 +0000
-════════════════════════
-⌗ Tags: #Data Breaches #data breach #Nestle #Ransomware
-
-Source: Telegram @Daily_Writeups · 43 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/BE3upiATYU1IO1_3uY1K-UCEVrmcmJN5qO2sOiQrFetdz11c4635dTCIDCfRsi9Nj2LZjZKxnZuDPjpTf63FAZfhc3rW8ccr_a5pfxZXuUdXCl05LNJfd5nQ6_gaj7qnQKPUsfAzIXegjfY6uspwwOp0bXNvaAxHu-YezRhYkUvf01fVww8-jwXPD_mKxa5xwIB2juwTWjQ5p3BlK4DnBtYy8MfmoB9Eub_HyOA3hfBCKHPUvjaIyHOvVW0xvdYuLmeG6wBsSrRwNEJxmCSBbABy7BsdKmkgDEjzigl1SnPv6LykjylCGX-XG4TGsmu3K6Q-GZSz_bZIXguIfDnKrw.jpg" medium="image" />
-    </item>
-    <item>
       <title>[@dailyprompts] ElevenLabs выпустила ElevenAI, голосовой ИИ-ассистент для работы за компьютером</title>
       <link>https://t.me/dailyprompts/10194</link>
       <guid isPermaLink="true">https://t.me/dailyprompts/10194</guid>
@@ -522,8 +986,55 @@ ElevenAI также позволяет вводить текст голосом 
 Приложение доступно (https://elevenlabs.io/elevenai) в раннем доступе.
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 1,340 views</description>
+Source: Telegram @dailyprompts · 1,450 views</description>
       <media:content url="https://cdn4.telesco.pe/file/D6oVm3hItZ3pY_mMJs8aCtEwlghPHJC0HLQSpp68wnz20FnjJQOywmc5ujpUkcCMADxkvjGTdi0ccXmw_xxU-fKjrHScHVserEEqHyJpDYpnn0lZopJHgHuv__y6WP11tqpn_3RYQLd6PRryPMWGK4uCBVs1EmsnJvpgUAGedX1pRFiAxmdfuLgSE3q-Y2CAfx2NvAtCe-rA8bgDIPRjrv6ciNvXv6csHnu9JSruO-UXW9Lls-i1u0gN2z9Wed5pLlB6RJLwsriTyUhFynKQPU9jePr09hjugAjFGaJML57x25iI0KeW8Kk0V1j7p-E-9w5y9FGp8kDHZ8Zg6cUbHw" medium="image" />
+    </item>
+    <item>
+      <title>[Hugging Face Blog] Training the next Olmo with Google Cloud TPUs</title>
+      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+      <description>Training the next Olmo with Google Cloud TPUs
+
+Source: Hugging Face Blog</description>
+    </item>
+    <item>
+      <title>[Habr InfoSec (RU)] Как не спалить свой IP перед AI-провайдерами: гонка DNS, AnyConnect и две сессии WFP</title>
+      <link>https://habr.com/ru/articles/1118526/</link>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1118526/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:11 +0000</pubDate>
+      <description>Туннель поднят, IP-чекер показывает зарубежный адрес, а AI-провайдеры и часть зарубежных сервисов всё равно видят домашний регион. Рядом на том же ноутбуке крутится корпоративный AnyConnect, и переключение маршрутов грозит либо сломать рабочую сеть, либо слить домашний IP через браузер или CLI-агента.
+Для работы с зарубежными AI-провайдерами нужен один постоянный адрес выхода: сами площадки ограничивают доступ по региону и блокируют аккаунты при смене страны входа, поэтому одна случайная утечка домашнего IP может стоить доступа. Отдельно выматывало раздельное туннелирование на клиенте: перед запуском нового инструмента приходилось выяснять его эндпоинты и править списки на ноутбуке. Не открылся сайт: бросаешь задачу, лезешь в правила, переподключаешься.
+Читать: SMHNR, NRPT и две сессии WFP (https://habr.com/ru/articles/1118526/?utm_campaign=1118526&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut)
+
+Source: Habr InfoSec (RU)</description>
+      <media:content url="https://habrastorage.org/extt/6e/4a/45/6e4a458f96cf7b0f3855d2e29eb1683f.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[The Verge AI] Meet the man who designed Anthropic’s wild corporate structure</title>
+      <link>https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei</link>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]
+
+Source: The Verge AI</description>
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" />
+    </item>
+    <item>
+      <title>[Habr InfoSec (RU)] Интернет помнит всё: как устроена защита нашего трафика, что в ней сломается и почему чинить надо уже сейчас</title>
+      <link>https://habr.com/ru/articles/1118516/</link>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1118516/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:51:34 +0000</pubDate>
+      <description>Всё, что вы отправляете в интернет, зашифровано: сообщение в мессенджере, пароль от банка, фотография паспорта. Мы привыкли, что замочек в адресной строке означает «никто посторонний это не прочитает».
+На прошлой неделе выяснилось, что у этого замочка есть срок годности и он может оказаться короче, чем все думали. 5 декабря OpenAI и Anthropic сообщили (https://openai.com/index/joint-statement-recent-advances-cryptography/), что нашли слабые места в математике, на которой держится защита интернета. Подробности они не раскрыли. В те же дни американские ведомства призвали (https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) срочно переходить на новые алгоритмы. Биткоин за четыре дня потерял больше четверти цены, хотя никто ничего не взломал.
+Хуже всего здесь даже не будущий взлом. Зашифрованную переписку можно записать сегодня и расшифровать через десять лет, когда появится способ. То, что уже отправлено, никаким обновлением потом не защитить.
+Я решил посмотреть, готовы ли к этому сайты, которыми мы пользуемся каждый день. Проверил 22 крупный российский сайт: банки, Госуслуги, соцсети, магазины. Новую защиту включили три.
+В этой статье я разберу тему с самого начала и простыми словами: как работает шифрование, что именно в нём может сломаться, чем это чинят и как проверить любой сайт самому.
+Читать далее (https://habr.com/ru/articles/1118516/?utm_campaign=1118516&amp;utm_source=habrahabr&amp;utm_medium=rss#habracut)
+
+Source: Habr InfoSec (RU)</description>
+      <media:content url="https://habrastorage.org/extt/ab/aa/47/abaa47bba72561030e09721b61e393f7.jpg" medium="image" />
     </item>
     <item>
       <title>[@ai4telegram] 🖼 Midjourney выпустили (https://x.com/midjourney/status/2130759354194518145) новый генератор картинок v9.</title>
@@ -537,8 +1048,12 @@ Source: Telegram @dailyprompts · 1,340 views</description>
 ❤️ — да, особый вайб
 👎 — нет, как-то слопово
 
-Source: Telegram @ai4telegram · 6,900 views</description>
+Source: Telegram @ai4telegram · 7,290 views</description>
       <media:content url="https://cdn4.telesco.pe/file/uINA4d6ezhfE4d3Pc4t9H3NnipeOdKkToW0cJ7qK02B6QaFv_InbYcHm8VFTLVAW_uckNAX1BuUa5jK1Fh2mXZOHD7qOLDmbi2e-qr0G2A4uXvuselDyR83tUUD-3sNpVYK_lfWd7uhyTkhlzM8xcP3IsKENtAwHfFFBcBjEcSdFDYJU8pl6iorZVOCCYmxKkA_FbcpRRM0TmqvUkCffc-hE-2CR1aUh_YSweEl4ujjP3e22FVGFdI7dJk2rTJibSZzEdBW-7gi54SJ7JyYAXqpmuyvgzvubmWSP9yyKtH09Huc9e7RrX8PKTIqH1BWx_SIz-g8tn5xnqblOid4jGA.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/ZI8nB4l7xq8JaEZL86K6qS7h2SNCS039mVaSfjdLXk-ciuEuPm3DcqX4lHcLsGJIP1PqvyVHAWsFIP3U_mEBQ9UcdEp95mtrF4ItduRn3EzzQGtndaupE3agtNB75O3P5LEXzqx3OzfjqvNlbpM8Gs9QnEDzt4zCvHubzYsQEuvxdH6D7vA2QNNrZ4dh-tvCKzrfVdYrYcfMD2jeZ_1aeVzAyp7WrO4NhaFqgiOmi_O2-1S-Pe7eIbQDqCTIY3BC5l7fcXXM9icJRdl0RpAgdPSbw_c99NVJNmm_eTuuFiYfLx-uh7X860TE25XvoCEAO68T8alGF9VYPsKaPh7S7A.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/jzVEjU9-qIZ6RxsgNhfpm7g1XyddNxWKYohuRacviqkjyh-hVrhztqoqplYil1TPThaKgV7U03zvIvjAWaRN16R9laCl5zYzu-RR1E1kN76gosOhBL6VkY2bmNeInolRAQ1NiiprUCbpV4YoF21j6PIG3vubrSwOfkduIPFnNb7XVor_ZwWhfwx7jdghK6xvlK3yRozzeOmWGtlfRLOd7sjsSyRLgtEZegF2x7bIXaqx1tHua-eZ4zJWHi8j0VXyetmVTTOeDfgaklhk5rGskSifYu-h_0KGFbpuCT50GKneiyeYDNCVkrU2jo0Tm-58pZWBaTG9PRRM-9oQVgiq-A.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/EvT_zg0v3qN4cJZ20j9M_nTUamRWRVUqrxE8HL-t1gYHb4uTVjiEaIoDJ5gUnqfd-IXA9FA6dixR3Rf9k219yRKF1cF1YSlW7jSsOs_-G_tSDbN6OhNnlVq3POtiB4FAW3tBbNWv7gFHXUXb9UFZGq7HZMemlNi4kSamXiVxLYb9cLnwJ5c-7LLCOe5cDvV3dLeia_rT8VsWXQYcRWuDovbmDuLYz7gWKVZ5YZCYN_n5GNUGXBGjoEpqDkXztYNEY24iKq3-VB4XDvhm94qQOzOAovbW-0EDkcLjgmoJ9G_DVBrWLWdsLituRgKYowZr84sgHLa2_RMQHAZ1a9T1jA.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/A2eEim0pfFrrDP6HjFDM_VP4o-zeScbToq4mA9IJ4WUFV324S6imBC_kw-EuwRUUYDk_1AYoMNQlNsLY4zWZqQskD65ciqxTPAVbeUKJsjFGSkVVf9Cbew_Yzy6ZyCBQueo8qu-JPLoeVeKhd3o-TjYMIyfWiQ_lZl2FZf3uJtgl_rWA4kZiAZkcZ8oZURn2PeAAO2ca4KyBAbiMPK7YdhnrDORC0mibX95-LQPFLZU6E0Z25glu4QHJbI7oLNcVHChoSh-h9NypwG1zwIFWWysssEIJ6Y20NMk0i2qvKSIWzDRJnHORm2aB_8QBVBt7walYgy6moGr8hAF2fQpJ3Q.jpg" medium="image" />
     </item>
     <item>
       <title>[@data_secrets] Клики, деньги, алгоритмы: битва за качество рекомендаций</title>
@@ -550,8 +1065,22 @@ Source: Telegram @ai4telegram · 6,900 views</description>
 Продакты из Авито рассказывают, как перестроили рекомендательную ленту — детали по гипотезам и результаты есть в карточках в канале «ЧТОБЫ ЧТО».
 А за подробностями архитектуры решения, устройством большого эксперимента и выводами команды заглядывайте в статью (https://clc.to/2VquGQ/?erid=2Vtzqvcav9m) ❤️
 
-Source: Telegram @data_secrets · 11,700 views</description>
+Source: Telegram @data_secrets · 12,100 views</description>
       <media:content url="https://cdn4.telesco.pe/file/jRRVr-qxpo59UG87f2wcVI-BII70ww_7bMIUGqDnjqPRkmoOYXCmJyyOrXns4tXrkPoZTkH6RTikEJAeV58FVu9UMb8GYhLJoLEDGKXnM63JL88TsLVSc6NfYlJzgi-h5T6OFRYeCyaKySLcP4tFTB50H0lvLbWb9YmBQ28Ryu325TF94ENWcsUZeM28GVwknmtvLfV-RnEr44doqe5J1_8ZevV1vyMh1xCOmLjZMii3onbgw7FfKIkjEgkVI1l6nNyvsci_VZ_v1dQ3Xremrv49XEQClnWL1OHo8CPEMIXdkUagklmytsSRsqV9NShqtuOMwG3KKnC1Usk4_5zYzw.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[Habr InfoSec (RU)] Что успеет утечь, пока мы ставим патч?</title>
+      <link>https://habr.com/ru/articles/1118510/</link>
+      <guid isPermaLink="true">https://habr.com/ru/articles/1118510/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:44:05 +0000</pubDate>
+      <description>Всем привет. В начале декабря из каждого утюга понеслось, что ИИ вот-вот взломает интернет. OpenAI и Anthropic действительно сообщили, что при тестировании моделей обнаружили слабые места в некоторых криптографических методах. По их оценке, непосредственной угрозы для пользователей сейчас нет. Свои системы они ускоренно переводят на постквантовую криптографию. На Reddit спорят, стоит ли притормозить разработку ИИ или радоваться тому, что проблему нашли исследователи. А у дежурного, который только что получил бюллетень об уязвимости, вопрос проще. Что может отдать сервис прямо сейчас, пока исправление еще не установлено? Совместное заявление OpenAI и Anthropic (https://openai.com/index/joint-statement-recent-advances-cryptography/). Обсуждение на Reddit (https://www.reddit.com/r/technology/comments/1ydofdh/joint_statement_from_openai_and_anthropic/).
+Как раз на примере NGINX хорошо видно, сколько времени проходит от релиза до обновления. Фикс вышел 18 ноября. Из 19 выпусков Linux-дистрибутивов, которые посмотрела команда NGINX, в тот же день его получили четыре. К 24 ноября уже все 19.
+Дальше у каждой команды свое окно обновлений. После раскатки я бы первым делом посмотрел, все ли затронутые узлы уже работают с фиксом. А если через NGINX открывается видеоархив, проверил бы еще две вещи. Открывается ли старая ссылка? Что стало с выгрузкой, которая уже шла?
+Пока патч не установлен, права в конкретных платформах имеет смысл проверить на тестовом событии. В одном из внедрений российскую V1T развернули на Astra Linux в сети заказчика: видео и тревоги передаются внутри этой сети, а доступ к архиву можно ограничить отдельными машинами.
+В ноябрьском отчете Google Threat Intelligence есть наблюдения из реальных атак, в которых ИИ автоматизировал несколько этапов подряд. Самая ранняя попытка эксплуатации PHP2Shell, которую заметила Amazon, датируется 17 октября 2026 года. Исправление вышло через четыре календарных дня. В автопарке это окно легко представить. Архив продолжает р
+
+Source: Habr InfoSec (RU)</description>
+      <media:content url="https://habrastorage.org/extt/8f/00/60/8f0060790e11ce5db777b3b46f9f6883.png" medium="image" />
     </item>
     <item>
       <title>[@zaihuapd] Cloudflare 将于 2027 年 1 月 2 日起在比利时停止提供 1.1.1.1 (http://1.1.1.1/) 公共 DNS 服务</title>
@@ -564,7 +1093,7 @@ Cloudflare 宣布，2027 年 1 月 2 日起停止在比利时提供公共 DNS �
 Cloudflare Blog (https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 🌸 科技圈· 茶馆 · 投稿
 
-Source: Telegram @zaihuapd · 9,430 views</description>
+Source: Telegram @zaihuapd · 9,710 views</description>
     </item>
     <item>
       <title>[@hiaimedia] ❤️ Люди начали расставаться друг с другом через ChatGPT</title>
@@ -582,8 +1111,18 @@ Source: Telegram @zaihuapd · 9,430 views</description>
 👎 — нет, это неуважение к партнеру
 👋 Подпишитесь на Hi, AI!
 
-Source: Telegram @hiaimedia · 31,000 views</description>
+Source: Telegram @hiaimedia · 32,100 views</description>
       <media:content url="https://cdn4.telesco.pe/file/X7NUXzSEoPk2HvG64S9iVSatXHklgd6OyDlFyBXUFdG88E-vpiHTg7UHvZf7aD_bqErrCsLlkPOYWOfWSEr1ZZzp-Dl4pT-vswfYT2Xzvh6sG6BYsSS8vFME3_SdfqgZGqag8L8A3cbYqelULkOej4y8Dtp6pJtZYUp_QmJOFbWC99Ey7iep5AFYX1AcvZVpqz7yWy1AI4NIqZXQZH60uQDUChQkLZi1bUFvMNW6zO_nahUrUKppUbTH9whIuSvAsrVxib8HJ3BqPWqQ0gYh7qqhxC3AgVVMoaQhWGcFcNpn4zA7Xjp_wvCBC_VkU2T0jKDUR3fswrt2zht3g7ZIoQ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[SecurityWeek (AI Threats)] Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</title>
+      <link>https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:28:05 +0000</pubDate>
+      <description>The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.
+The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV (https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/) appeared first on SecurityWeek (https://www.securityweek.com).
+
+Source: SecurityWeek (AI Threats)</description>
     </item>
     <item>
       <title>[@xhqcankao] 美国拟扩大芯片管制 中国誓言将采取反制</title>
@@ -595,7 +1134,7 @@ Source: Telegram @hiaimedia · 31,000 views</description>
 对此，中国商务部发言人表示，中方注意到有关情况。相关法案计划进一步加严芯片和算力对华出口管制，胁迫第三方配合美对华设限，并炮制所谓 “模型提取攻击行为”，威胁施加制裁和限制，性质极其恶劣。中方对此强烈不满，坚决反对。中方将密切关注美国相关法案立法进展和后续实施情况。如美方一意孤行，中国政府必将坚决采取措施予以反制，保护中国企业正当权益。
 —— 新华社 (https://app.xinhuanet.com/news/article.html?articleId=20261210bff32d63e0b244e6a151cd8abcc24ff4)
 
-Source: Telegram @xhqcankao · 3,340 views</description>
+Source: Telegram @xhqcankao · 3,410 views</description>
     </item>
     <item>
       <title>[@open_source_friend] Tetheron — это приложение, которое соединяет Android-смартфон с Linux-десктопом через локальную сеть, предоставляя функциональность, аналогичную Microsoft Phone Link на Windows.</title>
@@ -611,7 +1150,7 @@ https://github.com/tetheron/tetheron
 ================
 Поддержать канал можно на Boosty (https://boosty.to/triangle_black) 👁
 
-Source: Telegram @open_source_friend · 2,870 views</description>
+Source: Telegram @open_source_friend · 3,010 views</description>
       <media:content url="https://cdn4.telesco.pe/file/BbkXVldxTOEDe3Fb4-uhRghECZTo3_th6J_O7N0PdgbHFSYyB4LWDw1wpjFXaTV9-sQENHRcG306IBtQoaVLNsUkc_OqMgVTqkdYfE5yryErhFTQ7DaAanew7s2zdZbSB7T-P647h0Bmo62_ThWtyHCiZgtRoVchPU5Y-eb9W0iWQBp7WqGvwB8PLrp6iiqYtfe4LDIKz4ILHLZMQWVEUIgCW3-vCuiSSz2SeSKRbNB52ewYupwiX-Ks_e4jnajDmf58LGPu0L4dvq92Z0BQbmT4ZkLwE578Mzi-F0KAVwZd6LMIWHAsCBs8hwRRhaS8XejIvQxeR0HMijqChFri8w.jpg" medium="image" />
     </item>
     <item>
@@ -645,7 +1184,7 @@ USDT台 全网最高返水3%每日无上限
 🌐 N1国际网址：   n10086.com (https://n10086.com/)
 🌐 2028体育网址： 20280747.com (https://20280747.com/)
 
-Source: Telegram @aigc1024 · 156 views</description>
+Source: Telegram @aigc1024 · 160 views</description>
       <media:content url="https://cdn5.telesco.pe/file/NnOhea35MGOSegITQDzK2rgcAazywEy3huvFT4-h6QVXDPLUA0N03SoqqLempn8oKNpSrYb03jAZOnUGjWUPSAvk37Oh3u1MWjnhfZ2Ck2ANY81kqUX5Kq17MOXFDK9YbDeXEw35NtsJKVxsc0xoxe-aDWJB6fqhEBKIbL7ktcJDoNs9HUuUutNA5dekJYftTIArEALT7ht9cvj6tpYKNO4T--Rjn9vxnIsY7zENwuyv950cvRLZqxICPzG8KWTFVmix8ZARVP-P1L_hL0gng4oNkTqpdVSYbakL52YwAL07BhNTIPf_XJ_CUhJ5sKixgnGfYuvZrdyW53Ra7VTDyQ" medium="image" />
     </item>
     <item>
@@ -655,8 +1194,21 @@ Source: Telegram @aigc1024 · 156 views</description>
       <pubDate>Thu, 10 Dec 2026 14:47:49 +0000</pubDate>
       <description>Запускать больше одной нейронки в проект было ошибкой... 😂
 
-Source: Telegram @neuraldvig · 7,570 views</description>
+Source: Telegram @neuraldvig · 7,880 views</description>
       <media:content url="https://cdn4.telesco.pe/file/JNH33iQortVyX-apmVX2i1kssTt5Ig3MLoIHVdB-brlScTr-RU7rCQndWaO6XgH9sxGnw-1auBWFcaNCjGSn6kGtuWg2360wQCRmP_KJu_XAcx23_mtpQF6XfJYGHPsQtH0OoiBihp3FtRWO0iI7uUFdZX03ykd1CyCKXStIhuDrKGZj8fQ-PwaRNfu-ix6hsQMKGMiJLGwYmZUqs-9S2UbjEiY10h4tcB4R6-Aon8T9bJ_fiFb32lti97kin5Gu4CrB1Tvlx3wmq-Wmo-8mrhiV68Gh6AHLXHqqvW87LewUArSWveIiU8f6eAJXAY17Ope5LnvjrrEb3oEtXl2bIQ.jpg" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/OSpDynjQRX_m1DguGYHDzKICJA0ajIhYED9MTWf3s-FpSCgzDS_bp8UQj7M46EoQfGfXXQUc5M8CKfjHjct1ltrO0BkskMRLMfiWMLkBlYmpesGtlq3JgGtONmXLX2HrLnEMDYJCcRehMPHTRIaLJfh4Ggvx8otWUxjL_01IFkzochg59ZWfPF03-mNs_o_onbk3nqyAplAp898RGEJhz4eVebq_0W_OFMRVYnpChpk6Hj3pvKCgOpPGeSQluDaj-hsj_w6X0ls6zd6zons86SxGLUj6UgTk4SEUz06R50i0Uh2IWrZJ0tWS9eJn_msyaxB1eHDZYW8jRp0JY6V9uw.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@zaihuapd] 中央经济工作会议提出适当提高城乡居民基础养老金和退休人员基本养老金</title>
+      <link>https://t.me/zaihuapd/45699</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45699</guid>
+      <pubDate>Thu, 10 Dec 2026 14:37:00 +0000</pubDate>
+      <description>中央经济工作会议提出适当提高城乡居民基础养老金和退休人员基本养老金
+中央经济工作会议 2026 年 12 月 9 日至 10 日在北京举行，会议提出适当提高城乡居民基础养老金和退休人员基本养老金，并在年底前向几类困难群众发放一次性生活补助。
+中国新闻网 (https://weibo.com/1784473157/5374643030723419)
+🌸 科技圈· 茶馆 · 投稿
+
+Source: Telegram @zaihuapd · 10,400 views</description>
     </item>
     <item>
       <title>[@cvebird] Github推送中心 @cvebird</title>
@@ -674,18 +1226,6 @@ Source: Telegram @cvebird · 60 views</description>
       <media:content url="https://cdn4.telesco.pe/file/sbCjfGOiQRTd7NkOTIzj4oFgu3bcDzrX_7d-O82UF6KpezPvCtDRHHNrNq9mAN3kw94lqEpdIan718wLl35d7HAccYbmeujYSlpxOb0-1-o8Tz7h4fTjjq_BKsYRNvO1cO8JCfPkYYzVWLD5S_nGwxv0h5nNp6RKgwaug3D34S8hBLiO-bAAN-wEiT_I2jz9mv2Kgp8CzWlvnn6cmrx5bBqO01uKlOIT2Ad2TPAy64rireleNaKTnkWtknAQgBRCUrrc9XRsaVIADDK6c61oUNU8a9rDLqRJ1ZkuRWv8OfI5nGJNKo2XMyIWkwCsPGiuGbnZbSi-EJK7pGC5OICnTQ.jpg" medium="image" />
     </item>
     <item>
-      <title>[@zaihuapd] 中央经济工作会议提出适当提高城乡居民基础养老金和退休人员基本养老金</title>
-      <link>https://t.me/zaihuapd/45699</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45699</guid>
-      <pubDate>Thu, 10 Dec 2026 14:37:00 +0000</pubDate>
-      <description>中央经济工作会议提出适当提高城乡居民基础养老金和退休人员基本养老金
-中央经济工作会议 2026 年 12 月 9 日至 10 日在北京举行，会议提出适当提高城乡居民基础养老金和退休人员基本养老金，并在年底前向几类困难群众发放一次性生活补助。
-中国新闻网 (https://weibo.com/1784473157/5374643030723419)
-🌸 科技圈· 茶馆 · 投稿
-
-Source: Telegram @zaihuapd · 10,100 views</description>
-    </item>
-    <item>
       <title>[@lobushkin] Знакомство с Россией начинается с простых и теплых деталей – семейных традиций, любимых праздников и вкусов, к которым быстро привыкаешь, даже если вырос далеко отсюда.</title>
       <link>https://t.me/lobushkin/9253</link>
       <guid isPermaLink="true">https://t.me/lobushkin/9253</guid>
@@ -694,7 +1234,7 @@ Source: Telegram @zaihuapd · 10,100 views</description>
 Обсудили это с Киалу (https://vk.ru/id227057217) в Национальном центре «Россия (https://vk.ru/gowithrussia)» на Всероссийском патриотическом форуме: узнали (https://vk.ru/rospatriottcentr) какой праздник в России полюбился ему сильнее всего, чем запомнились наши новогодние обычаи и какое блюдо русской кухни напоминает ему о доме.
 @lobushkin
 
-Source: Telegram @lobushkin · 2,200 views</description>
+Source: Telegram @lobushkin · 2,400 views</description>
       <media:content url="https://cdn4.telesco.pe/file/D0eJ7jW4VN6Qr_Txak_qh-S9ecti31PrKGVmBYuO4zE99rsy7-OKahRbjLjKHSjs3c2fleTTQREyDbYTLJVWd5Hfy-7l8MQpLbvUK3TXLnC1h8OhzC9AZf7Tk-Peh_UE1zn87m8_2avW_mp-7CAXV-I15swi2IC1IqVlxi11eMbpGAGc_X_0E4rFwcMBZUDYmm2T6oCAkjuzzdZ5UAzSLQzDVvBwd1YShFgOBLOsQYxuSXzHDEwombrr39jfGpyqNE4thPz5lLgxs-96vJDl_bIyKCSunfb4fgdH8DYJ28vbkSOmgeDP2YuJsKR6kOe0a_sX75UX7UdWpF90dRSTvQ" medium="image" />
     </item>
     <item>
@@ -707,7 +1247,7 @@ Source: Telegram @lobushkin · 2,200 views</description>
 🔗 ： https://pan.quark.cn/s/4df427340d5e
 @meiriyishu
 
-Source: Telegram @aigc1024 · 172 views</description>
+Source: Telegram @aigc1024 · 175 views</description>
       <media:content url="https://cdn5.telesco.pe/file/YG_1SLUFTPcwDR2RnBV2UrHEpjxQmS9yjZUPRe8ObUQh3RGGEaGZlsbflI_F6Q7LoAUi1RsjSZZIr9lJHJ8LnPhTbzVCeb7SiHdpRBZe9PJD-jXsfowjZrrFg1VZtfrVbyjHdgfxNp1ecEUQYBDNemLBeQjCUZTZ6LpYF_eta1uiK-ceAed_cFIIm_sRMXlhRbDGFt2UnOWMR1jruipDwZs8KyjZomQbkrI1Ytea9eTd9bsqb44Hro1YYt-aGd7DWqi7woJ3t3vBjLjbpys4q9tuWfqaNODCA4_vcN5p11QmWafMHWacXef1_0Ic8CUm3sCIgUUSIR9C7xY71hHHNg.jpg" medium="image" />
     </item>
     <item>
@@ -718,7 +1258,7 @@ Source: Telegram @aigc1024 · 172 views</description>
       <description>Anthropic CEO当选《时代》2026年度人物：头脑孤独、最矛盾的AI领导者 (https://www.cnbeta.com.tw/articles/soft/1590248.htm)
 [精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: Telegram @cnbeta_com · 321 views</description>
+Source: Telegram @cnbeta_com · 328 views</description>
       <media:content url="https://cdn4.telesco.pe/file/nbmQ9KHLHjTLoxq0e6X0qS-L9QeIAFjykweKWzxxqoYIMjTWcLHRFHVRKJgciYQuv4YKuvpsNaDwjHazCo6nB_caEdUizouo24Rd_nU5rn6alCD3NzFeRvBzdraUtODPO8MxMySym7nM3zL7VGrvyylzpVQ5pqwaQX_Nt8RP_eMXGCLNFtiAsYzAVuXud64SBewLIYz5EXglQ-YqtQqZwY_kbB04-9wdCfPIRalSsu5Zdvx_T5z9A5PKn2LnItynXzHPGgoHGVi159FYFrBBoYgX8AHI8bQ8mSQO5wZ1qSaBYzw6i9_bxA28jp8UtbA9eCk4zIG-T1zFiQ9NU7Va3g.jpg" medium="image" />
     </item>
     <item>
@@ -729,8 +1269,37 @@ Source: Telegram @cnbeta_com · 321 views</description>
       <description>Anthropic：未发布的模型Model 4 自创了秘密语言“Gaberil” (https://www.cnbeta.com.tw/articles/soft/1590246.htm)
 [精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: Telegram @cnbeta_com · 323 views</description>
+Source: Telegram @cnbeta_com · 327 views</description>
       <media:content url="https://cdn4.telesco.pe/file/mF_AIr5GfzLkxzS9H44KgxgZuz7ejrzwFo8Y5mb5rUfDV6Bgf3aHTz5LmDBMwSZ63bLtPt05nNiOqVmwjVzY_Mzx-pxnN0yi_wU3UWS15uiEbEcvoEPOVPHEDeSPQ3tGdj0ZksUAVmymqnkRxQV_jeYz73f1o859FPGs0EH9g7B5H6zYKeadsVr1OWhjCv8ZQcVRlV_LlM8wMS0pKUyV4EcXAgIGkdq0C6D-xz2IKdDerVWEzfSvXvrYfBnwoIYnInp0jagw50ZVzn4PYXnmoMtrWh3_B3iMbxni8JHcTqdk6z-LlW1_wYYZAecVwOL-brQjle6I5NnRRxV5eYxlsA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[BleepingComputer Security] Nestlé confirms cyberattack impacting customer, partner data</title>
+      <link>https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:04:41 +0000</pubDate>
+      <description>Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]
+
+Source: BleepingComputer Security</description>
+    </item>
+    <item>
+      <title>[The Verge AI] I wore Google’s trendy new AI glasses for a week</title>
+      <link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]
+
+Source: The Verge AI</description>
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" />
+    </item>
+    <item>
+      <title>[WIRED AI] AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps</title>
+      <link>https://www.wired.com/story/flora-ai-ivy-agent/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/flora-ai-ivy-agent/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.
+
+Source: WIRED AI</description>
+      <media:content url="https://media.wired.com/photos/6b1a612927400ffbfdb2a675/master/pass/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png" medium="image" />
     </item>
     <item>
       <title>[@xhqcankao] 前超微电脑销售总监起诉公司，称因警示对华芯片交易被解雇</title>
@@ -742,7 +1311,7 @@ Source: Telegram @cnbeta_com · 323 views</description>
 超微电脑及梁见后已于11月24日申请驳回诉讼，其律师辩称解雇不是非法，且Brown的投诉不属于联邦吹哨人保护范围。被告在12月8日的驳回动议答复中称，该笔高校交易从未发生。Brown表示，他曾向联邦调查人员提供有关涉嫌出口违规的内部销售记录。
 —— CNBC (https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html)
 
-Source: Telegram @xhqcankao · 3,870 views</description>
+Source: Telegram @xhqcankao · 3,940 views</description>
     </item>
     <item>
       <title>[@cvebird] Github推送中心 @cvebird</title>
@@ -784,7 +1353,7 @@ Source: Telegram @cvebird · 55 views</description>
 TIME (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=editorial&amp;utm_content=101226)
 🌸 科技圈· 茶馆 · 投稿
 
-Source: Telegram @zaihuapd · 11,900 views</description>
+Source: Telegram @zaihuapd · 12,200 views</description>
       <media:content url="https://cdn5.telesco.pe/file/sRYBVoeuinSYSS6qsY1GSUzl0Gpv_gcfxGfkUKoiqV2keVMutIIv-5UOC1IY5Y0oKjM1RA35dfsDsh00NGXhfbQ9CxV80SrPyFBqUpoD2GrNVUTyIl-p55pRI-CvTx8-Tf_VQW3RcD2OgVnSzx37yIqoLF_OYSzaUQpQuMnKKJlNxOqnGoYXlKMSGtfbFnHfjQ9x4AhUlkZO37eoc0owBIBKkTltpIZSzmjGNTNig9y16kVRU0hgIMXs2bS0Aq2TIrTXFEpJP3LsDlaNZQDZ9yLC0QdpUD6RN0W7wLuh2xM7k8EeQQBARqrLQABLqNtR0bNUUr98ujDIY2B3hT62pA.jpg" medium="image" />
     </item>
     <item>
@@ -807,7 +1376,7 @@ Source: Telegram @zaihuapd · 11,900 views</description>
 信源 (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 323 views</description>
+Source: Telegram @OneMillion_AI · 335 views</description>
       <media:content url="https://cdn4.telesco.pe/file/eCWIfr1rB9GbEFO8bZBgeMSdulb9zGUcr6eDXAZgeJ8-vEf0y9MUSketSFcG78H63tR455c21A52_XpLIDGwyn5hpbWG2b943pV6pHgeggG4lGmquds7VXSqh5ECC4SWk0hsZSCv_BtGznnw96qBeHtQKZOyoE8sMcf_rwQct_q3cCsX_UlHFHnuzu3Uk83HNpQ0xvE6L2QE676lwYN9m1lMmGEXExgS6MdHzQrhFLp_6EWSNixCjlyGGGi8JgO73jJTakYz60YS-0aQJUi6lXRi2rS6XtK6N46G2UM0C68BFWOlCeL2N8ubNf0vT-Ol5vvqgqEsFE5bH_TjqyYSCg.jpg" medium="image" />
     </item>
     <item>
@@ -821,7 +1390,17 @@ Reuters reports (https://www.reuters.com/world/china/deepseek-weighs-250-billion
 • A filing could land by early February
 • Nothing is confirmed, and DeepSeek hasn't commented on the plan
 
-Source: Telegram @prompt · 285 views</description>
+Source: Telegram @prompt · 298 views</description>
+    </item>
+    <item>
+      <title>[Xakep.ru (RU)] Обход антивирусов на практике. Как VirusTotal устроен изнутри</title>
+      <link>https://xakep.ru/2026/12/10/virustotal-internals/</link>
+      <guid isPermaLink="true">https://xakep.ru/2026/12/10/virustotal-internals/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:30:20 +0000</pubDate>
+      <description>Для подписчиков
+Ты загружаешь файл на VirusTotal и первым делом смотришь, сколько антивирусов подняли тревогу. А что еще можно узнать о программе за одну проверку? По хешам аналитик ищет похожие образцы, а в песочнице видит, что программа делает после запуска. Я разобрал, какие признаки файла сохраняются в его хешах, и отправил на VirusTotal собственного бота, чтобы посмотреть на проверку изнутри.
+
+Source: Xakep.ru (RU)</description>
     </item>
     <item>
       <title>[@xhqcankao] YouTube支持上传iPhone与Apple Vision Pro拍摄的空间视频</title>
@@ -832,7 +1411,7 @@ Source: Telegram @prompt · 285 views</description>
 YouTube已正式支持上传由iPhone和Apple Vision Pro拍摄的空间视频。该平台通过更新帮助页面确认支持MV-HEVC编码的.mov或.mp4格式视频。Google将此格式称为“矩形3D视频”，其区别于此前支持的360度视频。目前，该视频仅能在Apple Vision Pro官方YouTube应用中以空间模式观看，在苹果iPhone、iPad、Mac 及 Apple TV等设备上仍显示为 2D视频。视频上传限制维持在 8K分辨率。除苹果设备外，三星Galaxy XR和Meta Quest 3等支持MV-HEVC编码的设备也可兼容该格式，Meta公司未来的VR眼镜预计也将支持此格式。
 —— MacRumors (https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/)
 
-Source: Telegram @xhqcankao · 4,190 views</description>
+Source: Telegram @xhqcankao · 4,250 views</description>
     </item>
     <item>
       <title>[@OneMillion_AI] 阿里千问发布Qwen-SVG：把画面、动画、字幕和声音写进同一份代码，暂未开源权重</title>
@@ -849,8 +1428,18 @@ Source: Telegram @xhqcankao · 4,190 views</description>
 信源 (https://x.com/Alibaba_Qwen/status/2130971078004724007)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 318 views</description>
+Source: Telegram @OneMillion_AI · 327 views</description>
       <media:content url="https://cdn5.telesco.pe/file/q_NBKu7gVzfptSqEHsEiX_2Fe8K_1CcghciQgc6ZwnnudWd7FD_bn8x4aIDLKYb8eAydyUKqJNkkaqNmg3NcOT3f63t6a_ckW0vOShp2b6xRLf6LKN-uahSOj4JtZcZ-OYc0uJKODUpCF8B0YzreQme7oDPSmTLP4--eZRFJXsHsXBdtZnmdnkSLcI2KrW8jHZHOMGzxNIdydwAJt9mT-kK9SjLH1bJc0s0PuZ7UaLmS4u6v3SHQvzoalLNMfJw7lsZYfxnsCbXajk5tRYWPS0URijdYMoYGZnGV-GWH4ndJpza-1J-Qws5thN1T8imlre_NaSYFVXY-ss1P80qctA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[SecurityWeek (AI Threats)] Nestle Confirms Hackers Accessed Employee and Consumer Data</title>
+      <link>https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
+      <description>The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.
+The post Nestle Confirms Hackers Accessed Employee and Consumer Data (https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/) appeared first on SecurityWeek (https://www.securityweek.com).
+
+Source: SecurityWeek (AI Threats)</description>
     </item>
     <item>
       <title>[@AI_News_CN] 🤖 《时代》周刊评选 Anthropic CEO 达里奥・阿莫代伊为 2026 年度人物</title>
@@ -864,8 +1453,21 @@ TIME (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/?
 🌸 科技圈· 茶馆 · 投稿
 via 在花 🎗️ 科技圈 - Telegram Channel
 
-Source: Telegram @AI_News_CN · 179 views</description>
+Source: Telegram @AI_News_CN · 180 views</description>
       <media:content url="https://cdn4.telesco.pe/file/e1fByvrHpKnMSm37zK31BhoUoUeFgcH4Ahuj2btfx4JUi-4x2HTqvbOAwXwGFF0qKz5OFg5hbkSunZyLFBfWzt8BUNIcm_GBcrmXby1IJB6dnFPZ5ATHfrQu-dr6Ku9aQX5zyFJP15qXxPGQgwRRBYTMp6dds4JBERFuL44HWSvuNadKxSdHFG2UBJgsP4go4GJa-1CLbTDd0qvMNTeJ6uoEGpyM2xvzNOL0n7J9R89I34pPCeBfyomnmUDp805f1HRXWkv3A04VAhMCyxRAyl2TpIRFQV8IZdocJR_t3Jd5zhtcJ-dCKXXf5pOPsZUDygFx5IYmSLe9TzItdzQNnA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@data_secrets] Hugging Face и GitHub могут начать проверять личность пользователей, загружаюших опенсорсные модели</title>
+      <link>https://t.me/data_secrets/10525</link>
+      <guid isPermaLink="true">https://t.me/data_secrets/10525</guid>
+      <pubDate>Thu, 10 Dec 2026 13:25:20 +0000</pubDate>
+      <description>Hugging Face и GitHub могут начать проверять личность пользователей, загружаюших опенсорсные модели
+В США вносят (https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use) просто потрясающий законопроект TRACE Act. В его рамках открытые платформы типа Hugging Face и GitHub хотят обязать проверять личность клиентов, чтобы регистрировать тех, кто скачивает открытые ИИ-модели и инструменты.
+Утверждается, само собой, что все это для безопасности: чтобы отслеживать пользователей мощных моделей и предотвращать злоупотребления. Под закон попадают модели, связанные со "странами, вызывающими беспокойство", то есть в первую очередь китайские. Также попадают модели определенного размера или возможностей, порог будет определять Министерство торговли.
+Закон предусматривает штрафы до 50 000 долларов для платформ, не выполняющих требования, и до 10 000 долларов для пользователей, нарушивших правила.
+
+Source: Telegram @data_secrets · 16,700 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/p4bNgX0cl8ej05P_NnLzLaTq4AFy_jutLhQOTBArcZ1FKKPmPr5DiENN0u3ZN935LODu52TxYbHPYs_dDQ3_9_-uyOIAPZz2UaAm_b7fivN7xE9ksY_2SzFnK9ZmB2hpsa9R3NE8MigD7ig1p04t3ig2qetN-oj-niyAndCuJd_cY6jOYKI33Amnn1zpDetQRBQh18vsosEpdtyEFaKpbKQtg7UaCkMXomnP80h7MmTDK3wh7hFCRI8xMlS-jnIst9I8-0yROE9yi1GF77KvNaebLMIfCC65PdeYWyNjO9INpqDjjAdCr7Ds2h7II4gHEYy1EOFOt47GSZil8Dog4g.jpg" medium="image" />
     </item>
     <item>
       <title>[@ai_exee] Снова в бан?</title>
@@ -881,36 +1483,7 @@ Source: Telegram @AI_News_CN · 179 views</description>
 В политике конфиденциальности прямо говорится: если система безопасности выявит что-то подозрительное, переписку сохранят на два года – а классификаторы при проверке смотрят не только на сам диалог, но и на память о пользователе и загруженные файлы. Механика анализа не раскрывается, но я не исключаю, что поработав один раз над российским веб-сайтом или контентом для магазина в Ozon, можно попасть в зону риска – и пострадать от очередной волны банов.
 Параллельно Anthropic усложнила работу с Claude вообще всем пользователям: с сентября компания добавляет фильтры, которые реагируют на попытки использовать Claude для обучения других моделей. А 8 декабря вышел запрет исп
 
-Source: Telegram @ai_exee · 3,320 views</description>
-    </item>
-    <item>
-      <title>[@data_secrets] Hugging Face и GitHub могут начать проверять личность пользователей, загружаюших опенсорсные модели</title>
-      <link>https://t.me/data_secrets/10525</link>
-      <guid isPermaLink="true">https://t.me/data_secrets/10525</guid>
-      <pubDate>Thu, 10 Dec 2026 13:25:20 +0000</pubDate>
-      <description>Hugging Face и GitHub могут начать проверять личность пользователей, загружаюших опенсорсные модели
-В США вносят (https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use) просто потрясающий законопроект TRACE Act. В его рамках открытые платформы типа Hugging Face и GitHub хотят обязать проверять личность клиентов, чтобы регистрировать тех, кто скачивает открытые ИИ-модели и инструменты.
-Утверждается, само собой, что все это для безопасности: чтобы отслеживать пользователей мощных моделей и предотвращать злоупотребления. Под закон попадают модели, связанные со "странами, вызывающими беспокойство", то есть в первую очередь китайские. Также попадают модели определенного размера или возможностей, порог будет определять Министерство торговли.
-Закон предусматривает штрафы до 50 000 долларов для платформ, не выполняющих требования, и до 10 000 долларов для пользователей, нарушивших правила.
-
-Source: Telegram @data_secrets · 16,400 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/p4bNgX0cl8ej05P_NnLzLaTq4AFy_jutLhQOTBArcZ1FKKPmPr5DiENN0u3ZN935LODu52TxYbHPYs_dDQ3_9_-uyOIAPZz2UaAm_b7fivN7xE9ksY_2SzFnK9ZmB2hpsa9R3NE8MigD7ig1p04t3ig2qetN-oj-niyAndCuJd_cY6jOYKI33Amnn1zpDetQRBQh18vsosEpdtyEFaKpbKQtg7UaCkMXomnP80h7MmTDK3wh7hFCRI8xMlS-jnIst9I8-0yROE9yi1GF77KvNaebLMIfCC65PdeYWyNjO9INpqDjjAdCr7Ds2h7II4gHEYy1EOFOt47GSZil8Dog4g.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@Daily_Writeups] ⤷ Title: How I Found My First Paid Bug ($250 IDOR): A Lesson in Persistence (https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistenc</title>
-      <link>https://t.me/Daily_Writeups/142276</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/142276</guid>
-      <pubDate>Thu, 10 Dec 2026 13:04:26 +0000</pubDate>
-      <description>⤷ Title: How I Found My First Paid Bug ($250 IDOR): A Lesson in Persistence (https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty-5)
-════════════════════════
-𐀪 Author: amineelg
-════════════════════════
-ⴵ Time: Thu, 10 Dec 2026 12:36:20 GMT
-════════════════════════
-⌗ Tags: #bug_bounty_writeup #bug_bounty
-
-Source: Telegram @Daily_Writeups · 49 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/e4-bVfFuqTaRgbZVae1AGqk4aPX6_9dp-a_IoRU77jOBIXxKoWXK_B90osUaPWSdPsDNWzdyBc-CZFLhY6SfWREWMcGrcdXo8ILjnvfOwMmfUSsxFrS0WxulxIfxHD2GM0XAGTcu48Bie8HhwPPb1BXTXX9MW7wXw40GueDft6TDkfYa-ik1FXjPW2eYOldlZpPTPPpKwXyU-fDF6pBYoMac05zMydOW8MHMebYHY0SOU26xVxEFvf7AsCBJeyxhd4XnqJTJdfveQddIe_nuZa5XkOmy-4kAXTA2L_jqIxu1Q_d0DSgWqnEOX1SfDM65C7LXvtVI7dPYk7IPtAUNiQ.jpg" medium="image" />
+Source: Telegram @ai_exee · 3,440 views</description>
     </item>
     <item>
       <title>[@aigc1024] 全新模型 Muse Ember 上线 Cola，定位是美国的 DeepSeek Flash</title>
@@ -923,7 +1496,7 @@ Source: Telegram @Daily_Writeups · 49 views</description>
 欢迎大家多多体验（colaos.ai）
 @aigc1024
 
-Source: Telegram @aigc1024 · 267 views</description>
+Source: Telegram @aigc1024 · 269 views</description>
     </item>
     <item>
       <title>[@ai_machinelearning_big_data] ✔️ TIME назвал главу Anthropic Дарио Амодеи человеком 2026 года</title>
@@ -936,7 +1509,7 @@ Source: Telegram @aigc1024 · 267 views</description>
 Кого бы выбрали вы ?)
 @ai_machinelearning_big_data
 
-Source: Telegram @ai_machinelearning_big_data · 13,700 views</description>
+Source: Telegram @ai_machinelearning_big_data · 14,200 views</description>
       <media:content url="https://cdn4.telesco.pe/file/U2nftMNNywd9eFYR43A_9NR1EekS-pkVWpcwLtDv6F7_keC7pK9-RbepihQYtbTH4OsMNQFfpB2qIPZ-uPWB9nUGLiLVVA3nqCoqu31ahOAE-SA3pO4cj9bkSl6sH5BGYXdiEzl5xoq7BdFi86wgDVlSNFsZ6ipr424K28MwvHKEkV_9PsA9Er17bw6QXMJh49nddvDUKSgr_PHL7kjzf6Yul5JYOPlqHEXW7ziP2ylutAWKaxiKmCI2Tx-PzMBjcS9WT183S_d5e_v0k0I_ztqwzPYxXEDXP6x4oCls0faMYONGgx5xTQxJ07vpzX6RnpR2OyM8qzoMEHaattIJqg.jpg" medium="image" />
     </item>
     <item>
@@ -951,7 +1524,7 @@ Source: Telegram @ai_machinelearning_big_data · 13,700 views</description>
 创业，最终是做自己。
 @aigc1024
 
-Source: Telegram @aigc1024 · 289 views</description>
+Source: Telegram @aigc1024 · 291 views</description>
     </item>
     <item>
       <title>[@zaihuapd] 美两党议员提出《TRACE 法案》监管特定 AI 模型上传下载，开源平台要“KYC”身份核验？</title>
@@ -964,7 +1537,7 @@ Source: Telegram @aigc1024 · 289 views</description>
 Josh Gottheimer (https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) | Semafor (https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use)
 🌸 科技圈· 茶馆 · 投稿
 
-Source: Telegram @zaihuapd · 11,500 views</description>
+Source: Telegram @zaihuapd · 11,700 views</description>
     </item>
     <item>
       <title>[@xhqcankao] 王兴兴：具身智能“GPT时刻”接近临界点</title>
@@ -976,7 +1549,7 @@ Source: Telegram @zaihuapd · 11,500 views</description>
 王兴兴还表示，个人非常看好太空算力。他认为，太空算力解决的问题不只是“算力”本身，最大的意义在于能让人类文明真正变成星际文明。他相信，未来几年人类真的可以发射一台纯粹用于算力的火箭、一艘飞船，飞出太阳系、飞到银河系之外。
 —— 凤凰网科技 (https://ishare.ifeng.com/c/s/v006-_DaQZUji--OFavM-_wAPYu4US1MWxo9MS8O0e73UVPPrlZK3EjGZg661lfGuO3RTFw)
 
-Source: Telegram @xhqcankao · 4,580 views</description>
+Source: Telegram @xhqcankao · 4,640 views</description>
     </item>
     <item>
       <title>[@AI_News_CN] 王兴兴：具身智能“GPT时刻”接近临界点</title>
@@ -989,7 +1562,7 @@ Source: Telegram @xhqcankao · 4,580 views</description>
 —— 凤凰网科技 (https://ishare.ifeng.com/c/s/v006-_DaQZUji--OFavM-_wAPYu4US1MWxo9MS8O0e73UVPPrlZK3EjGZg661lfGuO3RTFw)
 via 风向旗参考快讯 - Telegram Channel
 
-Source: Telegram @AI_News_CN · 191 views</description>
+Source: Telegram @AI_News_CN · 192 views</description>
     </item>
     <item>
       <title>[@learnexploit] 🎮 Fortnite OB Config – Auth Flow Analyzer 🧠</title>
@@ -1004,7 +1577,7 @@ Source: Telegram @AI_News_CN · 191 views</description>
 📁 Download Now
 🚀 Join Us: @LearnExploit
 
-Source: Telegram @learnexploit · 242 views</description>
+Source: Telegram @learnexploit · 250 views</description>
       <media:content url="https://cdn4.telesco.pe/file/acpWyITc0PHdWTAC2hPgRi0Y9-yBITxf0qjWjfFKbQROcQpQIatHE17-idsmdleYZez-mcLPYinSw8vRi23U5AtbAlHakD0idbps9K9fzL2oRBp8S_QffeWbp2QPOtIi_B-SppdnH60-8sUrN8oYIv6V1thQYT7YS2DutqANWwuZWpNxlRscEjl9uIGmOiQiwLHwRNXipE4cEvijzLi8IME_Fe_xeiHCs4nAG0RhTf4qZsiyprQ_f2i-IlBU2J0Nr3iHwcry7W-2aj8Sy7zMKeAIFYLCryt2HQGdfUC4k0ICcxPZ__JWT-vwfLvVMBn5Hta8f5VZKEAzq2GNI-L-qw.jpg" medium="image" />
     </item>
     <item>
@@ -1018,7 +1591,7 @@ Source: Telegram @learnexploit · 242 views</description>
 🍿
 @tips_ai #news
 
-Source: Telegram @tips_ai · 2,730 views</description>
+Source: Telegram @tips_ai · 2,800 views</description>
       <media:content url="https://cdn4.telesco.pe/file/irqAZkUgMmr75i4XSZvuMQhfTBoPeCc6KJYwhhtZWequoZj7yfdA8MfPTM0JM4bGGt6JNCPGrSu1C5H9aFouPKwNnY7HiyMGGjbMzDzuU5rfRZm3974B3VSneFlS54A9jPiuUlJ0DVYcb6Epk5g424zObYzCAeEJCj3DRxvNGNwxvYXn_NvYkhcVhzUC-dxvLy5Vx43Lm4azVbZ1mrk5iiV272XWwVzHQLfbRjzaEdTRC9r-y5LPiDs7jxj79yyFsrr35C7NpwOa91xZkJtF6Q0mBK7SbAqZXMYSTjcj-Lr7wT94oniQp3VbTcP5a6PT1yN9uQNXNkE3ZO5Y9T6olQ.jpg" medium="image" />
     </item>
     <item>
@@ -1037,8 +1610,19 @@ Minis делятся на два типа:
 Google начинает с запуска командных Minis в режиме превью. Персональные агенты и расширенные возможности совместной работы появятся в ближайшие недели.
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 1,770 views</description>
+Source: Telegram @dailyprompts · 1,830 views</description>
       <media:content url="https://cdn4.telesco.pe/file/iT4eL05yEdWLucBUJ3bVOJdb6MqvAjYXl9hUC9Dt96bAJOCNpnmF28-gcEBXc0uN8sZ65cbjhR4gPOcDuEjAEx14vjJ4v6wgW_i8bP3dDZI70xjURLfamxQWSjcELipTEU2On7DY_HTptsYWip41hFLjgcJdXz9OGWb1VyemuL4OzSU6l9k8pHLMRLAhkaA1G2OS5i422vW05wDo78tA6oa_YxnzTbocOIKIASGJZCQk1cZ6InKP9ix8qJxvKb81EfhM0ip4-JVjUvupOju__Y-7RIr8iiVo1MkJM7aHbjm3q1WmP7C6zN9Hvpfe-pBsMlmpg-9jEhBtED69nck0yQ" medium="image" />
+    </item>
+    <item>
+      <title>[The Decoder] How a Swiss startup turned 50,000 neural networks into training data for a single AI model</title>
+      <link>https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/</link>
+      <guid isPermaLink="true">https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:46:43 +0000</pubDate>
+      <description>Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary.
+The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model (https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/) appeared first on The Decoder (https://the-decoder.com).
+
+Source: The Decoder</description>
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg" medium="image" />
     </item>
     <item>
       <title>[@aigc1024] 如果人生可以提前看到不同选择的结局，你会怎么选？</title>
@@ -1085,20 +1669,21 @@ Source: Telegram @dailyprompts · 1,770 views</description>
 两个画面中的女生都拥有真实幸福感。
 42–
 
-Source: Telegram @aigc1024 · 334 views</description>
+Source: Telegram @aigc1024 · 337 views</description>
     </item>
     <item>
-      <title>[@lobushkin] Журнал Time только что назвал (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) человеком года Дарио Амодеи, главу Anthropic и одного из создателей Claude</title>
-      <link>https://t.me/lobushkin/9252</link>
-      <guid isPermaLink="true">https://t.me/lobushkin/9252</guid>
-      <pubDate>Thu, 10 Dec 2026 13:15:37 +0000</pubDate>
-      <description>Журнал Time только что назвал (https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) человеком года Дарио Амодеи, главу Anthropic и одного из создателей Claude. Его описывают как человека, который «делает крупные ставки на пугающее будущее, несмотря на риск ускорить его наступление».
-Одним из главных лиц технологической революции становится человек, который сам регулярно предупреждает человечество о её потенциально катастрофических последствиях и при этом активно приближает её.
-Весьма символичный человек года.
-@lobushkin
+      <title>[@ai_newz] HappyWan подняла лимит до 70 референсов</title>
+      <link>https://t.me/ai_newz/4867</link>
+      <guid isPermaLink="true">https://t.me/ai_newz/4867</guid>
+      <pubDate>Thu, 10 Dec 2026 12:55:59 +0000</pubDate>
+      <description>HappyWan подняла лимит до 70 референсов
+Alibaba выпустили HappyWan, четвёртое поколение Wan. За одну генерацию модель выдаёт до 45 секунд в 1080p со звуком. В QwenCloud такой ролик стоит $9 без входного видео.
+Звук, смена планов по таймкодам и редактирование уже были у Wan 3.0. А вот лимит референсов вырос с 20 до 70. HappyWan принимает до 50 картинок, 10 видео и 10 аудиоклипов. У Seedance 2.5 те же лимиты на видео и аудио, а картинок до 30.
+На слепой арене HappyWan набрала 81% очных голосов против Wan 3.0 и 59% против Seedance 2.5.
+Анонс (https://x.com/HappyWanAI/status/2129968179116113926)
+@ai_newz
 
-Source: Telegram @lobushkin · 3,360 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/YomJoMPENxIo1OwXsYy5c0SgWrKpVdRWl9nO8FaxvF1TDXa6EH5I_HcUjmZPF9ulg8FYjtVWmoqH_iSOTEn2vjWnbv6ICsrcQs7n7IE_Z6d99l7LLhHeI6yTJYr3g1znWt7t_9y-enblX6ZcBks0Cn8SrsszjCrVcrYqXlHIlqz6kRNf_9RXkquEJh_EkzBEsMSzzhSVEsFp59EJiD4peCqzX7A3cXNihTJgVBPTYGJNZnYg8D7OJOQ2nNLXt5Xi03Ve9qLVr3Pa58-saHO5jFtRaRYrPw7YiV4mZibJQb7J6fuK5_xbzt8W806wDCfkaJ9fOuO6FcQYyazIZijhuA.jpg" medium="image" />
+Source: Telegram @ai_newz · 11,700 views</description>
     </item>
     <item>
       <title>[@xinyuanai] 📡 LangCore Live2D Studio：一张设定图变 47 层 Live2D 角色</title>
@@ -1124,42 +1709,8 @@ npm run dev
 发给那个想做 VTuber、正在为 Live2D 建模发愁的朋友。
 🔗 项目传送门：https://github.com/Misakago/langcore-live2d-studio
 
-Source: Telegram @xinyuanai · 674 views</description>
+Source: Telegram @xinyuanai · 687 views</description>
       <media:content url="https://cdn4.telesco.pe/file/UkLq22vW2oZzRNithKaLoXCD3GwnXTL5LWHbzG3jNzNLXvSrMeEZyLDLMmR3wbrCPhGJJPAkJSoqBUNnOu9aVkhnmYSUnsouymRMpb6itRNTigeQxsfaL8wNkK7rrbQPLwCYCO1ZvSXvMKpkOxzni6zHEl0veNAqsYX_Y9bX-MWzvzlc7apM8ALUg_EriGDqCEsXzSN_Kj_yM-0OMT2IS7RJ8tYvXzfiboUC9e41eVzFSbfQJXVVpJbI_dLQFrExm8-D5Pk2wdNTlCNOrkNApVGNVGH3yIs-oxFX-lCuKusKP-IKfZlYdpoUOVJKlMEAGjielhEd4QfrMoV_-JVLCA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@ai_newz] HappyWan подняла лимит до 70 референсов</title>
-      <link>https://t.me/ai_newz/4867</link>
-      <guid isPermaLink="true">https://t.me/ai_newz/4867</guid>
-      <pubDate>Thu, 10 Dec 2026 12:55:59 +0000</pubDate>
-      <description>HappyWan подняла лимит до 70 референсов
-Alibaba выпустили HappyWan, четвёртое поколение Wan. За одну генерацию модель выдаёт до 45 секунд в 1080p со звуком. В QwenCloud такой ролик стоит $9 без входного видео.
-Звук, смена планов по таймкодам и редактирование уже были у Wan 3.0. А вот лимит референсов вырос с 20 до 70. HappyWan принимает до 50 картинок, 10 видео и 10 аудиоклипов. У Seedance 2.5 те же лимиты на видео и аудио, а картинок до 30.
-На слепой арене HappyWan набрала 81% очных голосов против Wan 3.0 и 59% против Seedance 2.5.
-Анонс (https://x.com/HappyWanAI/status/2129968179116113926)
-@ai_newz
-
-Source: Telegram @ai_newz · 11,500 views</description>
-    </item>
-    <item>
-      <title>[@aigc1024] 再次回到最初金色草原岔路口。</title>
-      <link>https://t.me/aigc1024/28040</link>
-      <guid isPermaLink="true">https://t.me/aigc1024/28040</guid>
-      <pubDate>Thu, 10 Dec 2026 13:22:55 +0000</pubDate>
-      <description>45秒：
-再次回到最初金色草原岔路口。
-女生轻轻闭上眼睛，随后睁开眼睛，露出释然的微笑。
-镜头切换至裙摆与鞋子的近景。她坚定地向前迈出一步。
-在尚未揭示她最终选择哪一条道路时切黑。
-全片通过清晰自然的电影剪辑连接三个叙事部分，不使用复杂分屏、镜面人物复制或身体变形。
-始终保持同一名女性面容和身体比例。男主只在第二种人生中出现，保持同一身份。
-服装随场景变化，女主始终穿漂亮裙装，长发和自然美貌保持一致。
-温暖真实的电影摄影、细腻人物微表情、低饱和胶片色彩、优美自然景观。
-使用原创钢琴与弦乐电影配乐，前半段表现奋斗和成长，后半段表现温暖感情，最后音乐开放而充满希望。
-无对白，无旁白，无字幕，无品牌，无已有IP，无虚构水印。
-AI探索 | Hermes/OpenClaw｜优质资源｜优质信息
-
-Source: Telegram @aigc1024 · 269 views</description>
     </item>
     <item>
       <title>[@GodlyNews1] 音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练 (https://www.ithome.com/1/039/781.htm)</title>
@@ -1179,8 +1730,28 @@ via 匿名
 📢 频道: @GodlyNews1
 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 3,400 views</description>
+Source: Telegram @GodlyNews1 · 3,450 views</description>
       <media:content url="https://cdn5.telesco.pe/file/B9g9wXdFpkuSMcvYMv5INTtZlKE6orPs_H-dY53dQCv525sZenZSuVf5wsoiNNt-IQAkFzaRN2hoIT3pKe2uVitiBMqzPbgjVTEbyfl-Khir_JHbOi9XzqTAvNbI0-DKUxEsfGbWzeNOav2HYap7SK_9CgPVUsPyqm01Jibqw3Pn1C7wPtjXvhZWy2HClcOw1qkYCR9tISXsfGPeFNhruXHoxSubmGHe_hMtw0TaTnooFbQ7OEp7-0hZZAVJ_xDuCgc9QkZqC0KoOwhmOIPYqvQYqIwrPqTUf4XBOFN_uUpk78SmKcx3Q43WTb05izmVFMPcVTzrPOYXcNvIk5rOPA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@aigc1024] 再次回到最初金色草原岔路口。</title>
+      <link>https://t.me/aigc1024/28040</link>
+      <guid isPermaLink="true">https://t.me/aigc1024/28040</guid>
+      <pubDate>Thu, 10 Dec 2026 13:22:55 +0000</pubDate>
+      <description>45秒：
+再次回到最初金色草原岔路口。
+女生轻轻闭上眼睛，随后睁开眼睛，露出释然的微笑。
+镜头切换至裙摆与鞋子的近景。她坚定地向前迈出一步。
+在尚未揭示她最终选择哪一条道路时切黑。
+全片通过清晰自然的电影剪辑连接三个叙事部分，不使用复杂分屏、镜面人物复制或身体变形。
+始终保持同一名女性面容和身体比例。男主只在第二种人生中出现，保持同一身份。
+服装随场景变化，女主始终穿漂亮裙装，长发和自然美貌保持一致。
+温暖真实的电影摄影、细腻人物微表情、低饱和胶片色彩、优美自然景观。
+使用原创钢琴与弦乐电影配乐，前半段表现奋斗和成长，后半段表现温暖感情，最后音乐开放而充满希望。
+无对白，无旁白，无字幕，无品牌，无已有IP，无虚构水印。
+AI探索 | Hermes/OpenClaw｜优质资源｜优质信息
+
+Source: Telegram @aigc1024 · 271 views</description>
     </item>
     <item>
       <title>[@hatschannel] 这才是真正的 UX 口牙</title>
@@ -1191,8 +1762,18 @@ Source: Telegram @GodlyNews1 · 3,400 views</description>
 https://icones.js.org/
 https://fixupx.com/Atinux/status/2130962691275792505
 
-Source: Telegram @hatschannel · 941 views</description>
+Source: Telegram @hatschannel · 950 views</description>
       <media:content url="https://cdn4.telesco.pe/file/UrRkxdHnzdgPAoVMbewu1i2NxcKMCZJuCtzviA5APfPyPB36vTWMmGHcbyy8RfInhoFS05R91pvrhDCtOCr63FZ27o67OS8KTQ15ga37uowvy_eEOz8htZ26BFFVs1DCqWKVnr3p2JqX9nE8ZYzvQfAK4cMK7jW7B4o-ttoORMA_3Uaz5xHFahBQQOfayfWesdra6HfQ0FHhlIPIqMak1IeKpescs10lYp0eZwqr6OdmP-PeBl8VXSjuzpydYQ3dVUSyriudfTiZQayP84TL_FvAl9G5Zzpa5r37wutlaojowfGvXzsEPqLuasZ6m-zVbTAmf_DYNXixhJVZOZAk5w" medium="image" />
+    </item>
+    <item>
+      <title>[SecurityWeek (AI Threats)] AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says</title>
+      <link>https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:29:25 +0000</pubDate>
+      <description>The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.
+The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says (https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/) appeared first on SecurityWeek (https://www.securityweek.com).
+
+Source: SecurityWeek (AI Threats)</description>
     </item>
     <item>
       <title>[@xhqcankao] 英伟达芯片在中国黑市上的价格上涨30%</title>
@@ -1204,7 +1785,7 @@ Source: Telegram @hatschannel · 941 views</description>
 知情人士称，过去几周里，代表中国企业的潜在买家与卖家之间流传着大量信息，列出了含有英伟达芯片的现货硬件。据彭博新闻社看到的两条消息，12月初，在微信的私人群组中，英伟达B300服务器的广告报价为每台270万美元，最低起订量为32台。熟悉该报价的人士称，该价格较他们五月在黑市看到的此前210万美元的纪录上涨约30%。
 —— 彭博社 (https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs)
 
-Source: Telegram @xhqcankao · 4,990 views</description>
+Source: Telegram @xhqcankao · 5,040 views</description>
     </item>
     <item>
       <title>[@open_source_friend] Это небольшой, быстрый и тихий веб-браузер для Windows, написанный на Rust, предназначенный для спокойной работы, низкого потребления памяти и настраиваемых макетов.</title>
@@ -1223,7 +1804,7 @@ https://github.com/Naveen-io/sift
 👁 Если у вас плохо прогружаются файлы, всё также доступно в канале в MAX:
 👁 News (https://max.ru/black_triangle_tg) | 👁 Soft (https://max.ru/open_source_friend) | 👁 Hacker (https://max.ru/AliExpress_Hacker)
 
-Source: Telegram @open_source_friend · 3,610 views</description>
+Source: Telegram @open_source_friend · 3,710 views</description>
       <media:content url="https://cdn4.telesco.pe/file/BfDca3gQqhvDRvbDc9YUegRpo6Pa4rb2DUp52fwtet3FI1SWpZw3uchoFoDvVmjBS0BR7lUx0L2PUBPuX1nOu8fuT28IP6_Gj6D5pL-ChgOyVaafQCXFkDU5iZXx5qyRaSm8r-C-vwNEzYH69ki0x8qG3_ti30Oo8QoqERn9Yr-1aPBMgtJ5ZkFgaHgZL0uOpHEPvk2iOfOuOe1mJNRoxK42CJgI2uqUb1CMbT3xgDI6j7CDfpKMRc2AEmEbadgohB7b56Oj2jj8pzLAcq-sxSnsvMJkscNS5Z98ogWBl5ViUzWN7rE6IOHbNDXzQ6PPUPuYsJTkR2N61Z0K32unNg.jpg" medium="image" />
     </item>
     <item>
@@ -1256,22 +1837,8 @@ Source: Telegram @AI_News_CN · 207 views</description>
 🔵 Выбирать, какой трафик передавать на проверку интегрированным решениям: входящий, исходящий или оба направления.
 ➡️ Подробнее обо всех обновлениях (https://bi.zone/catalog/products/mail-security/?utm_source=telegram&amp;utm_medium=post&amp;utm_campaign=mail-security&amp;utm_content=10.12.2026&amp;utm_term=bi.zone&amp;tb=tab4)
 
-Source: Telegram @bizone_channel · 808 views</description>
+Source: Telegram @bizone_channel · 821 views</description>
       <media:content url="https://cdn4.telesco.pe/file/nDwGYT6rPeaTTREr95Ts_DsOqNNVAuuVrMUVYWlW24gDMFKvZwVh_BTO9yQ7ysmpQ0en7tZAIS_UlMLl5Ax3gZAogFoTfsaB4ptwG_LBSxWtp8z-a47NTmGG7iw-84Aafse0KpHE72I_v-7rzx2oM8050ld6D5BS49GoYFSyzu5Cqt7JubvvraHR68EorvlBZRPwaQvlRuI-63wm0CDWxy9KEa1-Inh14rPGQJL5eg_kkdJ6nla8DyaExZU8zwH8xzVUwwCfy_FGxNgWYoSrqqgoiVx-KSa5ghGZmnRAphuKMpXwUylZHsX2Qdps22uhgGUtsGSEyvdZfeHKDzNYVw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@zaihuapd] 小米 18 发布：双 2 亿徕卡影像，国补到手 4999 元起</title>
-      <link>https://t.me/zaihuapd/45696</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45696</guid>
-      <pubDate>Thu, 10 Dec 2026 12:36:56 +0000</pubDate>
-      <description>小米 18 发布：双 2 亿徕卡影像，国补到手 4999 元起
-12 月 10 日晚，小米集团总裁卢伟冰在发布会上推出年度收官旗舰小米 18 标准版。
-新机搭载第六代骁龙 8 至尊版，采用 2nm 工艺，CPU 主频达 5 GHz。屏幕为 6.4 英寸，峰值亮度 4000nits，四边边框均为 0.99 mm。电池容量 7250 mAh，后置徕卡 2 亿像素主摄、2 亿像素潜望长焦和 5000 万像素超广角。
-IT之家 (https://m.ithome.com/html/1040111.htm)
-🌸 科技圈· 茶馆 · 投稿
-
-Source: Telegram @zaihuapd · 12,500 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/WVowJmGtmRwHeM9gVc0kxc-hnp3-ZabNUCKvAKX6VO50pI5FLnR8Lyyup5Dx-2ELKQgXggDtLngNxGK5a_RXvDJX_-xLhK0HHdRqR_0-BSMNuZVyJDKu_z7-K0HYv8FHGmTI961N1Pd-2TvJRcrOI56PDB5WmTqnAgCzglecvqwwSVRK5LMB4xnP2Ip9GFeAv9GYpb2qF98jK-VrTSU7DUNyCjtkUMal9KKQjG75hhB5y1Pco02eFed3dQ9fYDjgfFO6mCRPr0CDZBoG6WqhG-3Es3MDxIvdFT_wqdpED3J3lj6AYD02KWinhnnW1m0F2a58lhPHB7PaZTFSiKgDkw.jpg" medium="image" />
     </item>
     <item>
       <title>[@NewlearnerChannel] 🌃 自留地晚报【12.10】</title>
@@ -1289,7 +1856,7 @@ Source: Telegram @zaihuapd · 12,500 views</description>
 7️⃣ TechCrunch (https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/) 报道，ChatGPT 连续第二年登顶美国区 App Store 免费 iPhone 应用下载榜，Google Gemini 升至第二名
 频道：@NewlearnerChannel
 
-Source: Telegram @NewlearnerChannel · 1,410 views</description>
+Source: Telegram @NewlearnerChannel · 1,430 views</description>
       <media:content url="https://cdn1.telesco.pe/file/tM77703kZ3XpOZFoEdtbuTh7H_lW-a700qm3GFPM1jCWmEYE_iCXGqHru6XgVnf7tlicDwaNqBuabrdKiGJizy4fTiNTB6CLmWoSf97A-sbvGMSnTpeRjjXlq5pvD0atqEZkE8mHTohtlHbKwOSLoWffY_9ovig7XCCThkS6q7Q_k0csSaCDD5KeeMSLg5QI-3pipaG_StGvMbLJVzJNBEWH2U3N1_60nkRUAVaW7y51HBpKzwzdrpbv_C1z2XjUUAMPe9jSFXVWzDP7EB601JM-xX7j-4FX8443YGOCpPlK5GufbU9WZmVZ0S6PuaWOrRmpBJ5nsxo-NSHGDEHZCA.jpg" medium="image" />
     </item>
     <item>
@@ -1304,7 +1871,30 @@ Source: Telegram @NewlearnerChannel · 1,410 views</description>
 Для этого предусмотрено два механизма: ограничение доли вычислительных мощностей, которую крупнейшие ИИ-компании (тратящие более 1 млрд долларов в год на исследования и разработки в сфере ИИ) могут направлять на собственные исследования и разработки вместо обслуживания клиентов, а также введение периода ожидания, прежде чем ИИ-компании смогут использовать новые модели для внутренних ИИ-исследований и разработок. Точный лимит и конкретные цифры в законопроекте пока не указаны, чтобы собрать обратную связь, но они будут внесены до его принятия.
 Идея здесь в том, что если модели начнут быстро развиваться, то для ИИ-компаний будет меньше смысла предоставлять их общественности или вообще кому-то извне, включая аудиторов, и больше — использовать самостоятельно для ускорения программы исследований и разработки. Но вместе с этим у людей вне
 
-Source: Telegram @seeallochnaya · 32,200 views</description>
+Source: Telegram @seeallochnaya · 35,700 views</description>
+    </item>
+    <item>
+      <title>[BleepingComputer Security] ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
+      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
+      <description>ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]
+
+Source: BleepingComputer Security</description>
+    </item>
+    <item>
+      <title>[@denissexy] Пару дней назад в Калифорнии были опубликованы два законопроекта, которые, вероятно, станут самыми значимыми инициативами в сфере регулирования ИИ.</title>
+      <link>https://t.me/denissexy/11863</link>
+      <guid isPermaLink="true">https://t.me/denissexy/11863</guid>
+      <pubDate>Thu, 10 Dec 2026 11:52:02 +0000</pubDate>
+      <description>Пару дней назад в Калифорнии были опубликованы два законопроекта, которые, вероятно, станут самыми значимыми инициативами в сфере регулирования ИИ.
+Первый законопроект — ASSURE Act. По действующему законодательству ИИ-компании обязаны обеспечивать прозрачность своих политик безопасности, описывать как и что они должны тестировать, но нет никаких мер воздействия на случай, если эти политики окажутся слабыми, и отсутствует механизм оценки того, действительно ли они защищают общество. Законопроект станет большим шагом вперед.
+Он гарантирует, что ИИ-компании будут обязаны соблюдать базовые минимальные требования для защиты общества от катастрофических рисков, предоставлять доступ независимым экспертам, чтобы те могли предупредить власти при появлении угроз, а также обеспечивать значительно более высокий уровень прозрачности. Кроме того, он наделяет правительство полномочиями принимать меры в чрезвычайных ситуациях.
+Второй законопроект — закон «О сохранении контроля человека над ИИ» (Keeping Human Control of AI Act), предложенный сенатором Калифорнии. Этот законопроект направлен на «регулирование темпов развития передовых технологий» и предотвращение неконтролируемого рекурсивного самосовершенствования, при котором ИИ используется для создания еще более продвинутых ИИ-систем таким образом, что процесс может выйти из-под контроля человека.
+Для этого предусмотрено два механизма: ограничение доли вычислительных мощностей, которую крупнейшие ИИ-компании (тратящие более 1 млрд долларов в год на исследования и разработки в сфере ИИ) могут направлять на собственные исследования и разработки вместо обслуживания клиентов, а также введение периода ожидания, прежде чем ИИ-компании смогут использовать новые модели для внутренних ИИ-исследований и разработок. Точный лимит и конкретные цифры в законопроекте пока не указаны, чтобы собрать обратную связь, но они будут внесены до его принятия.
+Идея здесь в том, что если модели начнут быстро развиваться, то для ИИ-компаний будет меньше смысла предоставлять их общественности или вообще кому-то извне, включая аудиторов, и больше — использовать самостоятельно для ускорения программы исследований и разработки. Но вместе с этим у людей вне
+
+Source: Telegram @denissexy · 25,300 views</description>
     </item>
     <item>
       <title>[@hatschannel] Qwen 发布 Qwen-SVG 模型，支持 音频/视频/图片/文字 全模态输入、SVG 可视化输出 以码书文、以码传声、以码绘形，完美狙击此前百度发布的文心 Unlimited SVG (只支持图片输入)，吓哭了 前面忘了中间忘了后面忘了，但是百度好死！ src: https://qwen.ai/blog?id=qwen-svg</title>
@@ -1326,8 +1916,9 @@ Source: Telegram @hatschannel · 1,020 views</description>
 前面忘了中间忘了后面忘了，但是百度好死！
 src: https://qwen.ai/blog?id=qwen-svg
 
-Source: Telegram @hatschannel · 1,110 views</description>
+Source: Telegram @hatschannel · 1,120 views</description>
       <media:content url="https://cdn4.telesco.pe/file/J_7ZdaYypAMNwM44aV0E5TfnLXJNwIKUS73ScnoQar_J4xbzAlrkXt1YwwBAIBic_1aBsQl3897ltro0MWV05xuSh8b_4pbnihEAM6CKbGso_lBorGoJTqNOCehJynssKyxvrxlYWfyw45CtJkZCSqcHX63WOWyuNvg0n9u44YAcPEz9HqoTy0pOqHgMriraX_VnrWjMFvy7hODD08G2QPmy5tFTp6Wsx7M_hnXm5_r15z8yXxjVdvcncPbRQwlLZTqcYTGyRfiba1yn5iFWGKr0Q-DMJUzhE6bfCcw7EGR679AdoAp-xOavCNMy6J11VRDtKxibLSHISGkjqHn-uA" medium="image" />
+      <media:content url="https://cdn4.telesco.pe/file/FGY18bbGSappxQETRK6VkGSYgbSeFztZ3mxQwGsJoW1BJ8kS3gTlp4s8LAmy9PYUwDrar5V5ooZ-2IsAbP6HUrLwcDOv1h7jmCa1To4qPvGLn1hkWvbU2CsVXe58gzGen7qO52v6boBrKzXoVGSRLQJlfNfOiRPlAEvg5DKy6HJpqvjP3j-uVygEd9crPfmobAxLcDP8SmS287NEl1BG49bibxyF9Blt2e4esKcS5WVoZj2JkbAephb5wJhWcfO2Vfpo1K6AmfgixivOJhg9lTpEuU8uiDLptRUIC-clxQ6q6I8fzU9iR-VPBKnOfMvUbpHebiD9w_zkfGWzbnsW_w.jpg" medium="image" />
     </item>
     <item>
       <title>[@seeallochnaya] Ещё в этом видео Dwarkesh есть момент (https://youtu.be/f-D4266zN_U?t=413), который, уверен, многие обыватели не понимают и/или пропускают:</title>
@@ -1342,7 +1933,7 @@ Source: Telegram @hatschannel · 1,110 views</description>
 Это следует из недавнего интервью с одним из директоров OpenAI и создателем RLHF (которое привело к появлению ChatGPT) Paul Christiano (момент (https://youtu.be/SyHM5hNPAEo?t=5647)):
 Так что вся надежда сводится к тому, что за три месяца до появления сверхинтеллекта, способного свергнуть правительство, мы бросим ИИ на проработку всех этих разных подходов [к выравниванию ценностей ИИ и людей], у каждого из которых есть шанс в пару процентов потенциально сработать. Есть надежда, что ИИ доведут до ума один из этих подходов и дадут нам решение. И есть надежда, что к тому моменту они все еще будут на нашей стороне и захотят решить эту проблему — причем исключительно так, чтобы это пошло н
 
-Source: Telegram @seeallochnaya · 11,500 views</description>
+Source: Telegram @seeallochnaya · 11,700 views</description>
     </item>
     <item>
       <title>[@xhqcankao] PPSSPP发布2.0版本，引入经典PSP界面并优化非骁龙设备支持</title>
@@ -1354,21 +1945,18 @@ PSP游戏模拟器PPSSPP发布2.0版本，引入经典PSP界面并优化了多�
 此外，针对Mali架构设备，新版本支持自定义Vulkan驱动，预期带来性能提升。该更新还增加了Android上的Oboe音频支持、电视显示模式及ZIP格式存档导出功能，并改善了《战神：斯巴达之魂》等多种游戏的兼容性。首席开发者Henrik Rydgård承认，部分改进通过AI辅助开发实现。
 —— Android Authority (https://www.androidauthority.com/ppsspp-v2-0-psp-emulator-update-3744987/)
 
-Source: Telegram @xhqcankao · 4,880 views</description>
+Source: Telegram @xhqcankao · 4,920 views</description>
     </item>
     <item>
-      <title>[@denissexy] Пару дней назад в Калифорнии были опубликованы два законопроекта, которые, вероятно, станут самыми значимыми инициативами в сфере регулирования ИИ.</title>
-      <link>https://t.me/denissexy/11863</link>
-      <guid isPermaLink="true">https://t.me/denissexy/11863</guid>
-      <pubDate>Thu, 10 Dec 2026 11:52:02 +0000</pubDate>
-      <description>Пару дней назад в Калифорнии были опубликованы два законопроекта, которые, вероятно, станут самыми значимыми инициативами в сфере регулирования ИИ.
-Первый законопроект — ASSURE Act. По действующему законодательству ИИ-компании обязаны обеспечивать прозрачность своих политик безопасности, описывать как и что они должны тестировать, но нет никаких мер воздействия на случай, если эти политики окажутся слабыми, и отсутствует механизм оценки того, действительно ли они защищают общество. Законопроект станет большим шагом вперед.
-Он гарантирует, что ИИ-компании будут обязаны соблюдать базовые минимальные требования для защиты общества от катастрофических рисков, предоставлять доступ независимым экспертам, чтобы те могли предупредить власти при появлении угроз, а также обеспечивать значительно более высокий уровень прозрачности. Кроме того, он наделяет правительство полномочиями принимать меры в чрезвычайных ситуациях.
-Второй законопроект — закон «О сохранении контроля человека над ИИ» (Keeping Human Control of AI Act), предложенный сенатором Калифорнии. Этот законопроект направлен на «регулирование темпов развития передовых технологий» и предотвращение неконтролируемого рекурсивного самосовершенствования, при котором ИИ используется для создания еще более продвинутых ИИ-систем таким образом, что процесс может выйти из-под контроля человека.
-Для этого предусмотрено два механизма: ограничение доли вычислительных мощностей, которую крупнейшие ИИ-компании (тратящие более 1 млрд долларов в год на исследования и разработки в сфере ИИ) могут направлять на собственные исследования и разработки вместо обслуживания клиентов, а также введение периода ожидания, прежде чем ИИ-компании смогут использовать новые модели для внутренних ИИ-исследований и разработок. Точный лимит и конкретные цифры в законопроекте пока не указаны, чтобы собрать обратную связь, но они будут внесены до его принятия.
-Идея здесь в том, что если модели начнут быстро развиваться, то для ИИ-компаний будет меньше смысла предоставлять их общественности или вообще кому-то извне, включая аудиторов, и больше — использовать самостоятельно для ускорения программы исследований и разработки. Но вместе с этим у людей вне
+      <title>[The Decoder] AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics</title>
+      <link>https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/</link>
+      <guid isPermaLink="true">https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:58:48 +0000</pubDate>
+      <description>Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers.
+The article AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics (https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/) appeared first on The Decoder (https://the-decoder.com).
 
-Source: Telegram @denissexy · 22,000 views</description>
+Source: The Decoder</description>
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png" medium="image" />
     </item>
     <item>
       <title>[@data_secrets] Мем: зарплата Хуанга после возвращения составляет (https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) 1 доллар в год</title>
@@ -1379,7 +1967,7 @@ Source: Telegram @denissexy · 22,000 views</description>
 При этом Bloomberg пишет, что до конца 2028 года ему не положено ни дополнительных денежных поощрений, ни акций. Кроме того, когда он уходил, он еще и отказался от активов примерно на $189 млн (оценки варьируются). Надеемся, что хотя бы бесплатные печеньки на кухне в офисе ему выделят.
 А тем временем Колетт Кресс, которая заменяла его 11 дней на посту CEO, получила за это $250 тысяч наличными и RSU с целевой стоимостью $20 млн. А после возвращения Хуанга ей дали еще и удерживающий бонус в размере $15 млн. Такой же бонус получили главный юрист, коммерческий директор и исполнительный вице-президент операционного блока.
 
-Source: Telegram @data_secrets · 16,100 views</description>
+Source: Telegram @data_secrets · 16,300 views</description>
     </item>
     <item>
       <title>[@ai4telegram] 💡 «Новичкам везет» — ни что иное как ошибка выжившего. Из-за особенностей восприятия люди вряд ли заметят 9 из 10 проигравших новичков, но зато внимание точно привлечет один «счаст</title>
@@ -1390,7 +1978,7 @@ Source: Telegram @data_secrets · 16,100 views</description>
 Ко Дню математика в Яндексе запустили проект о том, как знакомые формулы помогают разобраться в повседневных вопросах.
 В этом выпуске Максим Николаев , руководитель программ Яндекса «Науки о данных» и «AI360» в СПбГУ, объясняет, откуда берется представление о везении новичков.
 
-Source: Telegram @ai4telegram · 8,220 views</description>
+Source: Telegram @ai4telegram · 8,310 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Ll3bOcT5ZVTmAI33kxGJ4uQZzFn7TmLdiMPkijCWJv6tRjQr6uc4ABfPeG8LN9IiamLuTSQDi32fjA6TDMrQUGiDJaeKzp0jguPhblVu8GPooe5zUGZ1ipDTbhBrnOJnqmErKGzA1PnlIdTVGlcM59zJlD9acRUPWbKsQx4NTQ_9zx9JL3Z6_coq2g5SrBmXO3R7Fv1xSu1Id2Ge8uHGsO0prPjg8TKd9Udafj7xofgJ75DXYHgRfV6j7doLIwYrHqWRpo-m0UerNuSkoyOfcsngeUZBqqoYqqT1wwkAbtXLGA0Z7XNn5NKH5zrGy1O_fhufqpTRBmQywaiwg7uPCg" medium="image" />
     </item>
     <item>
@@ -1402,7 +1990,7 @@ Source: Telegram @ai4telegram · 8,220 views</description>
 MiniMax Code is an open-source AI coding assistant that helps developers explore code, make changes, run tests, and review work. It can delegate tasks to other agents and manage long-running work. Developers can use it in a terminal, automated workflows, supported editors, or TypeScript and Python applications. It supports MiniMax and compatible third-party AI models, as well as plugins and sandboxed tools. This makes it useful for handling coding tasks and integrating AI assistance into existing development workflows.
 https://github.com/MiniMax-AI/minimax-code
 
-Source: Telegram @githubtrending · 216 views</description>
+Source: Telegram @githubtrending · 223 views</description>
       <media:content url="https://cdn4.telesco.pe/file/JMzoQKEBFEs_OgHav8uuGoHFMI2G9dzRC7mD3cfTrs9Ux1zoLbVKD-eG-nS509VHjww2B1YjdntJtPcqKIif-9VzPZiEgAXnNwKkRj5F0et96yaS-N0WQngrve9-iHg-da7vOpnEnPYSqPa5mTmATV6GLBjCyekuprEihL5YPivISNeodqY1fKkYniEXZQcW9Hv7sO6V__pWoPaL6zCcf4I1C8N1807deSmPh3c-G3D55SajVpThvm82K0-r4mRA0Y22YGdSBPhk4bGMuqC5BawVEpMJ_VynRGUjIrg0DHZoNygCI0lBdPtxKCnDnEvD1yJi8sDLfBKik6usKuq0Gg.jpg" medium="image" />
     </item>
     <item>
@@ -1419,7 +2007,7 @@ via 匿名
 📢 频道: @GodlyNews1
 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 3,140 views</description>
+Source: Telegram @GodlyNews1 · 3,170 views</description>
     </item>
     <item>
       <title>[@ai_machinelearning_big_data] ✔️ Alibaba представила Qwen-SVG - модель, генерирующую изображения, видео и звук в виде кода</title>
@@ -1435,7 +2023,7 @@ GitHub: https://github.com/QwenLM/Qwen-SVG
 @ai_machinelearning_big_data
 #qwen
 
-Source: Telegram @ai_machinelearning_big_data · 16,500 views</description>
+Source: Telegram @ai_machinelearning_big_data · 16,800 views</description>
       <media:content url="https://cdn4.telesco.pe/file/EzufTFWLP0x4ZGrY-Yxkw9kBMn36U_upzVj9nObgU7emuEWzOGdxHiCzxjUaRstI82YGTwWsm_-R0nmS2b5S51UqwmJocyDG8hLUbUsAO453Fje67BCZworikm0BBP-tlQypYFpQ1n7hgUuGzlQqyIaOKzLX2bmdzmmWeqD0DfrFC43P_sW2SZW6N7ZijN583qQ2AjNghvhVF8OFtdnsMF-zqvA8vN4OSMtnLAZPyrAhar-HL0UMC-vrhWIynLoiin5j907DPF9aGtpAnnz8QtPaNo2DTs4KARVKQE2_RjR4fsuOZ7gkBt7g-_jAqmxOAY4DGynuAWRL_kLNvuU7Yg.jpg" medium="image" />
     </item>
     <item>
@@ -1450,7 +2038,7 @@ via 匿名
 📢 频道: @GodlyNews1
 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 2,950 views</description>
+Source: Telegram @GodlyNews1 · 2,970 views</description>
     </item>
     <item>
       <title>[@AI_News_CN] 亚马逊明年起为Alexa智能体推出多款AI硬件设备</title>
@@ -1469,234 +2057,8 @@ OpenAI也计划在明年推出围绕其Dots智能体打造的硬件产品。与�
 与传统聊天机器人不同，AI智能体能够代表用户执行更长期、步骤更多的任务，通常几乎不需要用户介入。
 via cnBeta.COM - 中文业界资讯站 (https://www.cnbeta.com.tw/articles/tech/1590232.htm) (author: 稿源：凤凰网科技)
 
-Source: Telegram @AI_News_CN · 217 views</description>
+Source: Telegram @AI_News_CN · 218 views</description>
       <media:content url="https://cdn4.telesco.pe/file/XCDWSnFYMKQRDjBIULGWAkZrkpDeyNIfTgdceQqVYI1AxkVKfTypwrjGE-n-H09orBXNjuEvkGLSCOhXGx7p-LIM8T_9Ey093vUHD8VaaWliT3_kM5eKP26pbl9CLqY9lEXl39vqOSwmoDYX6bR-SxBmX7aK3Iur01cxKYz24I-dA-YulqsP8FwJ6S8kbHTiOWvoTubbbcKuaC646jsaLu22m7mqAN-MTfZGrQiTGw1uMe3RvEqVN48lOAkxBiZo0MAM2bIlC7m19TifvPAJE5L_7qkWVGurbC7cxLjReX5nRzajBKBb_1YqlEB_vdc12Kos4GYYeaahe0n6LhnpzA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@lobushkin] Россия – большая и многообразная страна, но есть вещи, которые объединяют людей вне зависимости от того, в каком ее уголке они живут.</title>
-      <link>https://t.me/lobushkin/9250</link>
-      <guid isPermaLink="true">https://t.me/lobushkin/9250</guid>
-      <pubDate>Thu, 10 Dec 2026 12:10:07 +0000</pubDate>
-      <description>Россия – большая и многообразная страна, но есть вещи, которые объединяют людей вне зависимости от того, в каком ее уголке они живут.
-Поговорили с телеведущим Вячеславом Макаровым о том, какую роль в этом играет музыка. А еще попросили его назвать песню, которая могла бы объединить всю страну и передать ее характер.
-@lobushkin
-
-Source: Telegram @lobushkin · 4,100 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/SKtFu0p9TPI9T6Vr1SxfgtJj7p7gVUXlXqaTKeH2jM0jtnlDoVccNIwMKoqERgjQ_lshA4Z2IfOT7ecJCQtLaSV2dFgidEB5ABbuluCWsPAA0Djm0ihDBUp5Mqr9ARZhEOuPM6hTPhduONlEma1rwk7WfcsidNsyC4ZkzJHXqLl0eU8Tra2xPoXKUldj5pnswGk9CDhEhw0SdukjX-nVH_xQHPMswqPhgR5H7mJXoGXB6jbnhcQYQIk0RONWwqEDOS9zkFHAgeWRmx5J6l88IfqK323lY3WpfXuhsHTZ_Q7xXAZd1RaLxMrxIQ73wg5_pg8N9ff06pwuPDusYGjA6A" medium="image" />
-    </item>
-    <item>
-      <title>[@AI_News_CN] 消息称 DeepSeek 拟赴科创板上市，目标估值约 2500 亿美元</title>
-      <link>https://t.me/AI_News_CN/47137</link>
-      <guid isPermaLink="true">https://t.me/AI_News_CN/47137</guid>
-      <pubDate>Thu, 10 Dec 2026 12:16:15 +0000</pubDate>
-      <description>消息称 DeepSeek 拟赴科创板上市，目标估值约 2500 亿美元
-路透社 12 月 10 日援引知情人士称，DeepSeek 计划于 2027 年 2 月 6 日前提交上海科创板上市申请，目标估值约 2500 亿美元。
-知情人士预计，若监管审核加快，DeepSeek 有望于 2027 年年中上市，但时间表和估值尚未敲定。DeepSeek 在 2026 年 10 月完成融资后的估值超过 6000 亿元人民币，约合 900 亿美元。
-路透社 (https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
-🌸 科技圈· 茶馆 · 投稿
-via 在花 🎗️ 科技圈 - Telegram Channel
-
-Source: Telegram @AI_News_CN · 179 views</description>
-    </item>
-    <item>
-      <title>[@hiaimedia] 💡 Правда ли, что новичкам везет?</title>
-      <link>https://t.me/hiaimedia/3944</link>
-      <guid isPermaLink="true">https://t.me/hiaimedia/3944</guid>
-      <pubDate>Thu, 10 Dec 2026 11:01:10 +0000</pubDate>
-      <description>💡 Правда ли, что новичкам везет?
-Все знают, что «новичкам везет». Но с точки зрения математики привычная истина — обыкновенный пример «ошибки выжившего», классического искажения отбора.
-Если человек только что узнал правила игры и сразу выиграл, его победа запомнится. Он и сам наверняка о ней расскажет, но десятки проигравших новичков останутся незамеченными.
-Ко Дню математика смотрим проект, в котором математики из Яндекса проверяют привычные убеждения и показывают, как знакомые формулы помогают по-новому взглянуть на повседневные вопросы.
-🎥 В этом выпуске Максим Николаев, руководитель яндексовских программ «Науки о данных» и «AI360» в СПбГУ, разбирает стереотип «новичкам везет».
-А объяснить, откуда берется это ощущение, ему помогают дельфины и телефонные номера ⬆️
-Новичкам везет?
-❤️ — да, это же всем известно
-🤔 — не больше, чем другим
-👋 Подпишитесь на Hi, AI!
-
-Source: Telegram @hiaimedia · 33,600 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/AaSZKsoEaMDmDtFD4_N9S0zsBYhRSO62kj8Yfgmxnna1Yf4OGwbZgXw8Dud1HB1X1maiePTloR6nARYzXQudFLttPNk2rbx68aPVSfnoKovKXACtA1VNyHqA-h9CRG0_MRtBUcGz8iCG6L1CprTgDpF8_r8RReT8xuz8EhjkCyKjF6DKAlOCfzwSkSpGKOXynjN5R04C-UFS9-9LZlFQFC0P2S-6lMgVdEdlS0jpUreVPR9PLlyenLZ0ctEaIpNfiZog8v7QI7DDrlV9ZgpO2bSFCuiN1pwRxyEQz-gOUMZBzepB1JB6QNCqXhEYLQrJfafNrY0m-tRl-afeK00xaw" medium="image" />
-    </item>
-    <item>
-      <title>[@AI_News_CN] 若奥特曼离任，总裁布罗克曼或成 OpenAI 掌门人</title>
-      <link>https://t.me/AI_News_CN/47136</link>
-      <guid isPermaLink="true">https://t.me/AI_News_CN/47136</guid>
-      <pubDate>Thu, 10 Dec 2026 12:11:14 +0000</pubDate>
-      <description>若奥特曼离任，总裁布罗克曼或成 OpenAI 掌门人
-受亏损扩大、公众对 AI 抵触加剧影响，OpenAI 内外部人士正设想“后奥特曼时代”。对手 Anthropic 已抢占付费企业编程市场主导权并于上月率先上市；OpenAI 虽计划数月内 IPO，但奥特曼曾称对担任上市公司 CEO“毫无兴趣”。有接近 OpenAI 管理层的风险投资人直言“萨姆已不再被信任”，认为公司若想重塑信任，需要“一张新面孔”以及能够全身心投入的“创始人能量”。布罗克曼曾在 2023 年底的董事会风波中力挺奥特曼并一度同进退，如今在公司内部被认为处于接掌大权的有利位置。不过，OpenAI 内部对两人的关系及权力格局看法不一。内部人士吐槽，奥特曼常常畅谈宏大叙事，却导致销售团队在推广时连自家究竟在卖什么产品都难以向客户解释清楚。
-—— Futurism (https://futurism.com/artificial-intelligence/openai-replacement-sam-altman) ，金融时报 (https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?shareType=nongift&amp;syn-25a6b1a6=1)
-via 风向旗参考快讯 - Telegram Channel
-
-Source: Telegram @AI_News_CN · 179 views</description>
-    </item>
-    <item>
-      <title>[@dailyprompts] Ideogram открыла веса одной из лучших моделей для редактирования изображений</title>
-      <link>https://t.me/dailyprompts/10189</link>
-      <guid isPermaLink="true">https://t.me/dailyprompts/10189</guid>
-      <pubDate>Thu, 10 Dec 2026 12:02:36 +0000</pubDate>
-      <description>Ideogram открыла веса одной из лучших моделей для редактирования изображений
-Ideogram 4.6 Dev (https://ideogram.ai/models/4.6-dev)это диффузионная модель на 9 млрд параметров, которая объединяет генерацию и редактирование изображений в одном чекпоинте. Поддерживает нативное разрешение 4K до 16 Мп, текстовые инструкции и структурированные запросы в JSON.
-Обычно при каждой новой правке изображения накапливаются артефакты, меняются цвета и внешность персонажей. В демонстрации Ideogram один портрет прошёл 15 последовательных правок без этих проблем.
-Через JSON можно задавать координаты отдельных элементов изображения, перемещать их, менять размеры и переписывать текст, не затрагивая остальную композицию. Также можно использовать несколько референсов для переноса позы, освещения и визуального стиля.
-В рейтинге многоэтапного редактирования изображений оригинальная Ideogram 4.6 занимает первое место, опережая Nano Banana 3. Dev является её открытой версией с небольшими отличиями в системе обработки запросов.
-Опубликованы веса (https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) полной точности, 8-битная и 4-битная версии. Обе квантованные версии помещаются на видеокарту с 24 ГБ видеопамяти. Сообщество уже запустило модель на Mac M1 с 16 ГБ памяти через MLX и реализовало нативную поддержку ComfyUI.
-Генерация изображения на 4 Мп занимает около 67 секунд на RTX 5090 и около 3 минут на RTX 3060.
-Модель можно запускать локально, дообучать на собственных данных и встраивать в продукты.
-dailyprompts.ru (https://dailyprompts.ru/)
-
-Source: Telegram @dailyprompts · 1,880 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/O2GvvYc5og-3Opj6luukoKFay88vuK_1m6F9EhjYGwQuOCUK4HCf5z2j7pt_xK_658j1xQ02S48827_OUgJtK1R2IUrqqAmAsgC1Efh-sZ8f4jw4T375soPzZbY2CagFj2V0sKYKTQZyAouQ1HR1KQa55hK6_JD7eJE8xKGpvmQ8WmPPdrRMB3_eZ98o-ADp631Ebk71tAltlVd1rPuTscoVswUoqxkMEHJpVQ_ZruInTNxHqgcFpe_tUGhjeC3R8UXrrXzeOmmLBDosbsAb7MQkjxEZzRf3mIYIhGTNdXemsSbpXQb3SM5lHy3Wywhpt32Gm7rHAOgwnWPjDUbF7Q" medium="image" />
-    </item>
-    <item>
-      <title>[@cnbeta_com] 美国众议院通过法案 拟禁中国汽车入美至2042年 (https://www.cnbeta.com.tw/articles/soft/1590224.htm)</title>
-      <link>https://t.me/cnbeta_com/480711</link>
-      <guid isPermaLink="true">https://t.me/cnbeta_com/480711</guid>
-      <pubDate>Thu, 10 Dec 2026 12:01:29 +0000</pubDate>
-      <description>美国众议院通过法案 拟禁中国汽车入美至2042年 (https://www.cnbeta.com.tw/articles/soft/1590224.htm)
-[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
-
-Source: Telegram @cnbeta_com · 459 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/fUFbJqNEfYnHSXq3Bc0mtN1nOG91LrO2eEttJBX0bjvkuw5USvUf9E6Gps3mDhohmhfSRsIIGjMRI9zAf1kdQ3RW25_fROsXMuP19_L9PmyDvfptFnQtvfrzN4pObrMzaDdvTWMokrc-Ts7tpKHzqccYuDvpTR42b_GyAJ5hW6aa8YZZobuVebSldYC0IqOWjEpdKA_Jk5xhC5YBbECgNGyyK_5Rn1HcD-z-13sk4wf55V6WtAx4KbZzMzkw6n4jGWd33N012w5qvrEJWf9kcwh_IBmFiuFZq3Tcuggjmz1fYFSk4qxWOt2AIvn0mIUbe8lGlYsMC_sXGfTXGH9eUA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@githubtrending] Salesforce Skills and Plugins Library provides reusable workflows, plugins, and sample apps for building Salesforce applications with AI tools. It covers areas such as Agentforce, </title>
-      <link>https://t.me/githubtrending/16094</link>
-      <guid isPermaLink="true">https://t.me/githubtrending/16094</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:14 +0000</pubDate>
-      <description>#python
-Salesforce Skills and Plugins Library provides reusable workflows, plugins, and sample apps for building Salesforce applications with AI tools. It covers areas such as Agentforce, Lightning apps, Flow, Apex, and Lightning Web Components. The plugins combine skills with tools and workflows for building, testing, and deploying apps. This helps developers turn natural-language requests into Salesforce applications using supported AI coding tools.
-https://github.com/forcedotcom/sf-skills
-
-Source: Telegram @githubtrending · 234 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/NPMb5Lx4h33zMN0VS9DsU6xpi1fXnoUK368vJi4ujhfANc_Atn39HycOATb8Ei0ZKH1K4yX4J44eLLDzbJrhuHxpHhv09O77DpvlEBA534EmwqwNB5q5F07-Acb1mRAnCeNz0afwQC2keiBNCulkOXNQ6rwMI2hwD874F8THmPKKUO8gJbFEvzxYkW9_WwAsCsNDWf6fbbP2f6ypgzZg5gMUep0ua90qXGbqcnKRA2JFIyJUWQn65Tb9nRv-y0noVkZNH5ZvFmS1ofdgYND4ZV_7E68rMHlGLwOKWuSBqUWolfz914gRY-lvEnximgGxpGE1WSL6S24duK7DSKI23Q.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@neurohive] 🎬 FLUX 3.1 Video (https://neurohive.io/ru/novosti/flux-3-1-video/) : топ-1 в генерации видео по мультимодальным референсам на Design Arena</title>
-      <link>https://t.me/neurohive/2056</link>
-      <guid isPermaLink="true">https://t.me/neurohive/2056</guid>
-      <pubDate>Thu, 10 Dec 2026 11:55:32 +0000</pubDate>
-      <description>🎬 FLUX 3.1 Video (https://neurohive.io/ru/novosti/flux-3-1-video/) : топ-1 в генерации видео по мультимодальным референсам на Design Arena
-Black Forest Labs выпустила (https://bfl.ai/blog/flux-3-1-video) модель FLUX 3.1 Video , которая собирает видео со звуком из готовых референсов разных модальностей: в одном запросе можно отправить до восьми изображений, видеоклипов и аудиодорожек. Роль каждого референса указывают в промпте, например: «изображение 1 — женщина, изображение 2 — берег, видео 1 - задний фон».
-Звук теперь есть по умолчанию в каждом ролике, включать его отдельно не нужно. Видеореференс можно использовать, чтобы задать траекторию движения объектов и персонажей. Модель стала лучше сохранять консистентность лиц и внешнего вида товаров.
-Отдельных эндпоинтов под text-to-video, image-to-video и редактирование видео нет: задачу модель выбирает по входным данным. По документации (https://docs.bfl.ai/flux_3_1/flux31_video_overview), ролик длится от 5 до 20 секунд, разрешение - от HD до 4K.
-Результаты на бенчмарках Design Arena (https://intelligence.ai/leaderboard/video/video) :
-• Multimodal to Video : 1-е место, 1400 баллов Elo против 1342 у Seedance 2.5;
-• Multi-Image to Video : 1-е место, 1338 против 1322 у Seedance 2.5;
-• Генерация по тексту : 5-е место, 1363 балла, у FLUX 3 Video 1328;
-• Генерация из одного изображения : 5-е место, 1356 баллов, в 6 баллах от лидера Kling 4.0.
-Скорость выросла в 8 раз. По замерам Design Arena ролик по тексту генерируется за 26 секунд против 208 у FLUX 3 Video.
-Цена за секунду видео : в HD от $0,12 по тексту и $0,13 с референсами, до 23 декабря действует скидка 50%, потом 25% еще на две недели.
-BFL рекомендует собирать сцену из коротких планов и генерировать их по одному, давать на каждый план 1–3 референса и прямо писать в промпте, что брать из каждого файла: персонажа, место, движение или звук. Модель доступна через API BFL (https://docs.bfl.ai/flux_3_1/flux31_video_overview), в веб-версии FLUX Studio (https://flux.bfl.ai/studio/create?model=flux-3.1-video) и на OpenRouter (https://openrouter.ai/black-forest-labs/flux-3-1-video).
-#AInews
-
-Source: Telegram @neurohive · 402 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/pd2--4nWiJMKDFC_qG73DxNd0EwMb0IctpWiICJPxmlMFN1ySeBxhmrY8P1vN-ICf8s_uezT5-GBG_Wq02dtKdjfTkIS1GbN2GEuNrhzFCqUTQXCTbQ5k2bIWN2-XyFb95SM2sP7rJ5W0s-L0YLiNxc5ClJE9JooX5fytQEtHxzgC8i3Jpz_IOTLC4wF_qKbrIwiVyKSUYgpHjhE5NZRkZpfn35cPNLHsgfv8-cCQC0UAVXKScn9ItiHkhkh4-Z6B_hd0dXXHyAn3OSKPp0MLGIM-G8Ah1oFI5MeGsx7BGdYKl-7OyIrAlsPhviIrPSx-f54puAx3zZnCglVx-PHjw" medium="image" />
-    </item>
-    <item>
-      <title>[@githubtrending] #rust #cross_platform #desktop #framework #gpu #gpu_acceleration #gpui #gui #mobile #rust #web</title>
-      <link>https://t.me/githubtrending/16093</link>
-      <guid isPermaLink="true">https://t.me/githubtrending/16093</guid>
-      <pubDate>Thu, 10 Dec 2026 11:30:05 +0000</pubDate>
-      <description>#rust #cross_platform #desktop #framework #gpu #gpu_acceleration #gpui #gui #mobile #rust #web
-GPUI is a free, open-source framework for building user interfaces in Rust. It uses graphics hardware to draw interfaces quickly and supports macOS, Windows, Linux, and web browsers, with experimental iOS support. Developers can create layouts and styles using Rust code and update views when application data changes. GPUI is useful for building responsive apps across desktop and web platforms. It is still evolving, so updates may include changes that break existing code.
-https://github.com/zed-industries/gpui
-
-Source: Telegram @githubtrending · 244 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/qz0Z0Jgr6yd-qZduFyaczhKfCr4KI90Pst3HSDHCTScmsAv1m7ck5MWQQm08g_6k0ca7qWot0rpGvmCKUDN-1iyKQHB9OLch1LZ6eqkunIKXucvvIZS403nsg21X08gWEJpqgm9lPYSCG8QO1Q_kooLT2qdPmrZ4sIGUkqA1h-jRf1cFGBu73AsJUSZ7tsTmqOPA-Ts783OsO2harydLmE8vl0p0cR8q2TyvF9ho0A6Bl-u-XlFaU9Jc52QOnQwTN34cGolOlzmR2qSBX_eU5e1eA2nR-CSiwZGCp0eP4ep8wIhn6EIVZdEzyRiRYnYTSVZYA4l3qtrkjupsaO5c9w.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@ethicalhackingtoday] 𝗗𝗮𝘁𝗮 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 𝗙𝗥𝗘𝗘 𝗢𝗻𝗹𝗶𝗻𝗲 𝗠𝗮𝘀𝘁𝗲𝗿𝗰𝗹𝗮𝘀𝘀 😍</title>
-      <link>https://t.me/EthicalHackingToday/2536</link>
-      <guid isPermaLink="true">https://t.me/EthicalHackingToday/2536</guid>
-      <pubDate>Thu, 10 Dec 2026 10:28:28 +0000</pubDate>
-      <description>𝗗𝗮𝘁𝗮 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 𝗙𝗥𝗘𝗘 𝗢𝗻𝗹𝗶𝗻𝗲 𝗠𝗮𝘀𝘁𝗲𝗿𝗰𝗹𝗮𝘀𝘀 😍
-- Discover how to transition into Data Analytics/Data Science from any career background.
-- Learn how to apply your existing skills &amp; Explore essential tools and technologies.
-​
-Eligibility :- College Students ,Freshers &amp; Working Professionals
-​
-𝗥𝗲𝗴𝗶𝘀𝘁𝗲𝗿 𝗙𝗼𝗿 𝗙𝗥𝗘𝗘 👇 :-
-https://pdlink.in/3VR8Ypl ( Only Limited Slots )
-Date:- 11th December, 2026 Time:- 7:00 PM (IST)
-
-Source: Telegram @ethicalhackingtoday · 299 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/GR9YwQfdWsgHheOjF1O7tOsj_0IBon34PfyWB1F6RO1n6HOr9rsltZY9sjmk_QpTIohovD_IbndBpZKyOZED32BnvfxwKwb0hjHfEtJwMQ2p2AYyHGO49S8LABRUz0oM_Z1xqJZPZmS0xfZaEwQdHAcHuJaq3MzjF65yHDgBrMV5Ov3ZL_GfrBQkVJYnAfX8apyZyMwD5cxsePydmGfn0bYm3PoOjnJfJI5dCx2pX912xB_U95rMhE5nVPvHpXgz_mIY9PLOrWl5RVcgJl1GA8OrGbBss4TgkGpN09ebb9lf23SDLfzdcisPPz8PaCl9e_tTAwMoDc0aKCqHZ636ZQ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@xinyuanai] 📡 Hindsight：会学习的 Agent 记忆系统</title>
-      <link>https://t.me/xinyuanai/1125</link>
-      <guid isPermaLink="true">https://t.me/xinyuanai/1125</guid>
-      <pubDate>Thu, 10 Dec 2026 11:21:01 +0000</pubDate>
-      <description>📡 Hindsight：会学习的 Agent 记忆系统
-AI agent 最大的毛病不是笨，是失忆：每个会话都从零开始，昨天聊过的项目背景、你的偏好、踩过的坑，今天全得重讲一遍。Hindsight 给 agent 加了一层长期记忆：对话被抽成带时间与实体链接的类型化事实，存进 Postgres + pgvector；提问时四路并行检索，回答前再由一个 agentic loop 自己搜集证据、多轮推理。
-✨ 核心亮点：
-▸ retain / recall / reflect 三个方法：存事实、查记忆、推理作答，分工明确
-▸ 四路并行检索：语义、BM25 关键词、实体图谱、时间窗口同时跑，再经 cross-encoder 重排
-▸ 按 token 预算裁剪上下文：不按 top-k，按你给得起的 token 数装填记忆
-▸ 后台 consolidation：零散事实自动去重、合并成带证据与引用数的观察，信念变化留有历史
-▸ 记忆库隔离：每用户 / 每 agent 一个 bank，事实、实体、观察、页面互不串味
-▸ LongMemEval-S 94.6%（次优 74.0%）、LoCoMo 92.0%（次优 80.3%）（官网基准页）
-▸ 25+ LLM 供应商 + Ollama / LM Studio 本地模型，可复用 ChatGPT Plus、Claude Pro 等已有订阅
-▸ MCP server 与 Python、TypeScript、Go 客户端，Claude Code 等 20+ coding agent 一键接入
-🛠 快速上手：pip 安装后填 key 即跑，Docker 部署见 README
-Bash
-pip install hindsight-api
-export HINDSIGHT_API_LLM_API_KEY=sk-xxx
-hindsight-api
-发给那个每天跟 AI 助手重复讲项目背景的朋友。
-🔗 项目传送门：https://github.com/hindsightai/hindsight
-
-Source: Telegram @xinyuanai · 841 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/ttxTaIVSn7mMHMMm-BFyFcg0nlyZYhpmNu30y0Uz0HNKEnwG6QlK936FshtP_ujuYii_vx0y0T4GLM1Q5OEYxdVQ4qeTSL510vNfoeB-WjWxTYUOm1UtXSKx47xIa5MYNDT-n8blG8gduYdODrFerO4qFYQUgaa3aOFZQ6FwToeUCG0UlkfpqwK5yZ6OwUrko_rAO1ezF_68goeuVM7aV5ZN82sVzn1qQfpEYeXV_iMRnbpjX9YZ-neJP9F0pDb2H_Ua_IM4rO-r5XCmk18L7x6Nncq2ejHryWOUBUoHYAe1fH_V8N3qCQm9K5--cgr60_Jf5M-IXWqXKNUDmT2QOg.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@prompt] 🔒 DeepSeek may start holding back open releases, citing safety Bloomberg reports that the lab behind R1, the one that made open weights a Chinese export, is weighing limits on what</title>
-      <link>https://t.me/prompt/1268</link>
-      <guid isPermaLink="true">https://t.me/prompt/1268</guid>
-      <pubDate>Thu, 10 Dec 2026 11:18:29 +0000</pubDate>
-      <description>🔒 DeepSeek may start holding back open releases, citing safety Bloomberg reports that the lab behind R1, the one that made open weights a Chinese export, is weighing limits on what it publishes. Safety is the stated reason. Plenty of fine-tunes, distills…
-
-Source: Telegram @prompt · 414 views</description>
-    </item>
-    <item>
-      <title>[@neuraldvig] Робота уволили из больницы за слишком криповую внешность — китайцы установили (https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60415990/%E6%B1%9F%E8%8B%8F%E5%8C%BB%E9%</title>
-      <link>https://t.me/neuraldvig/12190</link>
-      <guid isPermaLink="true">https://t.me/neuraldvig/12190</guid>
-      <pubDate>Thu, 10 Dec 2026 10:51:38 +0000</pubDate>
-      <description>Робота уволили из больницы за слишком криповую внешность — китайцы установили (https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60415990/%E6%B1%9F%E8%8B%8F%E5%8C%BB%E9%99%A2%E4%BB%BF%E7%9C%9F%E6%9C%BA%E6%A2%B0%E4%BA%BA%E9%81%AD%E6%8A%95%E8%AF%89%E5%BC%95%E5%8F%91-%E6%81%90%E6%80%96%E8%B0%B7%E6%95%88%E5%BA%94-%E5%8C%BB%E9%99%A2%E6%80%A5%E6%92%A4%E8%B5%B0-%E6%9C%89%E7%89%87) гуманоида для консультации пациентов, но что-то пошло не так 😔
-Железяка с опущенной головой встречала посетителей у эскалатора, превратив поход к врачу в хоррор. После жалобы пациента робота оперативно убрали.
-Клиника расположена в зловещей долине 😁
-
-Source: Telegram @neuraldvig · 10,000 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/JgtcJpawB8mbTMC1M4RnAvZ_wPJpw4DdpxD71kUapyzMuJOXFlipOd0rGjoZbqC_875Md3Bp3n4TKMJ0UZoGfvRQRgT7A3i703uHzJnJxNpKBjL0BWYid5PeMA89f388UytnOS4jqDJ85xkaPPBS4pyHD-YMPUfrEv351cHH5CnRSL3EslkAJUzbzK4DRKFQLUD879eEDTmuUO_z7Y0lR1Wt8CBxgU3N2LZ1KTDN89960OonKh0IaZqrZcgKdxodn6qtBabgRTXMwXwnfY9Y6lNy79CN0pDP1xLyaz04St_vt5lHP3IJzC2M1MTNx0kEDPXET3S0sgt9nC8pmQdYHQ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@OneMillion_AI] Anthropic联合OpenAI等推出Agent开放授权标准WAG，用短期独立凭证替代共享密钥</title>
-      <link>https://t.me/OneMillion_AI/6527</link>
-      <guid isPermaLink="true">https://t.me/OneMillion_AI/6527</guid>
-      <pubDate>Thu, 10 Dec 2026 11:10:09 +0000</pubDate>
-      <description>Anthropic联合OpenAI等推出Agent开放授权标准WAG，用短期独立凭证替代共享密钥
-Anthropic 在 Claude Tag 和 Claude Managed Agents 中推出开放授权标准 Workload Authorization Grant（简称 WAG）。这套基于 OAuth 的标准由 Anthropic 发起，联合 OpenAI 及身份安全厂商 Okta、Ping Identity、Defakto 的工程师共同起草，让企业里的每个 Agent 都能凭独立身份接入外部系统。
-WAG 用平台按需签发的短期凭证，取代了团队常用的共享静态密钥。业务系统只需提前认准 Agent 平台或身份服务商的签名，以后再添新 Agent 不用逐个建号。每次调接口前，平台会给单个 Agent 现签一张带专属编号的短期凭证，在 Claude Managed Agents 里有效期最长 45 秒；业务系统验明来源后，再按自家规则放行临时访问权限。这样每笔操作都能追到具体 Agent，停掉其中一个也不会影响其他任务。
-监控和分析平台 Datadog、PostHog 的 MCP 服务器，以及 Defakto 已支持 WAG，Okta 正在开发中，美国医疗连锁巨头 CVS Health 也已用它连接内部 MCP 服务器。
-信源 (https://x.com/ClaudeDevs/status/2130359349377986909)
-动察 Beating 频道 · 动察 Beating 交流群
-
-Source: Telegram @OneMillion_AI · 476 views</description>
-    </item>
-    <item>
-      <title>[@ai_newz] RWB выложила в опенсорс BerryLM OS — младшую модель семейства BerryLM, которую инженеры компании обучили сами: от претрейна до SFT, в том числе на русскоязычных датасетах. Лицензия</title>
-      <link>https://t.me/ai_newz/4866</link>
-      <guid isPermaLink="true">https://t.me/ai_newz/4866</guid>
-      <pubDate>Thu, 10 Dec 2026 10:35:10 +0000</pubDate>
-      <description>RWB выложила в опенсорс BerryLM OS — младшую модель семейства BerryLM, которую инженеры компании обучили сами: от претрейна до SFT, в том числе на русскоязычных датасетах. Лицензия Apache 2.0, веса лежат на Hugging Face.
-Под капотом довольно обычная MoE-архитектура с гибридным аттеншеном: на каждый слой полноценного аттеншена идёт три слоя KDA (Kimi Delta Attention). У модели 18B параметров, из которых всего 3 миллиарда активных, так что модель очень нетребовательна по железу, даже с максимальным контекстом в 256к токенов.
-На открытом бенчмарке MERA для русскоязычных моделей она показывает результаты на уровне зарубежных аналогов того же размера, а местами обгоняет их при меньшем числе активных параметров. Семейство BerryLM уже работает в продуктах Wildberries: в ИИ-ассистенте для покупателей, поиске и сравнении товаров и инструментах для продавцов.
-Веса (https://huggingface.co/rwb-ai/BerryLM-OS)
-@ai_newz
-
-Source: Telegram @ai_newz · 14,900 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/k0hLqKeBVYEQoSNh50NUMKeWkVN3trYGwtQeXS3jOfYEe6JRQGPGdhza5y1fdPADEYwBECTiEgc13ACT02MFXD2bieOxG_Fv4J1oHkR6fPZgl-UW78gibKSm8o1XPdOKAvzja_EJfc6xYvlTw1j1LrPuliT3Ws-aVVwx5abngfiDW1QTzlcgdrJHOwb2jJR-1sqjE-9-XnqPxynRTzri_mn9ONjIv2pkpXpx0hZXDew8CTyE9eesFMSG-SE5JNsZJJjk1Ml0k_Fegns-hvH6PnhjzWg_gTIKWqGp0MYRtKZ3e8_gvSAKRoAjrpvNlCJYOzY_SqZB_mfbmokRwc7X3g.jpg" medium="image" />
     </item>
   </channel>
 </rss>
