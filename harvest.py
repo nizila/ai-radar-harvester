@@ -83,252 +83,90 @@ X_RSS_MIRRORS = [
     "https://lightbrd.com/{user}/rss",
 ]
 
-# All 61 curated RSS/Atom feeds scanned concurrently every 30 minutes
+# All 82 curated + underground + PoC/Nuclei RSS/Atom feeds scanned concurrently every 30 minutes
 RSS_FEEDS = [
-    {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/rss.xml"
-    },
-    {
-        "name": "Google Research",
-        "url": "https://research.google/blog/rss/"
-    },
-    {
-        "name": "Google AI",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
-    },
-    {
-        "name": "Hugging Face Blog",
-        "url": "https://huggingface.co/blog/feed.xml"
-    },
-    {
-        "name": "Mistral AI News",
-        "url": "https://mistral.ai/news/rss"
-    },
-    {
-        "name": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/feed/"
-    },
-    {
-        "name": "AWS Machine Learning",
-        "url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-        "name": "Cloudflare AI",
-        "url": "https://blog.cloudflare.com/tag/ai/rss/"
-    },
-    {
-        "name": "Apple Machine Learning Research",
-        "url": "https://machinelearning.apple.com/rss.xml"
-    },
-    {
-        "name": "GitHub AI and ML",
-        "url": "https://github.blog/ai-and-ml/feed/"
-    },
-    {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-    },
-    {
-        "name": "The Verge AI",
-        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-    },
-    {
-        "name": "Ars Technica AI",
-        "url": "https://arstechnica.com/ai/feed/"
-    },
-    {
-        "name": "WIRED AI",
-        "url": "https://www.wired.com/feed/tag/ai/latest/rss"
-    },
-    {
-        "name": "MIT Technology Review AI",
-        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
-    },
-    {
-        "name": "MIT News AI",
-        "url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-    },
-    {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/feed/"
-    },
-    {
-        "name": "MarkTechPost",
-        "url": "https://www.marktechpost.com/feed/"
-    },
-    {
-        "name": "arXiv Artificial Intelligence",
-        "url": "https://rss.arxiv.org/rss/cs.AI"
-    },
-    {
-        "name": "BAIR Blog",
-        "url": "https://bair.berkeley.edu/blog/feed.xml"
-    },
-    {
-        "name": "Simon Willison — LLMs",
-        "url": "https://simonwillison.net/tags/llms.atom"
-    },
-    {
-        "name": "Ahead of AI — Sebastian Raschka",
-        "url": "https://magazine.sebastianraschka.com/feed"
-    },
-    {
-        "name": "Interconnects — AI analysis",
-        "url": "https://www.interconnects.ai/feed"
-    },
-    {
-        "name": "Import AI — Jack Clark",
-        "url": "https://importai.substack.com/feed"
-    },
-    {
-        "name": "Anthropic News (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/anthropic-news.xml"
-    },
-    {
-        "name": "Anthropic Research (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/anthropic-research.xml"
-    },
-    {
-        "name": "Claude News (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/claude-news.xml"
-    },
-    {
-        "name": "Cohere Blog (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/cohere-blog.xml"
-    },
-    {
-        "name": "AISI Blog (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/aisi-blog.xml"
-    },
-    {
-        "name": "Cosine Blog (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/cosine-blog.xml"
-    },
-    {
-        "name": "TLDR AI (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/tldr-ai.xml"
-    },
-    {
-        "name": "SpaceX AI News (AI RSS Feeds)",
-        "url": "https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/spacex-ai-news.xml"
-    },
-    {
-        "name": "Product Hunt AI",
-        "url": "https://www.producthunt.com/feed?category=artificial-intelligence"
-    },
-    {
-        "name": "The Rundown AI",
-        "url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml"
-    },
-    {
-        "name": "The Hacker News (AI Security)",
-        "url": "https://feeds.feedburner.com/TheHackersNews"
-    },
-    {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/rss.xml"
-    },
-    {
-        "name": "SecurityWeek (AI Threats)",
-        "url": "https://www.securityweek.com/feed/"
-    },
-    {
-        "name": "Habr InfoSec (RU)",
-        "url": "https://habr.com/ru/rss/hubs/infosecurity/articles/all/"
-    },
-    {
-        "name": "Xakep.ru (RU)",
-        "url": "https://xakep.ru/feed/"
-    },
-    {
-        "name": "Awesome Uncensored AI Models (GitHub)",
-        "url": "https://github.com/Anil-matcha/awesome-uncensored-ai-models/commits.atom"
-    },
-    {
-        "name": "Awesome AI Pentesting (GitHub)",
-        "url": "https://github.com/skyvanguard/awesome-ai-pentesting/commits.atom"
-    },
-    {
-        "name": "Awesome LLM Red Teaming (GitHub)",
-        "url": "https://github.com/user1342/Awesome-LLM-Red-Teaming/commits.atom"
-    },
-    {
-        "name": "Awesome LLM Security Tools (GitHub)",
-        "url": "https://github.com/d1pakda5/awesome-llm-security-tool/commits.atom"
-    },
-    {
-        "name": "Red-Team ArXiv Paper Updates (GitHub)",
-        "url": "https://github.com/chen37058/Red-Team-Arxiv-Paper-Update/commits.atom"
-    },
-    {
-        "name": "DeepDarkCTI Dark Web Sources (GitHub)",
-        "url": "https://github.com/fastfire/deepdarkCTI/commits.atom"
-    },
-    {
-        "name": "Exploit-DB Official RSS",
-        "url": "https://www.exploit-db.com/rss.xml"
-    },
-    {
-        "name": "BleepingComputer Security",
-        "url": "https://www.bleepingcomputer.com/feed/"
-    },
-    {
-        "name": "Packet Storm Exploits",
-        "url": "https://rss.packetstormsecurity.com/files/tags/exploit/"
-    },
-    {
-        "name": "Zero Day Initiative (ZDI)",
-        "url": "https://www.zerodayinitiative.com/rss/published/"
-    },
-    {
-        "name": "OpenNet.ru InfoSec (RU)",
-        "url": "https://www.opennet.ru/opennews/opennews_sec.rss"
-    },
-    {
-        "name": "Qoder Official Announcements",
-        "url": "https://forum.qoder.com/c/announcements/7.rss"
-    },
-    {
-        "name": "Agentic Index Coding Agents",
-        "url": "https://agenticindex.io/feeds/coding-agents.xml"
-    },
-    {
-        "name": "FreeTokens AI Credits (GitHub)",
-        "url": "https://github.com/luongnv89/freetokens/commits.atom"
-    },
-    {
-        "name": "Free AI API Quotas (GitHub)",
-        "url": "https://github.com/alexlifexyz/free-ai-quota/commits.atom"
-    },
-    {
-        "name": "Free LLM API Resources (GitHub)",
-        "url": "https://github.com/raullenchai/free-llm-api-resources/commits.atom"
-    },
-    {
-        "name": "Free AI APIs 100+ (GitHub)",
-        "url": "https://github.com/OuterSpacee/free-ai-apis/commits.atom"
-    },
-    {
-        "name": "Free AI API Credits Dir (GitHub)",
-        "url": "https://github.com/abhiworkspace-atomic/free-ai-api-credits/commits.atom"
-    },
-    {
-        "name": "Awesome Free AI Credits (GitHub)",
-        "url": "https://github.com/aifree-dev/awesome-free-ai-credits/commits.atom"
-    },
-    {
-        "name": "Bootstrapped AI Credits (GitHub)",
-        "url": "https://github.com/aidenixai/bootstrapped-credits/commits.atom"
-    },
-    {
-        "name": "GitHub Black Friday Deals (mRs)",
-        "url": "https://github.com/mRs-/Black-Friday-Deals/commits/master.atom"
-    },
-    {
-        "name": "GitHub Black Friday Deals (Pimjo)",
-        "url": "https://github.com/Pimjo/black-friday-deals/commits/main.atom"
-    }
+    {'name': 'Google DeepMind', 'url': 'https://deepmind.google/blog/rss.xml'},
+    {'name': 'Google Research', 'url': 'https://research.google/blog/rss/'},
+    {'name': 'Google AI', 'url': 'https://blog.google/innovation-and-ai/technology/ai/rss/'},
+    {'name': 'Hugging Face Blog', 'url': 'https://huggingface.co/blog/feed.xml'},
+    {'name': 'Mistral AI News', 'url': 'https://mistral.ai/news/rss'},
+    {'name': 'NVIDIA Blog', 'url': 'https://blogs.nvidia.com/feed/'},
+    {'name': 'AWS Machine Learning', 'url': 'https://aws.amazon.com/blogs/machine-learning/feed/'},
+    {'name': 'Cloudflare AI', 'url': 'https://blog.cloudflare.com/tag/ai/rss/'},
+    {'name': 'Apple Machine Learning Research', 'url': 'https://machinelearning.apple.com/rss.xml'},
+    {'name': 'GitHub AI and ML', 'url': 'https://github.blog/ai-and-ml/feed/'},
+    {'name': 'TechCrunch AI', 'url': 'https://techcrunch.com/category/artificial-intelligence/feed/'},
+    {'name': 'The Verge AI', 'url': 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml'},
+    {'name': 'Ars Technica AI', 'url': 'https://arstechnica.com/ai/feed/'},
+    {'name': 'WIRED AI', 'url': 'https://www.wired.com/feed/tag/ai/latest/rss'},
+    {'name': 'MIT Technology Review AI', 'url': 'https://www.technologyreview.com/topic/artificial-intelligence/feed'},
+    {'name': 'MIT News AI', 'url': 'https://news.mit.edu/rss/topic/artificial-intelligence2'},
+    {'name': 'The Decoder', 'url': 'https://the-decoder.com/feed/'},
+    {'name': 'MarkTechPost', 'url': 'https://www.marktechpost.com/feed/'},
+    {'name': 'arXiv Artificial Intelligence', 'url': 'https://rss.arxiv.org/rss/cs.AI'},
+    {'name': 'BAIR Blog', 'url': 'https://bair.berkeley.edu/blog/feed.xml'},
+    {'name': 'Simon Willison — LLMs', 'url': 'https://simonwillison.net/tags/llms.atom'},
+    {'name': 'Ahead of AI — Sebastian Raschka', 'url': 'https://magazine.sebastianraschka.com/feed'},
+    {'name': 'Interconnects — AI analysis', 'url': 'https://www.interconnects.ai/feed'},
+    {'name': 'Import AI — Jack Clark', 'url': 'https://importai.substack.com/feed'},
+    {'name': 'Anthropic News (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/anthropic-news.xml'},
+    {'name': 'Anthropic Research (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/anthropic-research.xml'},
+    {'name': 'Claude News (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/claude-news.xml'},
+    {'name': 'Cohere Blog (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/cohere-blog.xml'},
+    {'name': 'AISI Blog (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/aisi-blog.xml'},
+    {'name': 'Cosine Blog (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/cosine-blog.xml'},
+    {'name': 'TLDR AI (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/tldr-ai.xml'},
+    {'name': 'SpaceX AI News (AI RSS Feeds)', 'url': 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/spacex-ai-news.xml'},
+    {'name': 'Product Hunt AI', 'url': 'https://www.producthunt.com/feed?category=artificial-intelligence'},
+    {'name': 'The Rundown AI', 'url': 'https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml'},
+    {'name': 'The Hacker News (AI Security)', 'url': 'https://feeds.feedburner.com/TheHackersNews'},
+    {'name': 'Dark Reading', 'url': 'https://www.darkreading.com/rss.xml'},
+    {'name': 'SecurityWeek (AI Threats)', 'url': 'https://www.securityweek.com/feed/'},
+    {'name': 'Habr InfoSec (RU)', 'url': 'https://habr.com/ru/rss/hubs/infosecurity/articles/all/'},
+    {'name': 'Xakep.ru (RU)', 'url': 'https://xakep.ru/feed/'},
+    {'name': 'Awesome Uncensored AI Models (GitHub)', 'url': 'https://github.com/Anil-matcha/awesome-uncensored-ai-models/commits.atom'},
+    {'name': 'Awesome AI Pentesting (GitHub)', 'url': 'https://github.com/skyvanguard/awesome-ai-pentesting/commits.atom'},
+    {'name': 'Awesome LLM Red Teaming (GitHub)', 'url': 'https://github.com/user1342/Awesome-LLM-Red-Teaming/commits.atom'},
+    {'name': 'Awesome LLM Security Tools (GitHub)', 'url': 'https://github.com/d1pakda5/awesome-llm-security-tool/commits.atom'},
+    {'name': 'Red-Team ArXiv Paper Updates (GitHub)', 'url': 'https://github.com/chen37058/Red-Team-Arxiv-Paper-Update/commits.atom'},
+    {'name': 'DeepDarkCTI Dark Web Sources (GitHub)', 'url': 'https://github.com/fastfire/deepdarkCTI/commits.atom'},
+    {'name': 'Exploit-DB Official RSS', 'url': 'https://www.exploit-db.com/rss.xml'},
+    {'name': 'BleepingComputer Security', 'url': 'https://www.bleepingcomputer.com/feed/'},
+    {'name': 'Packet Storm Exploits', 'url': 'https://rss.packetstormsecurity.com/files/tags/exploit/'},
+    {'name': 'Zero Day Initiative (ZDI)', 'url': 'https://www.zerodayinitiative.com/rss/published/'},
+    {'name': 'OpenNet.ru InfoSec (RU)', 'url': 'https://www.opennet.ru/opennews/opennews_sec.rss'},
+    {'name': 'Qoder Official Announcements', 'url': 'https://forum.qoder.com/c/announcements/7.rss'},
+    {'name': 'Agentic Index Coding Agents', 'url': 'https://agenticindex.io/feeds/coding-agents.xml'},
+    {'name': 'FreeTokens AI Credits (GitHub)', 'url': 'https://github.com/luongnv89/freetokens/commits.atom'},
+    {'name': 'Free AI API Quotas (GitHub)', 'url': 'https://github.com/alexlifexyz/free-ai-quota/commits.atom'},
+    {'name': 'Free LLM API Resources (GitHub)', 'url': 'https://github.com/raullenchai/free-llm-api-resources/commits.atom'},
+    {'name': 'Free AI APIs 100+ (GitHub)', 'url': 'https://github.com/OuterSpacee/free-ai-apis/commits.atom'},
+    {'name': 'Free AI API Credits Dir (GitHub)', 'url': 'https://github.com/abhiworkspace-atomic/free-ai-api-credits/commits.atom'},
+    {'name': 'Awesome Free AI Credits (GitHub)', 'url': 'https://github.com/aifree-dev/awesome-free-ai-credits/commits.atom'},
+    {'name': 'Bootstrapped AI Credits (GitHub)', 'url': 'https://github.com/aidenixai/bootstrapped-credits/commits.atom'},
+    {'name': 'GitHub Black Friday Deals (mRs)', 'url': 'https://github.com/mRs-/Black-Friday-Deals/commits/master.atom'},
+    {'name': 'GitHub Black Friday Deals (Pimjo)', 'url': 'https://github.com/Pimjo/black-friday-deals/commits/main.atom'},
+    {'name': 'SecLists Full Disclosure', 'url': 'https://seclists.org/rss/fulldisclosure.rss', 'boost': 460},
+    {'name': 'Sploitus Exploit Feed', 'url': 'https://sploitus.com/rss', 'boost': 470},
+    {'name': 'VulDB Recent CVEs', 'url': 'https://vuldb.com/?rss.recent', 'boost': 430},
+    {'name': 'Dark Web Informer', 'url': 'https://darkwebinformer.com/feed', 'boost': 460},
+    {'name': 'DataBreaches.net', 'url': 'https://databreaches.net/feed/', 'boost': 440},
+    {'name': '4hou Security (CN)', 'url': 'https://www.4hou.com/feed', 'boost': 420},
+    {'name': 'watchTowr Labs', 'url': 'https://labs.watchtowr.com/rss/', 'boost': 520},
+    {'name': 'PortSwigger Research', 'url': 'https://portswigger.net/research/rss', 'boost': 500},
+    {'name': 'Google Project Zero', 'url': 'https://googleprojectzero.blogspot.com/feeds/posts/default?alt=rss', 'boost': 520},
+    {'name': 'SANS Internet Storm Center', 'url': 'https://isc.sans.edu/rssfeed.xml', 'boost': 430},
+    {'name': 'Securelist (Kaspersky)', 'url': 'https://securelist.com/feed', 'boost': 440},
+    {'name': 'Cisco Talos Intelligence', 'url': 'https://blog.talosintelligence.com/rss', 'boost': 440},
+    {'name': 'SentinelLabs', 'url': 'https://sentinelone.com/labs/feed', 'boost': 450},
+    {'name': 'Bishop Fox Blog', 'url': 'https://bishopfox.com/feeds/blog.rss', 'boost': 450},
+    {'name': 'InfoSec Write-ups', 'url': 'https://infosecwriteups.com/feed', 'boost': 430},
+    {'name': 'Wiz Cloud & AI Security', 'url': 'https://www.wiz.io/feed/tag/security/rss.xml', 'boost': 480},
+    {'name': 'Eclypsium Firmware Security', 'url': 'https://eclypsium.com/feed/', 'boost': 440},
+    {'name': 'CISA All Advisories', 'url': 'https://www.cisa.gov/cybersecurity-advisories/all.xml', 'boost': 470},
+    {'name': 'Troy Hunt (HIBP)', 'url': 'https://www.troyhunt.com/rss/', 'boost': 460},
+    {'name': 'PoC-in-GitHub (nomi-sec)', 'url': 'https://github.com/nomi-sec/PoC-in-GitHub/commits.atom', 'boost': 510, 'cve_only': True},
+    {'name': 'Nuclei Templates CVEs', 'url': 'https://github.com/projectdiscovery/nuclei-templates/commits/main/http/cves.atom', 'boost': 510, 'cve_only': True},
 ]
 
 GITHUB_TRENDING_URLS = [
@@ -338,7 +176,7 @@ GITHUB_TRENDING_URLS = [
 
 MAX_AGE_HOURS = 36
 VIRAL_WINDOW_HOURS = 18
-MAX_OUTPUT_ITEMS = 150
+MAX_OUTPUT_ITEMS = 165
 
 STOPWORDS = {
     "the", "and", "for", "with", "from", "that", "this", "have", "your", "into",
@@ -694,6 +532,8 @@ def fetch_rss_feed(feed: dict, cutoff: datetime):
             if images:
                 break
 
+        if feed.get("cve_only") and not re.search(r"\bCVE-\d{4}-\d{4,7}\b", f"{title} {summary}", re.I):
+            continue
         out.append({
             "title": f"[{name}] {title[:190]}",
             "link": link,
@@ -701,7 +541,7 @@ def fetch_rss_feed(feed: dict, cutoff: datetime):
             "pubDate": dt,
             "images": images,
             "source_id": f"rss:{host}",
-            "score": 380.0,
+            "score": float(feed.get("boost", 380.0)),
         })
         if len(out) >= 4:
             break
@@ -749,6 +589,178 @@ def fetch_github_trending(now: datetime):
                 "score": 450.0 + min(stars_today, 2000) / 4.0,
             })
     return out[:10]
+
+
+
+
+# Strict Major-Breach-Only Dark Web Ransomware Radar (ignores small/local SMEs)
+MAJOR_RANSOMWARE_GROUPS = {
+    "lockbit", "lockbit3", "lockbit4", "ransomhub", "clop", "akira", "play",
+    "alphv", "blackcat", "medusa", "qilin", "bianlian", "hunters", "dragonforce",
+    "incransom", "cactus", "blackbasta", "babuk", "lynx", "safepay", "sarcoma",
+    "fog", "sinobi", "everest", "rhysida",
+}
+
+MAJOR_BREACH_SECTOR_RE = re.compile(
+    r"\b(government|ministry|municipality|parliament|federal|defense|defence|military|police|army|intelligence|"
+    r"bank(?:ing)?|financial|fintech|insurance|credit union|payment|exchange|crypto|treasury|tax authority|"
+    r"telecom(?:munications?)?|mobile operator|isp|carrier|broadband|satellite|"
+    r"airline|aviation|airport|aerospace|railway|metro|port authority|maritime|shipping|"
+    r"energy|oil|gas|petroleum|power grid|electric(?:ity)?|utility|nuclear|water authority|"
+    r"hospital|healthcare|health system|medical center|pharma(?:ceutical)?|biotech|"
+    r"university|institute of technology|ministry of education|"
+    r"cloud|datacenter|data center|hosting|cybersecurity|semiconductor|chipmaker|electronics|"
+    r"automotive|automaker|manufacturer|corporation|international|global|national|holdings|group)\b",
+    re.I,
+)
+
+MAJOR_BREACH_DOMAIN_RE = re.compile(
+    r"\.(?:gov|gob|gouv|mil|edu|bank)(?:\.[a-z]{2,3})?(?:/|$)|\.(?:ac\.[a-z]{2})(?:/|$)",
+    re.I,
+)
+
+MASSIVE_LEAK_VOLUME_RE = re.compile(
+    r"\b(?:\d+(?:\.\d+)?\s*(?:tb|terabytes?)|(?:[1-9]\d{2,}|\d{1,3},\d{3})\s*(?:gb|gigabytes?)|"
+    r"\d+(?:\.\d+)?\s*(?:million|billion)\s*(?:records?|users?|customers?|patients?|accounts?|files?|rows?|credentials?)|"
+    r"(?:[1-9]\d{2,})\s*k\s*(?:records?|users?|customers?|patients?|accounts?))\b",
+    re.I,
+)
+
+SMALL_LOCAL_NOISE_RE = re.compile(
+    r"\b(dental|dentist|orthodont|chiropract|plumbing|roofing|landscaping|bakery|cafe|restaurant|"
+    r"pizzeria|salon|barber|florist|auto repair|body shop|tire shop|car wash|boutique|dry clean|"
+    r"laundry|veterinary|vet clinic|funeral|moving company|pest control|locksmith|daycare)\b",
+    re.I,
+)
+
+
+def classify_major_breach(victim: str, group: str, desc: str, sector: str, website: str) -> tuple:
+    """Return (is_major: bool, reason: str, impact_score: float) strictly filtering for major breaches only."""
+    combined = f"{victim} {sector} {desc} {website}".strip()
+    if len(victim.strip()) < 3 or SMALL_LOCAL_NOISE_RE.search(combined):
+        return False, "", 0.0
+
+    group_norm = re.sub(r"[^a-z0-9]", "", (group or "").lower())
+    is_major_group = any(g in group_norm for g in MAJOR_RANSOMWARE_GROUPS)
+    has_gov_domain = bool(MAJOR_BREACH_DOMAIN_RE.search(website or ""))
+    has_volume = bool(MASSIVE_LEAK_VOLUME_RE.search(combined))
+    sector_hits = MAJOR_BREACH_SECTOR_RE.findall(combined)
+
+    # Strongest tier: government/military/edu/bank domain OR massive data volume reported
+    if has_gov_domain or has_volume:
+        tag = "critical-domain" if has_gov_domain else "massive-data-volume"
+        return True, tag, 560.0 + (60.0 if is_major_group else 0.0)
+
+    # High-impact critical sector
+    strong_sector_re = re.compile(
+        r"\b(government|ministry|defense|defence|military|police|bank(?:ing)?|financial|fintech|insurance|"
+        r"telecom|isp|carrier|airline|aviation|airport|aerospace|energy|oil|gas|power|utility|nuclear|"
+        r"hospital|healthcare|pharma|university|cloud|datacenter|cybersecurity|semiconductor|automotive)\b",
+        re.I,
+    )
+    if strong_sector_re.search(combined):
+        if is_major_group or len(desc.strip()) >= 40:
+            return True, "critical-sector", 510.0 + (40.0 if is_major_group else 0.0)
+
+    # Tier-1 ransomware gang + enterprise/international/holdings indicator AND meaningful description
+    if is_major_group and sector_hits and len(desc.strip()) >= 80:
+        return True, "major-enterprise-leak", 480.0
+
+    return False, "", 0.0
+
+
+def fetch_major_ransomware_leaks(cutoff: datetime):
+    """Fetch recent dark-web ransomware leak claims from Ransomware.live and RansomLook, keeping ONLY major breaches."""
+    raw_entries = []
+
+    # 1. Ransomware.live public JSON API
+    try:
+        txt = http_get("https://api.ransomware.live/recentvictims", timeout=10, accept="application/json")
+        rows = json.loads(txt)
+        if isinstance(rows, list):
+            for r in rows[:80]:
+                if not isinstance(r, dict):
+                    continue
+                victim = str(r.get("post_title") or r.get("victim") or "").strip()
+                group = str(r.get("group_name") or r.get("group") or "").strip()
+                desc = str(r.get("description") or "").strip()
+                sector = str(r.get("activity") or r.get("sector") or "").strip()
+                country = str(r.get("country") or "").strip()
+                website = str(r.get("website") or "").strip()
+                post_url = str(r.get("post_url") or "").strip()
+                dt = parse_any_date(str(r.get("published") or r.get("discovered") or ""))
+                raw_entries.append({
+                    "victim": victim, "group": group, "desc": desc, "sector": sector,
+                    "country": country, "website": website,
+                    "link": post_url if post_url.startswith(("http://", "https://")) else f"https://www.ransomware.live/id/{urllib.parse.quote(victim)}",
+                    "dt": dt, "feed": "Ransomware.live",
+                })
+    except Exception:
+        pass
+
+    # 2. RansomLook public JSON API
+    try:
+        txt = http_get("https://www.ransomlook.io/api/recent", timeout=10, accept="application/json")
+        rows = json.loads(txt)
+        if isinstance(rows, list):
+            for r in rows[:60]:
+                if not isinstance(r, dict):
+                    continue
+                victim = str(r.get("post_title") or "").strip()
+                group = str(r.get("group_name") or "").strip()
+                desc = str(r.get("description") or "").strip()
+                website = str(r.get("website") or "").strip()
+                dt = parse_any_date(str(r.get("discovered") or ""))
+                raw_entries.append({
+                    "victim": victim, "group": group, "desc": desc, "sector": "",
+                    "country": "", "website": website,
+                    "link": f"https://www.ransomlook.io/group/{urllib.parse.quote(group)}#{urllib.parse.quote(victim[:40])}",
+                    "dt": dt, "feed": "RansomLook",
+                })
+    except Exception:
+        pass
+
+    out = []
+    seen_victims = set()
+    for e in raw_entries:
+        victim = e["victim"]
+        if not victim:
+            continue
+        norm_key = re.sub(r"[^a-z0-9]", "", victim.lower())[:32]
+        if not norm_key or norm_key in seen_victims:
+            continue
+        dt = e["dt"]
+        if not dt or dt < cutoff:
+            continue
+        is_major, reason, impact_score = classify_major_breach(
+            victim, e["group"], e["desc"], e["sector"], e["website"]
+        )
+        if not is_major:
+            continue
+        seen_victims.add(norm_key)
+
+        details = [
+            f"Major Ransomware / Dark Web Data Breach Claim ({e['feed']})",
+            f"Target Organization: {victim}",
+            f"Threat Group: {e['group']}" if e["group"] else "",
+            f"Sector: {e['sector']}" if e["sector"] else "",
+            f"Country: {e['country']}" if e["country"] else "",
+            f"Target Website: {e['website']}" if e["website"] else "",
+            f"Classification Signal: {reason}",
+            f"Claim Details: {e['desc'][:1200]}" if e["desc"] else "",
+        ]
+        out.append({
+            "title": f"[Major Breach] {e['group'] or 'Ransomware'} claims data breach of {victim}"[:190],
+            "link": e["link"],
+            "description": "\n".join(x for x in details if x)[:2000],
+            "pubDate": dt,
+            "images": [],
+            "source_id": f"darkweb:{e['feed'].lower()}",
+            "score": impact_score,
+        })
+
+    out.sort(key=lambda x: (x["score"], x["pubDate"].timestamp()), reverse=True)
+    return out[:5]
 
 
 def extract_story_keys(item: dict):
@@ -864,7 +876,10 @@ def main():
     # 5. GitHub Trending Daily
     gh_count = _add_items(fetch_github_trending(now))
 
-    # 6. Viral Surge Detection across independent sources
+    # 6. Major-Breach-Only Dark Web Ransomware Radar (Ransomware.live + RansomLook)
+    breach_count = _add_items(fetch_major_ransomware_leaks(cutoff))
+
+    # 7. Viral Surge Detection across independent sources
     all_items = list(collected.values())
     viral_count = detect_viral_surges(all_items, now)
 
@@ -883,9 +898,9 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester v2.0</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.1</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
-        "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 61 RSS feeds, 9 Reddit communities, 16 X accounts, and GitHub Trending with Viral Surge Detection</description>",
+        "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
     ]
     for it in items:
@@ -910,9 +925,9 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest v2.0 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, "
-        f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, ViralSurges={viral_count}, "
-        f"saved {len(items)} items to radar-harvest.xml"
+        f"Harvest v2.1 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, "
+        f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, MajorBreaches={breach_count}, "
+        f"ViralSurges={viral_count}, saved {len(items)} items to radar-harvest.xml"
     )
 
 
