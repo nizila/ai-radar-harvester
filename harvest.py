@@ -289,6 +289,30 @@ def extract_telegram_images(block: str) -> list:
     return images[:8]
 
 
+
+
+def extract_telegram_videos(block: str) -> list:
+    """Extract embedded direct video URLs (<video src="..."> / <source src="...">) from t.me/s/ HTML."""
+    videos = []
+    seen = set()
+
+    def _add(raw_u: str):
+        u = html.unescape((raw_u or "").strip())
+        if u.startswith(("http://", "https://")) and u not in seen:
+            seen.add(u)
+            videos.append(u)
+
+    for pat in (
+        r'<video\b[^>]*\bsrc=["\'](https?://[^"\']+)["\']',
+        r'<source\b[^>]*\bsrc=["\'](https?://[^"\']+)["\']',
+        r'data-video=["\'](https?://[^"\']+)["\']',
+        r'(https?://cdn\d*\.telesco\.pe/file/[^"\'\s<>]+\.mp4(?:\?[^"\'\s<>]+)?)',
+    ):
+        for m in re.finditer(pat, block, re.I):
+            _add(m.group(1))
+    return videos[:4]
+
+
 def fetch_telegram_channel(handle: str, cutoff: datetime):
     url = f"https://t.me/s/{urllib.parse.quote(handle)}"
     try:
@@ -342,13 +366,22 @@ def fetch_telegram_channel(handle: str, cutoff: datetime):
         if views < min_views:
             continue
 
+        videos = extract_telegram_videos(block)
         images = extract_telegram_images(block)
+        is_grouped = bool(re.search(r"tgme_widget_message_grouped_wrap", block, re.I))
+        poster = ""
+        if videos and not is_grouped and len(videos) == 1:
+            # For single-video posts, keep the preview frame as thumbnail fallback instead of a duplicate album image
+            poster = images[0] if images else ""
+            images = []
         first_line = next((ln.strip() for ln in body.splitlines() if len(ln.strip()) >= 12), body[:140])
         out.append({
             "title": f"[@{handle}] {first_line[:180]}",
             "link": f"https://t.me/{post_id}",
             "description": f"{body[:2200]}\n\nSource: Telegram @{handle} · {views:,} views",
             "pubDate": dt,
+            "videos": videos,
+            "poster": poster,
             "images": images,
             "source_id": f"tg:{handle.lower()}",
             "score": (500 if is_sec else 0) + min(views, 30000) / 50.0,
@@ -898,7 +931,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester v2.1</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.2</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
         "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
@@ -914,6 +947,10 @@ def main():
         if v_cnt >= 3:
             lines.append(f"      <category>VIRAL:{v_cnt}</category>")
         lines.append(f"      <description>{escape(it['description'])}</description>")
+        for vid_url in (it.get("videos") or [])[:4]:
+            lines.append(f'      <media:content url="{escape(vid_url)}" medium="video" />')
+        if it.get("poster"):
+            lines.append(f'      <media:thumbnail url="{escape(it["poster"])}" />')
         for img_url in (it.get("images") or [])[:8]:
             lines.append(f'      <media:content url="{escape(img_url)}" medium="image" />')
         lines.append("    </item>")
@@ -925,7 +962,7 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest v2.1 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, "
+        f"Harvest v2.2 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, "
         f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, MajorBreaches={breach_count}, "
         f"ViralSurges={viral_count}, saved {len(items)} items to radar-harvest.xml"
     )
