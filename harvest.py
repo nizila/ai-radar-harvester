@@ -909,11 +909,35 @@ def main():
     # 5. GitHub Trending Daily
     gh_count = _add_items(fetch_github_trending(now))
 
-    # 6. Major-Breach-Only Dark Web Ransomware Radar (Ransomware.live + RansomLook)
-    breach_count = _add_items(fetch_major_ransomware_leaks(cutoff))
+    # 6. Dark-web ransomware victim leak radar intentionally disabled per user preference
+    breach_count = 0
+
+    # 6b. Strip .onion links, ransomware claims, hacker arrests/bios & boost creative AI experiments
+    blocked_re = re.compile(
+        r"\.onion\b|\b(rhysida|lockbit\d*|ransomhub|blackbasta|qilin|medusa|bianlian|dragonforce|claims data breach of|"
+        r"arrest(?:ed|s)?|indict(?:ed|ment)|sentenc(?:ed|ing)|extradit(?:ed|ion)|pleads? guilty|convicted|jailed|"
+        r"most wanted|interpol|europol|hacker profile|hacker bio|notorious hacker|teen hacker)\b|"
+        r"арестован\w*|задержан\w*|приговорен\w*|биография\w*|被捕|判刑|落网|通缉|黑客档案",
+        re.I,
+    )
+    experiment_re = re.compile(
+        r"\b(simulat(?:ion|ed|ing|or)|fluid dynamics|\bcfd\b|physics engine|3d print|experiment|built with ai|made with ai|"
+        r"side project|weekend project|blender|robotics?|arduino|esp32|reverse[- ]engineer|interactive demo|viral demo)\b|"
+        r"模拟|仿真|流体|实验|折腾|实测|симуляц\w+|эксперимент\w*",
+        re.I,
+    )
+    all_items = []
+    blocked_count = 0
+    for it in collected.values():
+        probe = f"{it.get('link', '')} {it.get('title', '')} {it.get('description', '')[:400]}"
+        if blocked_re.search(probe):
+            blocked_count += 1
+            continue
+        if experiment_re.search(probe):
+            it["score"] = float(it.get("score", 0)) + 600.0
+        all_items.append(it)
 
     # 7. Viral Surge Detection across independent sources
-    all_items = list(collected.values())
     viral_count = detect_viral_surges(all_items, now)
 
     # Sort by viral surge + recency + source score
@@ -931,7 +955,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester v2.2</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.3</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
         "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
@@ -962,7 +986,7 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest v2.2 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, "
+        f"Harvest v2.3 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, Blocked={blocked_count}, "
         f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, MajorBreaches={breach_count}, "
         f"ViralSurges={viral_count}, saved {len(items)} items to radar-harvest.xml"
     )
