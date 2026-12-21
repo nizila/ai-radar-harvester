@@ -4,17 +4,277 @@
     <title>Unified AI &amp; Security Radar Harvester v2.2</title>
     <link>https://github.com/nizila/ai-radar-harvester</link>
     <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>
-    <lastBuildDate>Sun, 20 Dec 2026 21:50:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:52:05 +0000</lastBuildDate>
     <item>
-      <title>[GitHub Trending] Leonxlnx/cinetic (+1368 stars today)</title>
+      <title>[GitHub Trending] Leonxlnx/cinetic (+1369 stars today)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
       <description>Cinematic launch films and motion design from code, directed by your coding agent.
 
-GitHub Trending Daily: Leonxlnx/cinetic (+1368 stars today)
+GitHub Trending Daily: Leonxlnx/cinetic (+1369 stars today)
 https://github.com/Leonxlnx/cinetic</description>
       <media:content url="https://opengraph.githubassets.com/1/Leonxlnx/cinetic" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] sickn33/agentic-awesome-skills (+613 stars today)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid isPermaLink="true">https://github.com/sickn33/agentic-awesome-skills</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+GitHub Trending Daily: sickn33/agentic-awesome-skills (+613 stars today)
+https://github.com/sickn33/agentic-awesome-skills</description>
+      <media:content url="https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] fastrepl/anarlog (+533 stars today)</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.
+
+GitHub Trending Daily: fastrepl/anarlog (+533 stars today)
+https://github.com/fastrepl/anarlog</description>
+      <media:content url="https://opengraph.githubassets.com/1/fastrepl/anarlog" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] openhackai/OpenHack (+511 stars today)</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid isPermaLink="true">https://github.com/openhackai/OpenHack</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>The #1 Open Source Pentest Harness
+
+GitHub Trending Daily: openhackai/OpenHack (+511 stars today)
+https://github.com/openhackai/OpenHack</description>
+      <media:content url="https://opengraph.githubassets.com/1/openhackai/OpenHack" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] HiveForensics-AI/knolo-core (+327 stars today)</title>
+      <link>https://github.com/HiveForensics-AI/knolo-core</link>
+      <guid isPermaLink="true">https://github.com/HiveForensics-AI/knolo-core</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+
+GitHub Trending Daily: HiveForensics-AI/knolo-core (+327 stars today)
+https://github.com/HiveForensics-AI/knolo-core</description>
+      <media:content url="https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] antirez/ds4 (+202 stars today)</title>
+      <link>https://github.com/antirez/ds4</link>
+      <guid isPermaLink="true">https://github.com/antirez/ds4</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+
+GitHub Trending Daily: antirez/ds4 (+202 stars today)
+https://github.com/antirez/ds4</description>
+      <media:content url="https://opengraph.githubassets.com/1/antirez/ds4" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] SnailSploit/Claude-Red (+188 stars today)</title>
+      <link>https://github.com/SnailSploit/Claude-Red</link>
+      <guid isPermaLink="true">https://github.com/SnailSploit/Claude-Red</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+
+GitHub Trending Daily: SnailSploit/Claude-Red (+188 stars today)
+https://github.com/SnailSploit/Claude-Red</description>
+      <media:content url="https://opengraph.githubassets.com/1/SnailSploit/Claude-Red" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] 1jehuang/jcode (+180 stars today)</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid isPermaLink="true">https://github.com/1jehuang/jcode</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+GitHub Trending Daily: 1jehuang/jcode (+180 stars today)
+https://github.com/1jehuang/jcode</description>
+      <media:content url="https://opengraph.githubassets.com/1/1jehuang/jcode" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] ag-ui-protocol/ag-ui (+57 stars today)</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <guid isPermaLink="true">https://github.com/ag-ui-protocol/ag-ui</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+
+GitHub Trending Daily: ag-ui-protocol/ag-ui (+57 stars today)
+https://github.com/ag-ui-protocol/ag-ui</description>
+      <media:content url="https://opengraph.githubassets.com/1/ag-ui-protocol/ag-ui" medium="image" />
+    </item>
+    <item>
+      <title>[GitHub Trending] ZigZagBoi1/V14.00-v14.23-Research (+42 stars today)</title>
+      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
+      <guid isPermaLink="true">https://github.com/ZigZagBoi1/V14.00-v14.23-Research</guid>
+      <pubDate>Mon, 21 Dec 2026 00:52:05 +0000</pubDate>
+      <description>Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
+
+GitHub Trending Daily: ZigZagBoi1/V14.00-v14.23-Research (+42 stars today)
+https://github.com/ZigZagBoi1/V14.00-v14.23-Research</description>
+      <media:content url="https://opengraph.githubassets.com/1/ZigZagBoi1/V14.00-v14.23-Research" medium="image" />
+    </item>
+    <item>
+      <title>[Nuclei Templates CVEs] Merge pull request #18545 from Ayham970/fix-CVE-2024-25852-single-req…</title>
+      <link>https://github.com/projectdiscovery/nuclei-templates/commit/eb4db393f062ac30ed8c921a85d65e466fdcb904</link>
+      <guid isPermaLink="true">https://github.com/projectdiscovery/nuclei-templates/commit/eb4db393f062ac30ed8c921a85d65e466fdcb904</guid>
+      <pubDate>Mon, 21 Dec 2026 00:28:40 +0000</pubDate>
+      <description>&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #18545 from Ayham970/fix-CVE-2024-25852-single-request-block
+Fix CVE-2024-25852: send both requests in one http block so the matcher can match&lt;/pre&gt;
+
+Source: Nuclei Templates CVEs</description>
+      <media:content url="https://avatars.githubusercontent.com/u/46332131?s=30&amp;v=4" medium="image" />
+    </item>
+    <item>
+      <title>[Nuclei Templates CVEs] Merge pull request #18543 from Ayham970/fix-CVE-2025-37164-raw-body</title>
+      <link>https://github.com/projectdiscovery/nuclei-templates/commit/afa6ec039e8beec577a485d9bd61a0b9241f37db</link>
+      <guid isPermaLink="true">https://github.com/projectdiscovery/nuclei-templates/commit/afa6ec039e8beec577a485d9bd61a0b9241f37db</guid>
+      <pubDate>Mon, 21 Dec 2026 00:28:28 +0000</pubDate>
+      <description>&lt;pre style='white-space:pre-wrap;width:81ex'&gt;Merge pull request #18543 from Ayham970/fix-CVE-2025-37164-raw-body
+Fix CVE-2025-37164: add missing blank line before the JSON body&lt;/pre&gt;
+
+Source: Nuclei Templates CVEs</description>
+      <media:content url="https://avatars.githubusercontent.com/u/46332131?s=30&amp;v=4" medium="image" />
+    </item>
+    <item>
+      <title>[VulDB Recent CVEs] CVE-2026-156413 | FFmpeg up to 9.1 Segment Filter libavfilter/f_segment.c activate heap-based overflow</title>
+      <link>https://vuldb.com/vuln/462254</link>
+      <guid isPermaLink="true">https://vuldb.com/vuln/462254</guid>
+      <pubDate>Sun, 20 Dec 2026 23:53:23 +0000</pubDate>
+      <description>A vulnerability, which was classified as critical (https://vuldb.com/kb/risk), has been found in FFmpeg up to 9.1 (https://vuldb.com/product/ffmpeg). Affected by this vulnerability is the function activate of the file libavfilter/f_segment.c of the component Segment Filter . This manipulation causes heap-based buffer overflow.
+This vulnerability appears as CVE-2026-156413 (https://vuldb.com/cve/CVE-2026-156413). The attack may be initiated remotely. There is no available exploit.
+
+Source: VulDB Recent CVEs</description>
+    </item>
+    <item>
+      <title>[VulDB Recent CVEs] CVE-2026-149145 | Rapid7 Velociraptor up to 0.77.4 privileges management</title>
+      <link>https://vuldb.com/vuln/462253</link>
+      <guid isPermaLink="true">https://vuldb.com/vuln/462253</guid>
+      <pubDate>Sun, 20 Dec 2026 23:53:18 +0000</pubDate>
+      <description>A vulnerability classified as problematic (https://vuldb.com/kb/risk) was found in Rapid7 Velociraptor up to 0.77.4 (https://vuldb.com/product/rapid7:velociraptor). Affected is an unknown function. The manipulation results in improper privilege management.
+This vulnerability is reported as CVE-2026-149145 (https://vuldb.com/cve/CVE-2026-149145). The attack can be launched remotely. No exploit exists.
+Upgrading the affected component is advised.
+
+Source: VulDB Recent CVEs</description>
+    </item>
+    <item>
+      <title>[VulDB Recent CVEs] CVE-2026-156418 | FFmpeg up to 9.1 Whisper libavfilter/af_whisper.c run_transcription injection</title>
+      <link>https://vuldb.com/vuln/462252</link>
+      <guid isPermaLink="true">https://vuldb.com/vuln/462252</guid>
+      <pubDate>Sun, 20 Dec 2026 23:52:53 +0000</pubDate>
+      <description>A vulnerability classified as problematic (https://vuldb.com/kb/risk) has been found in FFmpeg up to 9.1 (https://vuldb.com/product/ffmpeg). This impacts the function run_transcription of the file libavfilter/af_whisper.c of the component Whisper . The manipulation leads to injection.
+This vulnerability is documented as CVE-2026-156418 (https://vuldb.com/cve/CVE-2026-156418). The attack needs to be performed locally. There is not any exploit available.
+
+Source: VulDB Recent CVEs</description>
+    </item>
+    <item>
+      <title>[VulDB Recent CVEs] CVE-2026-144471 | dcm4che up to 5.35.2 StoreSCP path traversal</title>
+      <link>https://vuldb.com/vuln/462251</link>
+      <guid isPermaLink="true">https://vuldb.com/vuln/462251</guid>
+      <pubDate>Sun, 20 Dec 2026 23:52:44 +0000</pubDate>
+      <description>A vulnerability described as critical (https://vuldb.com/kb/risk) has been identified in dcm4che up to 5.35.2 (https://vuldb.com/product/dcm4che). This affects an unknown function of the component StoreSCP . Executing a manipulation can lead to path traversal.
+This vulnerability is registered as CVE-2026-144471 (https://vuldb.com/cve/CVE-2026-144471). It is possible to launch the attack remotely. No exploit is available.
+
+Source: VulDB Recent CVEs</description>
+    </item>
+    <item>
+      <title>[@xhqcankao] “AI让漏洞跑得比修复还快”， 微软CEO呼吁让防御者低成本用上先进AI</title>
+      <link>https://t.me/xhqcankao/33870</link>
+      <guid isPermaLink="true">https://t.me/xhqcankao/33870</guid>
+      <pubDate>Mon, 21 Dec 2026 00:30:27 +0000</pubDate>
+      <description>“AI让漏洞跑得比修复还快”， 微软CEO呼吁让防御者低成本用上先进AI
+微软CEO萨蒂亚·纳德拉呼吁，让网络安全防御人员提前获得最先进的AI能力，并降低这些技术的使用成本。他警告称，AI暴露软件漏洞的速度，已快于企业修复漏洞的速度。
+纳德拉周日在 X 上发文称，AI开发者应限制获取那些可能造成最大伤害的工具，同时让网络安全专业人员提前获得有助于防范网络攻击的技术。“我们都应该警惕这样一种局面：每当一家前沿AI实验室发布一个更强大的模型，企业就必须支付更高的费用，才能维持与前一天同样的安全水平，”他表示。
+纳德拉提议建立一个网络安全体系，将领先的AI模型整合起来，并允许用户按成本价使用这些模型。
+—— 凤凰网科技 (https://ishare.ifeng.com/c/s/v0068nWBONHEW6Ukna8wm9mZwueCvP41dcN2EvrJEOi3N5s6MyNX-_--BPV63L--tqHRao7)
+
+Source: Telegram @xhqcankao · 832 views</description>
+    </item>
+    <item>
+      <title>[Sploitus Exploit Feed] PS4 14.04 WebKit Exploit Chain and GoldHEN Loader</title>
+      <link>https://sploitus.com/exploit?id=18FEAE37-603C-5637-A889-3E646F5A2244&amp;utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="true">https://sploitus.com/exploit?id=18FEAE37-603C-5637-A889-3E646F5A2244&amp;utm_source=rss&amp;utm_medium=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 23:35:19 +0000</pubDate>
+      <description>Exploit.
+
+Source: Sploitus Exploit Feed</description>
+    </item>
+    <item>
+      <title>[@xhqcankao] 地面推进剂系统严重泄漏，SpaceX取消星舰第16次试飞</title>
+      <link>https://t.me/xhqcankao/33869</link>
+      <guid isPermaLink="true">https://t.me/xhqcankao/33869</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:23 +0000</pubDate>
+      <description>地面推进剂系统严重泄漏，SpaceX取消星舰第16次试飞
+SpaceX宣布，因地面推进剂系统发生严重泄漏，取消原定于当地时间12月20日进行的星舰第16次试飞。SpaceX在社交平台X上表示，在为第16次试飞加注推进剂期间，地面推进剂系统发生严重泄漏，飞行控制人员随即中止了操作。该公司预计将很快完成维修，并计划于当地时间12月21日再次尝试发射。按照SpaceX此前公布的发射计划，除12月21日外，12月22日也设有备用发射窗口。如果两个窗口均未能完成发射，SpaceX将暂停发射尝试，直至2027年1月4日。此次试飞最大的看点在于，SpaceX计划首次在同一次飞行任务中，利用发射塔机械臂分别捕获星舰上面级和超级重型助推器。
+—— 凤凰网科技 (https://ishare.ifeng.com/c/s/v006kZLO6vC83CsMZF3yBassBM33JL3iPSiZrV-_afMoksF6RXToBxUbupip-_0Zld94Ud)
+
+Source: Telegram @xhqcankao · 1,450 views</description>
+    </item>
+    <item>
+      <title>[@xhqcankao] 美国参议院通过新的芯片出口管制</title>
+      <link>https://t.me/xhqcankao/33868</link>
+      <guid isPermaLink="true">https://t.me/xhqcankao/33868</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:23 +0000</pubDate>
+      <description>美国参议院通过新的芯片出口管制
+中国对先进AI芯片的获取因英伟达CEO黄仁勋丑闻而受到新的审查，在此背景下，美国参议院已一致通过额外的出口管制。美国参议院的法案包含了来自《人工智能监管法案》、《芯片安全法案》和《Match法案》的文本。除其他内容外，该法案意在阻止最强大的人工智能芯片被出口到中国和伊朗等美国对手，阻止向那些国家的公司出售芯片制造设备，并要求企业追踪其先进芯片的位置。参议员伊丽莎白·沃伦称，此举是“向前迈出的关键一步，旨在确保美国的前沿技术不会落入中国或其他受关注国家的手中”。现在该法案已在参议院获得通过，接下来将提交众议院，众议院可能会在周一进行审议。
+—— Techcrunch (https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+
+Source: Telegram @xhqcankao · 1,410 views</description>
+    </item>
+    <item>
+      <title>[@DNSPODT] Anthropic宣布从下一代Opus开始封锁大模型预训练相关研究 封锁将覆盖LLM预训练数据、分词器、模型架构、优化器和扩展（scaling），且不论模型规模大小一律适用。封锁对用户可见：被拦截的任务在应用中会自动回退到更早的Claude模型，API开发者也可自行选择是否启用回退。限制默认对所有用户生效，理由是公司往往无法判断请求来自谁，而算法扩散速度极快</title>
+      <link>https://t.me/DNSPODT/15411</link>
+      <guid isPermaLink="true">https://t.me/DNSPODT/15411</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:12 +0000</pubDate>
+      <description>Anthropic宣布从下一代Opus开始封锁大模型预训练相关研究 封锁将覆盖LLM预训练数据、分词器、模型架构、优化器和扩展（scaling），且不论模型规模大小一律适用。封锁对用户可见：被拦截的任务在应用中会自动回退到更早的Claude模型，API开发者也可自行选择是否启用回退。限制默认对所有用户生效，理由是公司往往无法判断请求来自谁，而算法扩散速度极快。 anthropic.com
+
+Source: Telegram @DNSPODT · 837 views</description>
+    </item>
+    <item>
+      <title>[@GodlyNews1] 马斯克表示，𝕏的主时间线推送中将不再显示互动数据 (https://x.com/elonmusk/status/2134755858735091736)</title>
+      <link>https://t.me/GodlyNews1/17248</link>
+      <guid isPermaLink="true">https://t.me/GodlyNews1/17248</guid>
+      <pubDate>Sun, 20 Dec 2026 23:59:30 +0000</pubDate>
+      <description>马斯克表示，𝕏的主时间线推送中将不再显示互动数据 (https://x.com/elonmusk/status/2134755858735091736)
+目前已移除浏览量数据，你仍可以通过点进帖子查看这些数据
+以后还会慢慢移除“点赞数”，“转发数”和“评论数”等数据，因为他觉得移除这些视觉干扰是值得的。
+马斯克已将此改动在自己的账号上测试了数月，并表示： 唯一重要的就是帖子的质量。
+🗒 标签: #X
+📢 频道: @GodlyNews1
+🤖 投稿: @GodlyNewsBot
+
+Source: Telegram @GodlyNews1 · 846 views</description>
+      <media:content url="https://cdn5.telesco.pe/file/LLHKtuKEoAc6tl8fiVnxpgT0Uwr079amg67jTHsLI5cW7XDFAO_BgCwNtwNn64n-NlUlTFVeXlAH-6q8yYo1a4Oyno0E4fJ57jVq7X6wXc4xsJ6Z436-dleqT9M59PKcHKaKJ_TMH9ovPdX4x07OgwKztpLbIb4TBhXnDQfzagqW52L9FswhItE4TNS08ke_R-8sQoYyBNFJF1daB-_P4osJcT4r9IClCSgr7kmOyDMX6Fo5YYAiE4-5e0MHuhTp76OZwq4BfEmfdUZWoaLIbcG5RvKL_0hDDpY-3YjvcaUSCwvRkLcVQqDRLUrYcMOM8idJCrEP-ZibbfhNuQR2Wg.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@cnbeta_com] 安娜档案馆落幕了 它曾是所有大模型的书库 (https://www.cnbeta.com.tw/articles/soft/1591726.htm)</title>
+      <link>https://t.me/cnbeta_com/480832</link>
+      <guid isPermaLink="true">https://t.me/cnbeta_com/480832</guid>
+      <pubDate>Sun, 20 Dec 2026 23:43:07 +0000</pubDate>
+      <description>安娜档案馆落幕了 它曾是所有大模型的书库 (https://www.cnbeta.com.tw/articles/soft/1591726.htm)
+[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
+
+Source: Telegram @cnbeta_com · 161 views</description>
+    </item>
+    <item>
+      <title>[@cnbeta_com] OpenAI 叫停实验性 AI：智能体开始追求自身目标 (https://www.cnbeta.com.tw/articles/soft/1591716.htm)</title>
+      <link>https://t.me/cnbeta_com/480831</link>
+      <guid isPermaLink="true">https://t.me/cnbeta_com/480831</guid>
+      <pubDate>Sun, 20 Dec 2026 23:35:34 +0000</pubDate>
+      <description>OpenAI 叫停实验性 AI：智能体开始追求自身目标 (https://www.cnbeta.com.tw/articles/soft/1591716.htm)
+[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
+
+Source: Telegram @cnbeta_com · 174 views</description>
+    </item>
+    <item>
+      <title>[Sploitus Exploit Feed] LG G6 kernel binder exploit and root toolkit</title>
+      <link>https://sploitus.com/exploit?id=0DF9DAD5-633F-509C-99D9-4B255D6EED4B&amp;utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="true">https://sploitus.com/exploit?id=0DF9DAD5-633F-509C-99D9-4B255D6EED4B&amp;utm_source=rss&amp;utm_medium=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 22:17:25 +0000</pubDate>
+      <description>Exploit for CVE-2019-2215. CVSS 7.8.
+
+Source: Sploitus Exploit Feed</description>
     </item>
     <item>
       <title>[@exploitex] Началось: в России перехватывают DNS-запросы к Google и Cloudflare — команда Red Atlas обнаружила (https://habr.com/ru/articles/1122314/), что даже если прописать себе 8.8.8.8 (htt</title>
@@ -26,107 +286,29 @@ https://github.com/Leonxlnx/cinetic</description>
 Хорошая новость — на защищённых DNS подмену практически не наблюдали, а Quad9 (9.9.9.9 (http://9.9.9.9/)) она вообще не затронула.
 @exploitex
 
-Source: Telegram @exploitex · 28,000 views</description>
+Source: Telegram @exploitex · 47,200 views</description>
       <media:content url="https://cdn4.telesco.pe/file/ru0QH3ajtyyY2PBXWckTB675XpcsEg_RABVCE-PiTFwIKxtU6VAfBEyCWKci99bOs6Fr597OdscI5QzdNn3cGvwILsQS6hW6GZgcBhZHU3SFkSUnHKAE_tUFwRksNfL6xg7Oom4u4m4e7QEsRI8PYbcLDbmEcUfhuNQGKd1CbgU0Wvb5BAmgnx5WyrOKUk2XlJfd83IsbhRkxUJ41a2V9PPiipoKxsc8Dir90gi2h1pu_wpJcfG3hQzE2D1kkDqia001lcDH-PZx8A03wLN8YPEgas4j5vH1OLXfqriq1ZWXG5hGvp0gi-29mWb_IHQOkYNRCMdGwDdpo3R1R8tQuw.jpg" medium="image" />
     </item>
     <item>
-      <title>[GitHub Trending] sickn33/agentic-awesome-skills (+613 stars today)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid isPermaLink="true">https://github.com/sickn33/agentic-awesome-skills</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+      <title>[@xhqcankao] 电影《沙丘》导演丹尼斯·维伦纽瓦表示片中未运用人工智能技术</title>
+      <link>https://t.me/xhqcankao/33867</link>
+      <guid isPermaLink="true">https://t.me/xhqcankao/33867</guid>
+      <pubDate>Sun, 20 Dec 2026 22:57:13 +0000</pubDate>
+      <description>电影《沙丘》导演丹尼斯·维伦纽瓦表示片中未运用人工智能技术
+电影导演丹尼斯·维伦纽瓦近期表示，其执导的《沙丘3》中不存在人工智能。维伦纽瓦明确该片含有大量计算机生成图像，但并未采用AI技术。他表示不予评价其他使用人工智能的电影制作人，并认为只要技术作为人类创造力的延伸工具便无对错之分。但他同时强调，如果人工智能取代了人类创造力则存在问题，因为仅靠输入提示词生成的产物缺乏生命经验与知识积累。与此同时，该片剧组在微博发布公告称，原定于周一和周二在中国举行的首映礼及相关观影活动因活动安排调整而取消，但未进一步解释原因。
+—— TechCrunch (https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film)
 
-GitHub Trending Daily: sickn33/agentic-awesome-skills (+613 stars today)
-https://github.com/sickn33/agentic-awesome-skills</description>
-      <media:content url="https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills" medium="image" />
+Source: Telegram @xhqcankao · 2,170 views</description>
     </item>
     <item>
-      <title>[GitHub Trending] fastrepl/anarlog (+532 stars today)</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.
+      <title>[@neuraldvig] Дожили: девушки теперь и к нейросетям ревнуют 😂</title>
+      <link>https://t.me/neuraldvig/12270</link>
+      <guid isPermaLink="true">https://t.me/neuraldvig/12270</guid>
+      <pubDate>Sun, 20 Dec 2026 22:34:19 +0000</pubDate>
+      <description>Дожили: девушки теперь и к нейросетям ревнуют 😂
 
-GitHub Trending Daily: fastrepl/anarlog (+532 stars today)
-https://github.com/fastrepl/anarlog</description>
-      <media:content url="https://opengraph.githubassets.com/1/fastrepl/anarlog" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] openhackai/OpenHack (+512 stars today)</title>
-      <link>https://github.com/openhackai/OpenHack</link>
-      <guid isPermaLink="true">https://github.com/openhackai/OpenHack</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>The #1 Open Source Pentest Harness
-
-GitHub Trending Daily: openhackai/OpenHack (+512 stars today)
-https://github.com/openhackai/OpenHack</description>
-      <media:content url="https://opengraph.githubassets.com/1/openhackai/OpenHack" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] HiveForensics-AI/knolo-core (+326 stars today)</title>
-      <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <guid isPermaLink="true">https://github.com/HiveForensics-AI/knolo-core</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-
-GitHub Trending Daily: HiveForensics-AI/knolo-core (+326 stars today)
-https://github.com/HiveForensics-AI/knolo-core</description>
-      <media:content url="https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] antirez/ds4 (+202 stars today)</title>
-      <link>https://github.com/antirez/ds4</link>
-      <guid isPermaLink="true">https://github.com/antirez/ds4</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-
-GitHub Trending Daily: antirez/ds4 (+202 stars today)
-https://github.com/antirez/ds4</description>
-      <media:content url="https://opengraph.githubassets.com/1/antirez/ds4" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] SnailSploit/Claude-Red (+191 stars today)</title>
-      <link>https://github.com/SnailSploit/Claude-Red</link>
-      <guid isPermaLink="true">https://github.com/SnailSploit/Claude-Red</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
-
-GitHub Trending Daily: SnailSploit/Claude-Red (+191 stars today)
-https://github.com/SnailSploit/Claude-Red</description>
-      <media:content url="https://opengraph.githubassets.com/1/SnailSploit/Claude-Red" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] 1jehuang/jcode (+180 stars today)</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <guid isPermaLink="true">https://github.com/1jehuang/jcode</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-GitHub Trending Daily: 1jehuang/jcode (+180 stars today)
-https://github.com/1jehuang/jcode</description>
-      <media:content url="https://opengraph.githubassets.com/1/1jehuang/jcode" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] ag-ui-protocol/ag-ui (+91 stars today)</title>
-      <link>https://github.com/ag-ui-protocol/ag-ui</link>
-      <guid isPermaLink="true">https://github.com/ag-ui-protocol/ag-ui</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-GitHub Trending Daily: ag-ui-protocol/ag-ui (+91 stars today)
-https://github.com/ag-ui-protocol/ag-ui</description>
-      <media:content url="https://opengraph.githubassets.com/1/ag-ui-protocol/ag-ui" medium="image" />
-    </item>
-    <item>
-      <title>[GitHub Trending] ZigZagBoi1/V14.00-v14.23-Research (+42 stars today)</title>
-      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
-      <guid isPermaLink="true">https://github.com/ZigZagBoi1/V14.00-v14.23-Research</guid>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 +0000</pubDate>
-      <description>Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
-
-GitHub Trending Daily: ZigZagBoi1/V14.00-v14.23-Research (+42 stars today)
-https://github.com/ZigZagBoi1/V14.00-v14.23-Research</description>
-      <media:content url="https://opengraph.githubassets.com/1/ZigZagBoi1/V14.00-v14.23-Research" medium="image" />
+Source: Telegram @neuraldvig · 4,480 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/JXWUMhGZ8mPND7pPoMGd63FLt1OS0hvXZYgIGLdDGTOQIUWlhWwzlFu6b0xBI-bQFEdhUMBWzcMIgZYvXPD1KLpB-_ZnQffzfR-qLe-wMWrREVbpm6-9yo4nyYJYAZ8Bhfp2fdvuAcJzbDfNoYgqLHiqdaFvKuMZ1--oTn6MLSpLU0RQCuRuvXH8yJfKnanmpgVb6PHN3WZIvX870yKvwiEmj2LiGKsrG_A0mJEEMa7umLXBt9_DJJocan6xlnIKYkShiZ8MClPWTeSAEJwU8hdMyBHtq4AjAHiUL2ZwI2d7z1aD-tBOwCPCQu2B2Y48rAJgvzv6fcVgwruan1eqGQ.jpg" medium="image" />
     </item>
     <item>
       <title>[TechCrunch AI] ‘Dune’ director says ‘there’s no AI in the film’</title>
@@ -148,7 +330,44 @@ Just Codex 😐
 attach the text file and send to him so w8 to response
 Done
 
-Source: Telegram @learnexploit · 100 views</description>
+Source: Telegram @learnexploit · 235 views</description>
+    </item>
+    <item>
+      <title>[Sploitus Exploit Feed] GhostLock kernel exploit targeting OPPO Android devices</title>
+      <link>https://sploitus.com/exploit?id=BF11E382-0BF8-53C2-BA6F-1C30B33AB421&amp;utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="true">https://sploitus.com/exploit?id=BF11E382-0BF8-53C2-BA6F-1C30B33AB421&amp;utm_source=rss&amp;utm_medium=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 21:26:25 +0000</pubDate>
+      <description>Exploit.
+
+Source: Sploitus Exploit Feed</description>
+    </item>
+    <item>
+      <title>[Sploitus Exploit Feed] PS5 14.10 WebKit Browser-Based Kernel Exploit Chain</title>
+      <link>https://sploitus.com/exploit?id=C4B95114-8ECC-52EC-8588-3B3F1400BF8D&amp;utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="true">https://sploitus.com/exploit?id=C4B95114-8ECC-52EC-8588-3B3F1400BF8D&amp;utm_source=rss&amp;utm_medium=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 21:15:53 +0000</pubDate>
+      <description>Exploit.
+
+Source: Sploitus Exploit Feed</description>
+    </item>
+    <item>
+      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
+      <link>https://t.me/GithubRedTeam/117449</link>
+      <guid isPermaLink="true">https://t.me/GithubRedTeam/117449</guid>
+      <pubDate>Sun, 20 Dec 2026 21:06:16 +0000</pubDate>
+      <description>🚨 GitHub 监控消息提醒
+🚨 发现关键词： #C2 #Framework
+📦 项目名称： Actividad-No.-GRUPAL-Desarrollo-de-m-dulos-SPA-con-framework-JS-para-desarrollo-gil-C2-5- (https://github.com/Dread293/Actividad-No.-GRUPAL-Desarrollo-de-m-dulos-SPA-con-framework-JS-para-desarrollo-gil-C2-5-)
+👤 项目作者： Dread293 (https://github.com/Dread293)
+🛠 开发语言： Unknown
+⭐ Star数量： 0 | 🍴 Fork数量： 0
+📅 更新时间： 2026-12-20 21:01:19
+📝 项目描述：
+tarea grupal del grupo numero 4
+🔗 点击访问项目地址 (https://github.com/Dread293/Actividad-No.-GRUPAL-Desarrollo-de-m-dulos-SPA-con-framework-JS-para-desarrollo-gil-C2-5-)
+
+Source: Telegram @GithubRedTeam · 44 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/NawpIHYnYHFRFP8tvFgy1SLTC7PnSFKDHTo_s7G9aR4IV5H15JhxugyDD-EQPBftJwhC7dD-RL9CGwKcxymemF_bIHaEPA7qc4l7ZbiZI0UqbKYrMFrAir53rABxcFmgqv4_SoCcaubEwYTExJksvumIos1J_ytZol7FW4p0MaMwX40lJqIhCZnj9Ll-X-8v4p9vY_Tgqj-dE5exDwaloWsAFwYkvbzMu5K7PxrHNRkI__aWRb8g0wPyoTmWMZHmeyly1QtQDZpqp0VlmJyHO3hanz_fcCQ71SrJyRWLfepZIfO0lRQPSFvu-thWZ4IL48D8KUp5vfGf78XzjpMP6A.jpg" medium="image" />
     </item>
     <item>
       <title>[@avleonovrus] На неделе в SecPost вышли две публикации с моими комментариями про уязвимости Portainer (https://secpost.ru/it-kompanii-hosting-provajdery-i-promyshlennost-pod-ugrozoj-v-portainer-</title>
@@ -161,7 +380,7 @@ Source: Telegram @learnexploit · 100 views</description>
 Исправление выпущено в версиях 2.45.5 и 3.2.0. Публичных эксплоитов и признаков эксплуатации в реальных атаках пока нет. По данным Netlas, порядка 4 тысяч (https://app.netlas.io/responses/?q=(http.title:%22Portainer%22%20OR%20http.body:%22ng-app=%5C%5C%5C%22portainer%22%20OR%20http.favicon.hash_sha256:3ca87565aab08359da716e477162dffc959099f8a30b33ca2b031e5186522a44%20OR%20http.favicon.hash_sha256:8170dab248310e6d887a088e75d72116e74ce99e91782e5dc0e3ff2cc4b63c3d)%20AND%20geo.country:(%22RU%22)&amp;indices=&amp;page=1) экземпляров Portainer с российскими IP-адресами доступны из Интернет.
 🔻 RCE - GitLab CE/EE (CVE-2026-151084). GitLab - это платформа для хранения кода, совместной разработки программ, управления проектами и автоматизации тестирования и релиза приложений. GitLab CE - бесплатная версия платформы с открытым исходным кодом, а GitLab EE - корпоративная версия с расширенными функциями. Бюлл
 
-Source: Telegram @avleonovrus · 145 views</description>
+Source: Telegram @avleonovrus · 219 views</description>
       <media:content url="https://cdn4.telesco.pe/file/vNDvHy6pXB9EqgKvnioxGYzkJ_8acqnWTWSmKdQNa_p_48QW5a0LYWPQIdVjqrhmEhRSWNTT1nbsGgN2K5ldi1hgdoEBG0AdrYqY5aWJjml13xUHH9iK-JJLVEjETv-zmhr1bDicaZsk3eV-bLT-sUMcyyvZn-KWIGz6HQa0C45L21PnxnKSdBD5J4gpS252nOWiYCskyWGkj92yVa9OweR23w5UR3pJ9D6-5Pw70A5KCeMJY1d8FuPVWrF0HF2tGMGd8-2NRXcBYzl7n0oafsBMbQF85jfv9GGJ1ETHttHIX5twhCr0zp0AuiFAu6_h-bebWitHfylooRZ0__x60A.jpg" medium="image" />
     </item>
     <item>
@@ -174,15 +393,67 @@ Source: Telegram @avleonovrus · 145 views</description>
 Source: TechCrunch AI</description>
     </item>
     <item>
-      <title>[VulDB Recent CVEs] CVE-2026-151779 | FileCache up to 1.x File Cache get_keys os command injection (EUVD-2026-162389)</title>
-      <link>https://vuldb.com/vuln/462225</link>
-      <guid isPermaLink="true">https://vuldb.com/vuln/462225</guid>
-      <pubDate>Sun, 20 Dec 2026 20:24:27 +0000</pubDate>
-      <description>A vulnerability classified as problematic (https://vuldb.com/kb/risk) was found in FileCache up to 1.x (https://vuldb.com/product/filecache). This issue affects the function get_keys of the component File Cache . Such manipulation leads to os command injection.
-This vulnerability is traded as CVE-2026-151779 (https://vuldb.com/cve/CVE-2026-151779). An attack has to be approached locally. There is no exploit available.
-Upgrading the affected component is advised.
+      <title>[@cnbeta_com] 美国参议院一致通过新一轮芯片出口管制法案 (https://www.cnbeta.com.tw/articles/soft/1591710.htm)</title>
+      <link>https://t.me/cnbeta_com/480830</link>
+      <guid isPermaLink="true">https://t.me/cnbeta_com/480830</guid>
+      <pubDate>Sun, 20 Dec 2026 21:16:43 +0000</pubDate>
+      <description>美国参议院一致通过新一轮芯片出口管制法案 (https://www.cnbeta.com.tw/articles/soft/1591710.htm)
+[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: VulDB Recent CVEs</description>
+Source: Telegram @cnbeta_com · 234 views</description>
+    </item>
+    <item>
+      <title>[@aigc1024] Daniel Kokotajlo，前OpenAI研究员、《AI 2027》主要作者，他在ChatGPT诞生前就预测了AI聊天机器人的普及。</title>
+      <link>https://t.me/aigc1024/28398</link>
+      <guid isPermaLink="true">https://t.me/aigc1024/28398</guid>
+      <pubDate>Sun, 20 Dec 2026 21:12:04 +0000</pubDate>
+      <description>Daniel Kokotajlo，前OpenAI研究员、《AI 2027》主要作者，他在ChatGPT诞生前就预测了AI聊天机器人的普及。
+现在，他预测：超级智能可能在18个月内出现，AI公司的目标是让100万个AI同时研发下一代AI。
+人类正在加速自我毁灭
+你不知道的内幕消息🅥 @inside1024
+互联网从业者充电站 @https1024
+你不知道的冷知识 @knowledge1024
+
+Source: Telegram @aigc1024 · 154 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/W8v_JxnTTULbaNJf6H4o2Srw9MZzvLMgWPkeQzn__C-8TnX28oWEpSiBuY0ANKrGR4k1bCxwbxVXmhA6WDsmSS86fMDcigfsjThbq2fpwuW2A3KPcnaJlcfByW2-8NCt3KdqOUDvCudeb3d9RxLntyTNslmtlpUo7y59U4qxGcIE2FS4WxTVm3genSm0J2gZVEEIqy8jziTDURQG-yY7ZMxkpwi4fws4Qj3SFGoxbO_pGbJ6x_7vSoznAmj6Y6xtqdPp8R7db6VajJmagD4Vi2FwEXcyYN63b04qmbKfG3JXujlCcU1G1UWAHXzj9zsWiWqwogL5MrRlAnE-gnb-xQ" medium="image" />
+    </item>
+    <item>
+      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
+      <link>https://t.me/GithubRedTeam/117441</link>
+      <guid isPermaLink="true">https://t.me/GithubRedTeam/117441</guid>
+      <pubDate>Sun, 20 Dec 2026 20:08:02 +0000</pubDate>
+      <description>🚨 GitHub 监控消息提醒
+🚨 发现关键词： #SSRF #metadata
+📦 项目名称： news-metadata-go (https://github.com/eraamanbek8-ai/news-metadata-go)
+👤 项目作者： eraamanbek8-ai (https://github.com/eraamanbek8-ai)
+🛠 开发语言： Go
+⭐ Star数量： 0 | 🍴 Fork数量： 0
+📅 更新时间： 2026-12-20 18:27:21
+📝 项目描述：
+Go HTTP service that extracts news article metadata from meta tags, with SSRF protection
+🔗 点击访问项目地址 (https://github.com/eraamanbek8-ai/news-metadata-go)
+
+Source: Telegram @GithubRedTeam · 47 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/dbJnTOa1abC6sIOIXqGQIzYSVTKA7O2vtB5rHf1YRUcaGGEjZpB4pdgaWI3kouBByIc-As2EITJM7JphrqFrTb2HBXVOC9ae5LngcjfrTHTsq9sTyRIQTzrbDVYQZIaZSrg7YJhR4AvuZxOLCh9zO5B7W-a8KwceYnSwT3xlcDOjxzHRgabFafUMSZ51pCu2E3wgUcaQMfqEAqm7JzbPVvWq8be-1OJvVsXUkp8-RgBgenxoCMstxZxa2IOCyqxPmkpldpwX73rzO6mPSxxAn6oLqpWSpRYLogmjT2RsvHhjRdJ2MEF7I4AWE9CXCIfWgyREETojnRf23YUvP1bXVA.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
+      <link>https://t.me/GithubRedTeam/117440</link>
+      <guid isPermaLink="true">https://t.me/GithubRedTeam/117440</guid>
+      <pubDate>Sun, 20 Dec 2026 20:06:52 +0000</pubDate>
+      <description>🚨 GitHub 监控消息提醒
+🚨 发现关键词： #YARA #malware
+📦 项目名称： MacScan (https://github.com/massan71/MacScan)
+👤 项目作者： massan71 (https://github.com/massan71)
+🛠 开发语言： Swift
+⭐ Star数量： 0 | 🍴 Fork数量： 0
+📅 更新时间： 2026-12-20 19:32:36
+📝 项目描述：
+Free, open-source malware scanner for macOS: heuristics, public IOC/CVE feeds, YARA, optional AI analysis (Claude or Ollama), restorable quarantine and real-time monitoring. CLI + menu bar app.
+🔗 点击访问项目地址 (https://github.com/massan71/MacScan)
+
+Source: Telegram @GithubRedTeam · 44 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/NF-WAfTrXvlDUmsaL2-HtecfGkKOQuIG-PDUf1H4bMrVu-3AIk2j2Ar4Itu4WWbFrvlNDW9iwHmwFtPRtN6_ky4rAV_tlXP2cD07nxje8Ux42C6e85gYEk07sy3fCHOjtzG_BAIQqa23Hdc7tQKjLscLIOEY0lfUztXReyi3D4rpBZqWna5wUK2ZXs5PEIH0dIL3RWVk0EBRdvjedhIBFp7ysoi3f2z8Qx97yDqj2-bOl9rRQZ_9ZVPnrr_QGneZC7lJZudNe3Ss8P-336jHHkF5YFpEa44D9JlXBVDEbdrdvvZJXc2xRoiP3pPhnPoDdHOgaGy6ptyoBWVr2ZIBgQ.jpg" medium="image" />
     </item>
     <item>
       <title>[Nuclei Templates CVEs] Add CVE-2026-22765 - Dell Wyse Management Suite &lt; 5.5 - Unauthenticat…</title>
@@ -212,26 +483,6 @@ Source: Habr InfoSec (RU)</description>
       <media:content url="https://habrastorage.org/extt/48/c6/b6/48c6b6bd9634eebdb13bfe99e2ea2bf6.jpg" medium="image" />
     </item>
     <item>
-      <title>[VulDB Recent CVEs] CVE-2026-156373 | NousResearch Hermes Agent up to 1.0.8 Terminal Approval Gate patterns.py authorization (ID 165396)</title>
-      <link>https://vuldb.com/vuln/462224</link>
-      <guid isPermaLink="true">https://vuldb.com/vuln/462224</guid>
-      <pubDate>Sun, 20 Dec 2026 19:33:43 +0000</pubDate>
-      <description>A vulnerability classified as problematic (https://vuldb.com/kb/risk) has been found in NousResearch Hermes Agent up to 1.0.8 (https://vuldb.com/product/nousresearch:hermes_agent). This vulnerability affects unknown code of the file approval/detection/patterns.py of the component Terminal Approval Gate . This manipulation causes incorrect authorization.
-This vulnerability appears as CVE-2026-156373 (https://vuldb.com/cve/CVE-2026-156373). The attack may be initiated remotely. In addition, an exploit is available.
-The pull request to fix this issue awaits acceptance.
-
-Source: VulDB Recent CVEs</description>
-    </item>
-    <item>
-      <title>[Sploitus Exploit Feed] Minikano F50 Modem Exploitation and Backup Scripts</title>
-      <link>https://sploitus.com/exploit?id=192F912A-F8E8-55BF-8870-DB6980C509E3&amp;utm_source=rss&amp;utm_medium=rss</link>
-      <guid isPermaLink="true">https://sploitus.com/exploit?id=192F912A-F8E8-55BF-8870-DB6980C509E3&amp;utm_source=rss&amp;utm_medium=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 19:23:47 +0000</pubDate>
-      <description>Exploit.
-
-Source: Sploitus Exploit Feed</description>
-    </item>
-    <item>
       <title>[@neuraldvig] Ты: пропускаешь филлеры Наруто.</title>
       <link>https://t.me/neuraldvig/12269</link>
       <guid isPermaLink="true">https://t.me/neuraldvig/12269</guid>
@@ -240,12 +491,12 @@ Source: Sploitus Exploit Feed</description>
 Также сюжет в этих сериях: 😕 😕 😕
 Спасибо Kling 4.5 за имбовые кадры.
 
-Source: Telegram @neuraldvig · 4,880 views</description>
+Source: Telegram @neuraldvig · 8,210 views</description>
       <media:content url="https://cdn4.telesco.pe/file/45e1eb0f83.mp4?token=b_Wv4w3Vp2E9o93xqRDJpvxvRZGDM44T0LefOzAMSI_v0RHmn6pkD8FZ4nsXRxnFh23l6Vc-3r4vtbojITKbD6YzkTACeZ-J-9PioND_hlwK95cOWKfqBUk7srGv9titlp2WccxsdSA-9QdMeP_09hUiFVo3-fBbaDDZKSUZzPp3iscw9zthGiv3wvlJDXkVPUNbBxQEUANpwh3M7ZIujHeT-AVhxjnrrpfOfp_ns0LaF75ENvgJAd_xZ38YQ1KinqCLcplhOsXsuGWZu4hg9BtYCwpRWDeJSnpYiPbIff2XZxaRpjJoZGyD7po9t-Z1VE6tBNkGq9AaDcTUV7jt8zzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/N-jV7wLqcumIzw-R4TTm0OO78kXv8Evj0Evnkszz9OuJItWZn85rwxzEMeZitFX1LE-QwSFlFs-1gHjRRF4dYMUxDWvpdKYCAXbVyK5ttkm30iOqGgPCh--mQwNBND7hIiPmYqFtNSSwCTgq-fkN-4M-4BH5OqVEH46njDeX-ZPUmnHvww56mCHIFpUJi25cKl7iRqahxeGoJ_fQBi1cKa1c87Tub43tnGDcNA4Aw1XQ_r3lE0AUjPaxeJxpKMGIUFGKbX7hIWppHZAn92butGKi5qskGcVDsRta4O3F_M-kGjc6ESqlyZvhYS7L9DfJln7MRjXAihsDk8DwStzFvg" />
     </item>
     <item>
-      <title>[Habr InfoSec (RU)] Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу</title>
+      <title>[Habr InfoSec (RU)] Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу</title>
       <link>https://habr.com/ru/articles/1122746/</link>
       <guid isPermaLink="true">https://habr.com/ru/articles/1122746/</guid>
       <pubDate>Sun, 20 Dec 2026 19:13:58 +0000</pubDate>
@@ -276,8 +527,22 @@ Review: https://arxiviq.substack.com/p/qualiaphobic-artificial-neural-networks
 ПОЧЕМУ это важно: Специалисты по AI alignment получают архитектурный подход к отсутствию сознания, не дожидаясь консенсуса в науке. Правда, пока ни один эксперимент не показал, сохранятся ли после такой перестройки возможности передовых моделей.
 Делать бессознательные архитектуры там: https://t.me/gonzo_ML_podcasts/4878
 
-Source: Telegram @gonzo_ML · 1,040 views</description>
+Source: Telegram @gonzo_ML · 1,280 views</description>
       <media:content url="https://cdn4.telesco.pe/file/u6B2XmAtFvLzvRE3nZByPuSrAA8nzpuN4BuhKf2IMSLbF39SrHVru3yOA-GLNAFAsxVBCCN-ZLjlm5vCCBIt6exjrcvR1rPIjOj0OZGYLU-5qJUi46985egBS8vw-L23GoLO4nl7el1D4NQ3pam6KmB5IwSO_19bYzAwQjlH_8pXMAyM7rAzQw5dDn_dN7qV05uV9UlGOwErNaBuxTlw_COSLx5KhXari5Zs_qMsXyY_NjD4NGX1rOpL34fNKa4lLCJ4hY7jArNmjbMUeOCWp5gJ72qB_6LSfD46u6Uf6jxr0YUflL1P_jkuNxYhYSr304_MjeOjEt9RfEq7YeNC6A.jpg" medium="image" />
+    </item>
+    <item>
+      <title>[@prompt] 🧪 ETH Zurich found ICLR papers plotting random numbers as real results</title>
+      <link>https://t.me/prompt/1369</link>
+      <guid isPermaLink="true">https://t.me/prompt/1369</guid>
+      <pubDate>Sun, 20 Dec 2026 19:43:15 +0000</pubDate>
+      <description>🧪 ETH Zurich found ICLR papers plotting random numbers as real results
+Researchers ran automated checks on all 42,705 ICLR 2027 submissions and flagged 65 papers (https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities):
+• 35 plot numbers from a random generator (seed 42 or 2026), passed off as results
+• 12 of the 65 are already accepted
+• Up to 2025 the rate was 1 to 2 per 1,000 papers, since 2026 it's 7 to 9
+• The authors blame coding agents making "illustrative" placeholder data
+
+Source: Telegram @prompt · 186 views</description>
     </item>
     <item>
       <title>[@lobushkin] Интересная колонка (https://www.theatlantic.com/ideas/2026/12/trump-dialect-washington-spread/689824/) в The Atlantic о том, как чиновники Белого дома перенимают трамповскую манеру</title>
@@ -289,31 +554,11 @@ Source: Telegram @gonzo_ML · 1,040 views</description>
 Статья очень хорошая, рекомендуем прочитать. Там можно понаблюдать за некоторыми интересными политическими и лингвистическими особенностями речи президента США. Например, за тем, как он придумывает новые слова, в каких двух состояниях находятся тексты в социальных сетях Дональда Трампа и почитать про привычные нам обороты.
 @lobushkin
 
-Source: Telegram @lobushkin · 929 views</description>
+Source: Telegram @lobushkin · 1,200 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Kjk5Zy88zdZO1noz9TLvT3j0jlXKNFYnQM3IiMpeZH3CYc-f6PzUh6WGNJG5tD1nnmeuDfnzVLnZvxOkFGcOlYx5ksB8PL_cR3kuVLwaWymu2AYwdlYipgaF6QuL1B3fCz2RNihVZZivl94dWrGNVcTLBn-uocpkR0ZuMkzFpPa3KvgQjvpkV4iGuCi5Ek2dH9lcmfRElS-pRQKdaWoqLeukWMeN9_HJEpK5Cq5QUF5giB0veV60vpP7cs85lIBOYNPTn4VSZue3Iw4EdG_Bp_RWNCBK7O9GA1yEhQJnNMEUXLUYLqmpXE5I4QdZATibR3VCH0oLtLbdu9ADc-GCtw.jpg" medium="image" />
     </item>
     <item>
-      <title>[VulDB Recent CVEs] CVE-2026-155502 | Eclipse Ditto up to 3.8.16/3.9.11 Policies Service privileges management</title>
-      <link>https://vuldb.com/vuln/462223</link>
-      <guid isPermaLink="true">https://vuldb.com/vuln/462223</guid>
-      <pubDate>Sun, 20 Dec 2026 18:39:24 +0000</pubDate>
-      <description>A vulnerability described as problematic (https://vuldb.com/kb/risk) has been identified in Eclipse Ditto up to 3.8.16/3.9.11 (https://vuldb.com/product/eclipse:ditto). This affects an unknown part of the component Policies Service . The manipulation results in improper privilege management.
-This vulnerability is reported as CVE-2026-155502 (https://vuldb.com/cve/CVE-2026-155502). The attack can be launched remotely. No exploit exists.
-
-Source: VulDB Recent CVEs</description>
-    </item>
-    <item>
-      <title>[VulDB Recent CVEs] CVE-2026-152786 | Eclipse Ditto up to 3.8.16/3.9.11 Things Service privileges management</title>
-      <link>https://vuldb.com/vuln/462222</link>
-      <guid isPermaLink="true">https://vuldb.com/vuln/462222</guid>
-      <pubDate>Sun, 20 Dec 2026 18:38:50 +0000</pubDate>
-      <description>A vulnerability marked as problematic (https://vuldb.com/kb/risk) has been reported in Eclipse Ditto up to 3.8.16/3.9.11 (https://vuldb.com/product/eclipse:ditto). Affected by this issue is some unknown functionality of the component Things Service . The manipulation leads to improper privilege management.
-This vulnerability is documented as CVE-2026-152786 (https://vuldb.com/cve/CVE-2026-152786). The attack can be initiated remotely. There is not any exploit available.
-
-Source: VulDB Recent CVEs</description>
-    </item>
-    <item>
-      <title>[Habr InfoSec (RU)] Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5</title>
+      <title>[Habr InfoSec (RU)] Как пустить ИИ‑агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5</title>
       <link>https://habr.com/ru/articles/1122736/</link>
       <guid isPermaLink="true">https://habr.com/ru/articles/1122736/</guid>
       <pubDate>Sun, 20 Dec 2026 18:34:41 +0000</pubDate>
@@ -334,7 +579,7 @@ Source: Habr InfoSec (RU)</description>
 Магия декабря.
 @exploitex
 
-Source: Telegram @exploitex · 66,600 views</description>
+Source: Telegram @exploitex · 79,000 views</description>
       <media:content url="https://cdn4.telesco.pe/file/pJZJU08C4fnHW8rGXaZ4loSRq4dhjyFpnhM-UIBmOx0N1mdmLk7cdj1xwUBy9zZynUYxC5Bjoj9fHXRzODuPGMGnzcJbRTb8Md2hDHX-5HOJrA-2GwOqJZCOjVVjSgrjchZwwxyw-q3aCsrk9kCK9hlF49oKzwTpd3bMBxlJOwvHUC0a0_DZB6pGf0Y7ZWIYG64S66PMwJ8gmzktmSW0uuBykRlLRFtyozv17wPmJ8TZf1YFHD7kNOeSEH10MTBIGMcsyrYzJiKvSxxhw7SR4GzrhsZAEtC7pcNLQ4mLgzabKrvJvhLIkhtotSqk5wk5Y54pGk4mqODUF38xqfL99w.jpg" medium="image" />
     </item>
     <item>
@@ -349,72 +594,6 @@ Source: FreeTokens AI Credits (GitHub)</description>
       <media:content url="https://avatars.githubusercontent.com/u/3288457?s=30&amp;v=4" medium="image" />
     </item>
     <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/117428</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/117428</guid>
-      <pubDate>Sun, 20 Dec 2026 18:03:37 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #Nuclei #templates
-📦 项目名称： nuclei-owasp-web-templates (https://github.com/umid1988/nuclei-owasp-web-templates)
-👤 项目作者： umid1988 (https://github.com/umid1988)
-🛠 开发语言： Python
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-20 17:59:13
-📝 项目描述：
-Low false-positive Nuclei templates for the OWASP Top 10:2025, tested against vulnerable and clean targets in CI
-🔗 点击访问项目地址 (https://github.com/umid1988/nuclei-owasp-web-templates)
-
-Source: Telegram @GithubRedTeam · 57 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/Rral3AoUt0IrJ1DlG9I0rcKEqKqw8GUOobKZf1tb2WM9lqNflNW1K0UsGLbzuq0EEIbWeKBE5EQ2LPzRsmYgFMOw8HMon5kSx9MwbcSfPD22zUT3el10xFDng3tBZL188wOgOYrvxTpN-eNjsLUhHre1FuojBDcFDIr8Pjz1m0l4c1-VNHjT2B5yG2-rGUJIDPLpibBFcxZ9FC6SoLZ3p7QvaYvRZgdBapx-8mAeoZkfuT0yy3iUT28BS2e7R1HBezqnzFxTjTkf56Df2QYMH8FGeYTRJ4yPGqsJqL3--FW0i6NdGjTsjTEWFZaKrFgx5PnBuDC2mfMfqciHUYhryQ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/117427</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/117427</guid>
-      <pubDate>Sun, 20 Dec 2026 18:02:21 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #Vulnerability Scanner
-📦 项目名称： rexss (https://github.com/PRAJWAL-S-7/rexss)
-👤 项目作者： PRAJWAL-S-7 (https://github.com/PRAJWAL-S-7)
-🛠 开发语言： Go
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-08-29 15:08:23
-📝 项目描述：
-a small xss vulnerability scanner agent in python + golang
-🔗 点击访问项目地址 (https://github.com/PRAJWAL-S-7/rexss)
-
-Source: Telegram @GithubRedTeam · 45 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/Hby-LFxgEEG2uNpTi_reiCqCd6RuJP5QJASNO9PGW2Vp7ZsbRjQjdkFJ1eLnjJlxj25XGS2nYP-x4WUHx4jDmI15yFgpZrQeFMlR-5JmuALREd3HhPt4TcJ86N4Q3GcSmKAq2pg7uyK5l3f3pJWh-WS4S_IfbBA06kb2z4zVFKvBWPMmyOYFOO4mnxpAq2iTGJwN9jNuTKcw8HnDeDxT4U9PFeKBXiNEa9tBI_LuVDLYrsRlUCa-1cWtQ-yJVY9g6RCppAyDpyghbYeUGOvnLMctrfIniTONBJTEG3tYKGmzdBjErdFSSVBqvsjuYygF_SkGC2uvUEql9fCFuJwN8g.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[Sploitus Exploit Feed] DR4K7H ALI Web Shell and WP Rocket Mass RCE Exploiter</title>
-      <link>https://sploitus.com/exploit?id=F9186A51-A01F-5F81-AF68-78AE56360EA4&amp;utm_source=rss&amp;utm_medium=rss</link>
-      <guid isPermaLink="true">https://sploitus.com/exploit?id=F9186A51-A01F-5F81-AF68-78AE56360EA4&amp;utm_source=rss&amp;utm_medium=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 18:05:16 +0000</pubDate>
-      <description>Exploit for CVE-2026-125812. CVSS 9.8.
-
-Source: Sploitus Exploit Feed</description>
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/117426</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/117426</guid>
-      <pubDate>Sun, 20 Dec 2026 18:01:06 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #越权 #漏洞
-📦 项目名称： qq-sso-prototype (https://github.com/lemonhall/qq-sso-prototype)
-👤 项目作者： lemonhall (https://github.com/lemonhall)
-🛠 开发语言： JavaScript
-⭐ Star数量： 1 | 🍴 Fork数量： 0
-📅 更新时间： 2014-05-15 00:52:49
-📝 项目描述：
-验证QQ的ACTIVX插件或所谓的SSO插件能否越权获取
-🔗 点击访问项目地址 (https://github.com/lemonhall/qq-sso-prototype)
-
-Source: Telegram @GithubRedTeam · 42 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/BYsZQF6iDuJm1HHZ8ghrPf8fF8oohv3dvPmYk2OnY84kBxAzviD5cQ957rVDXb-oUiXqbGeYfU026Oqy-4kCrEuiMvsuWe6jCK56MkgVu-bXsWDMsbmPq2-xCvj3114gvjC2uFnQwLyjc-SFsxdGLFnqIsZ6hRi3XITERrIFd0fceEy3hhQyEXpVpNHWtb7Rv0DF25AGeURjXz-9emMrqsCwDhiA6Vb4sec1_zhlhvvwmHvNgqsBraaNnd4uD-WYcDG1SOLblb2pSOIFXQaQDc-vnQb6Uabt475uj4XmjdfD5jH9sHBv2ciKvoW0kw64JfxRCAM7grSIhFmTExzCbA.jpg" medium="image" />
-    </item>
-    <item>
       <title>[@gptpublic] ИИ решил проблему безработицы? В декабре в США заметно упало число запросов на пособия по безработице.</title>
       <link>https://t.me/gptpublic/6851</link>
       <guid isPermaLink="true">https://t.me/gptpublic/6851</guid>
@@ -423,17 +602,8 @@ Source: Telegram @GithubRedTeam · 42 views</description>
 Причина: атаки нейро-хакеров на госсервисы, которые положили сайты соцслужб в десятках штатов. Из-за этого люди не смогли подать заявления и просто не попали в статистику.
 Очень эффективное решение.
 
-Source: Telegram @gptpublic · 2,770 views</description>
+Source: Telegram @gptpublic · 3,120 views</description>
       <media:content url="https://cdn4.telesco.pe/file/U_pXsy9tAF22pkbQks-0I57OVCZyG-jZMtci2RAyD0EebgFy3vl1D9NCikjZpiwguWUC2aGIcrb9kTSUMlNFG02dYYRxd9zJd50Vj9HS9_MRJ3sbQN10XgpOSLoeVJabdiVrIfaWF7NLCDXLFYXYSW06DStsCQYqQ8b8KF9HaQu3geNLVnc2lm9TTlvbLW2Ys4nNpX1l7FGmZAuptD8CL9k2s7rIQU0_ZDK-NtwANFsmbS2g1zYBRfr47MBBhmESmfpRwZm_9ECZI47NcCUBBRnieuRqRRyDy3QAGn_v36VEqJqVIKD9T3wOsUe0Zrpey65ZBvQ-bJRQlp-hzLDJSw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[Sploitus Exploit Feed] Android kernel exploit targeting Cypress PS75751.7809N device</title>
-      <link>https://sploitus.com/exploit?id=34CB7D6F-3E8A-5CA1-A902-4422391D000B&amp;utm_source=rss&amp;utm_medium=rss</link>
-      <guid isPermaLink="true">https://sploitus.com/exploit?id=34CB7D6F-3E8A-5CA1-A902-4422391D000B&amp;utm_source=rss&amp;utm_medium=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 17:16:48 +0000</pubDate>
-      <description>Exploit for CVE-2026-43499. CVSS 7.8.
-
-Source: Sploitus Exploit Feed</description>
     </item>
     <item>
       <title>[TechCrunch AI] Timothée Chalamet closes SNL with a plea for AI guardrails</title>
@@ -443,25 +613,6 @@ Source: Sploitus Exploit Feed</description>
       <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
 
 Source: TechCrunch AI</description>
-    </item>
-    <item>
-      <title>[@GithubRedTeam] 🚨 GitHub 监控消息提醒</title>
-      <link>https://t.me/GithubRedTeam/117423</link>
-      <guid isPermaLink="true">https://t.me/GithubRedTeam/117423</guid>
-      <pubDate>Sun, 20 Dec 2026 17:07:56 +0000</pubDate>
-      <description>🚨 GitHub 监控消息提醒
-🚨 发现关键词： #渗透测试 #靶场
-📦 项目名称： awesome-ctf-pentest-tools (https://github.com/elehergelleu/awesome-ctf-pentest-tools)
-👤 项目作者： elehergelleu (https://github.com/elehergelleu)
-🛠 开发语言： Unknown
-⭐ Star数量： 0 | 🍴 Fork数量： 0
-📅 更新时间： 2026-12-20 15:43:15
-📝 项目描述：
-CTF 与渗透测试工具导航（国内向）| CTF 工具 靶场 渗透
-🔗 点击访问项目地址 (https://github.com/elehergelleu/awesome-ctf-pentest-tools)
-
-Source: Telegram @GithubRedTeam · 66 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/Jkz2CMo3WuyAK1dErt_at-yprTutnfWXlvov_EaOzBKN8YB-cxo0XyTLiQmU6Lw2bMBToSY_L9AZ1RHijbDiDPQIaRBeXI95jmdwReIh1gEx1iy8MXGJJYpCEJQxBjSxqJftJYLjXrAeT5PAugj2C501MEm6VonpX5VRoBM1xDTKwp3RvA36kRl6j3ycCxea1WgTzKz3SBkdQyBwtLUM9RGlSq7WIbe-OhomDilhPLG1tOUAj70xVyXiCU05a3fYP9Q1qJ4sW_yc-cvbNgUXe1zeopS_DHeLpVr2TjZxnYLpDlE0CoYi6Cwy1ebqJXEo35eNvUPmntSXMqWFCk8xYA.jpg" medium="image" />
     </item>
     <item>
       <title>[@cvebird] Github推送中心 @cvebird</title>
@@ -475,17 +626,22 @@ Source: Telegram @GithubRedTeam · 66 views</description>
 项目链接: https://github.com/Anonymousyz/ai-launch-red-team
 #红队 #ai_deployment #ai_governance #chinese #claude_code #claude_skills #codex #cursor #llm #production_readiness #red_team
 
-Source: Telegram @cvebird · 44 views</description>
+Source: Telegram @cvebird · 48 views</description>
       <media:content url="https://cdn4.telesco.pe/file/lMWPygczoH_esN-o3p_dQpylKP4lRbSyJr-Y5jUXjp3ygklZsPT91eUQpXZqxSWugwkL7u1Rsg9wqXGNUEBD37SHr6WC5a4PzAumSpnic1K7-uT79aKS1Cvg0KCdr3R93nvGssFd9Iy9meAEe7W_jK1IgMFa-78ve_3V_cPQh-4EWZVyX1qU0n2mg6ccty2JUVZfxekh_sW63B9DHgQ8WlvdKSP0nVVhqGIijClgOvR8RJHzrqJ_19Ne7xPalxEakMPO7j-j6I5-mu99AhWhkopCZ9YlFD12Hfie5dKzMojUOF0p5fevrfZFdgkPQRCZBuGDYX596O7mpl23TOKOwQ.jpg" medium="image" />
     </item>
     <item>
-      <title>[Sploitus Exploit Feed] CVE-143204 Linux kernel exploit targeting KernelSU privilege escalation</title>
-      <link>https://sploitus.com/exploit?id=0BA6E623-76D2-5FA0-A510-2BA619FB83C2&amp;utm_source=rss&amp;utm_medium=rss</link>
-      <guid isPermaLink="true">https://sploitus.com/exploit?id=0BA6E623-76D2-5FA0-A510-2BA619FB83C2&amp;utm_source=rss&amp;utm_medium=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 17:02:11 +0000</pubDate>
-      <description>Exploit for CVE-2026-143204. CVSS 7.8.
+      <title>[@aigc1024] 诺贝尔物理学奖得主、AI 教父杰弗里·辛顿接受采访时，把马斯克和扎克伯格放在一起批：</title>
+      <link>https://t.me/aigc1024/28395</link>
+      <guid isPermaLink="true">https://t.me/aigc1024/28395</guid>
+      <pubDate>Sun, 20 Dec 2026 17:45:25 +0000</pubDate>
+      <description>诺贝尔物理学奖得主、AI 教父杰弗里·辛顿接受采访时，把马斯克和扎克伯格放在一起批：
+“马斯克和扎克伯格看起来主要关心钱，并不真正关心人。他们已经有巨额财富，但还想要更多。”
+他还说奥特曼的说法会随谈对象改变，几家实验室本来商量过一起放慢节奏，“扎克伯格说不行，这事就到此为止了”。
+你不知道的内幕消息🅥 @inside1024
+互联网从业者充电站 @https1024
+你不知道的冷知识 @knowledge1024
 
-Source: Sploitus Exploit Feed</description>
+Source: Telegram @aigc1024 · 213 views</description>
     </item>
     <item>
       <title>[@lobushkin] Newsweek в конце год на позитивном!</title>
@@ -496,7 +652,7 @@ Source: Sploitus Exploit Feed</description>
 Редакция в итоговом материале называет 2026 год — лучшим годом в истории...
 @lobushkin
 
-Source: Telegram @lobushkin · 1,830 views</description>
+Source: Telegram @lobushkin · 2,060 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Wg2E4V5e1J5UaafQ5Xle121pxN1hZGjeb-Vry5tesRBQA1FX22rkULo_ts54obneIhLCEPHfnscia1T8waes-qsSN6INEDLLn1DEmkCn4jsI9kfh50OebHb4ciMi90os127tqH1_dnQuxDaz66kerFNTLDmwQTpAQ_uVJZZxuohaGzZiCO9Ix1nRoltimAfwk6Y0WVtS51W5LITo57Jh7l-lVg-ZqkHRnqruTFrifNWd1hMvl_0ZAIOdEfPT5QDsslcRWDShtKsBaVxuOmCXMc0aPeTI25NUJvdJ6qpVjdvxcpKo0-iV7XmtwKMyZ3a5LjkBFtL3t22aWMcWzltq7A.jpg" medium="image" />
     </item>
     <item>
@@ -511,7 +667,7 @@ Source: Telegram @lobushkin · 1,830 views</description>
 项目链接: https://github.com/logic777pip/pts-console
 #渗透
 
-Source: Telegram @cvebird · 47 views</description>
+Source: Telegram @cvebird · 51 views</description>
       <media:content url="https://cdn4.telesco.pe/file/aT3B_8yGAx1Z7a7gh5-BfLne3pGmk2hrQTybtAzSXpSPjCdgm9y8IFOFIDko_3uTWTNUrrY9KtmvUxdR0jiL975LrYNwFVzXVPN0NP6-gVm4-ytZ_6U7rjl0IY_TrAGprHlqgorg4HnU2Ngtv1ZldOBWbgwzKLhLEQaWsdfNeRVNO-VmN-KLQB4uYmKvcRZPI1PX9fu_czVhQ-HasSvj5cywzLKW_cMtW6UM9-22vhaEdbis6pui7FPVJ3oa42MUaM6Z1rjgHP8Q2cO449ThGLlKvL-XhVML6t9I-LL1iv1G0IDyIbuRq8jfbOxf_9oaoTXFxJOR2MjiWzNzdPTmwA.jpg" medium="image" />
     </item>
     <item>
@@ -526,7 +682,7 @@ Source: Telegram @cvebird · 47 views</description>
 项目链接: https://github.com/amurah11315/awesome-ai-redteam-prompts
 #红队 #ai_security #awesome #awesome_list #evaluation #jailbreak #llm #llm_security #prompt #prompt_injection #prompts #red_team
 
-Source: Telegram @cvebird · 44 views</description>
+Source: Telegram @cvebird · 48 views</description>
     </item>
     <item>
       <title>[Habr InfoSec (RU)] Формальная верификация ПО стала почти автоматической</title>
@@ -559,9 +715,20 @@ Source: The Decoder</description>
       <description>До конца года 11 дней, все готовятся отдыхать после насыщенного года... а OpenAI уже выложили (https://x.com/danintheory/status/2134458685774876774?s=20) решение ещё одной задачи тысячелетия...
 За 100 дней было решено 3 из 7 задач 🚬
 
-Source: Telegram @seeallochnaya · 15,300 views</description>
+Source: Telegram @seeallochnaya · 16,600 views</description>
       <media:content url="https://cdn4.telesco.pe/file/d19033adbc.mp4?token=pbmHvAAa4UX5a1B1RGt_rT0yikkOhRDh307HE-zkxCpGtRZvQBwLO4CAFPS39Y-Xc4--d10MdoSZWpY_V0TR7FuQQXtY4YzAk8YNCYMQ-zRUY3tg0LX1QCNY_lVw7rKNfYXrz6pYZOckfJB7xQvg2QLSK4jxEsdkoEAaQzNutvvXXYm_E9QvXrRzpf8LlGDRkNuBxcIMrns43vhs0voGc4ABJJyj4k5k76mjjJ2aA8zQkK0cPoKS9OgwOIwWr0tWAoFkQNuyaOujfbaI60ab1eHrE2EiDhH3t5pVT-pW2-855gc6qF-7mV2w1LXNJNlzFuRHJojr2Rm_HrKltEMXhw" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/BxoRkTF-UnP1nv-Vt_MYpElYV_xUxVHl3YWb3aKWcItkrSJus_ttQWsGiErQD6rbL3a7bPBEH1xGUjaQsmTOFRrNJRKo9rt0jtbH6wqVdgBQmRvU-rL47JjvtyX3B7wxWA_Lu_hTN9ePnEw8KtcaoG4YAd1vF6V9jZqj1WuXlHnZi0MwNEQ04Xq7NzLqyqHav2AvYwxuBMCUyIZet9CrRJL8-MgiM6KxJvLQEk5icmTk5F7x0IzFpQz9mnByouvH0QUqXI09iMiBfBDVZHwmMU2IyK4_u1eyc2ptotyBuQYIXMWO0xiDagEPaBJicWiATlTt5xpQ4XBo3kH3qA4Pdw" />
+    </item>
+    <item>
+      <title>[@AI_News_CN] 微软力推8GB内存Windows 11笔记本 称多任务最高快40% 网友不买账 (https://telegra.ph/%E5%BE%AE%E8%BD%AF%E5%8A%9B%E6%8E%A88GB%E5%86%85%E5%AD%98Windows-11%E7%AC%94%E8%AE%B0%E6%9C%AC-%E7%A7%B0%E5%A4%9A%E4%BB%</title>
+      <link>https://t.me/AI_News_CN/47824</link>
+      <guid isPermaLink="true">https://t.me/AI_News_CN/47824</guid>
+      <pubDate>Sun, 20 Dec 2026 17:18:36 +0000</pubDate>
+      <description>微软力推8GB内存Windows 11笔记本 称多任务最高快40% 网友不买账 (https://telegra.ph/%E5%BE%AE%E8%BD%AF%E5%8A%9B%E6%8E%A88GB%E5%86%85%E5%AD%98Windows-11%E7%AC%94%E8%AE%B0%E6%9C%AC-%E7%A7%B0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E6%9C%80%E9%AB%98%E5%BF%AB40-%E7%BD%91%E5%8F%8B%E4%B8%8D%E4%B9%B0%E8%B4%A6-12-20)
+via cnBeta.COM - 中文业界资讯站 (https://www.cnbeta.com.tw/articles/tech/1591700.htm) (author: 稿源：cnBeta.COM (http://%E7%A8%BF%E6%BA%90%EF%BC%9AcnBeta.COM/))
+
+Source: Telegram @AI_News_CN · 166 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/v3_2TzwmwPIjctsrQb_gZGarXiYu2-_4A7QwGdKJGetlLag3T7-nKxjDpS82_n_0jxoIgfRJhkAJ_vYzAKAVj8Xv7I4ZF3W0dLnyHth53Rz_MJDCNbxrxHmjCGfWEypuPBBX_8DzNxAtZ8mrT-dn-t2lkE_Nw_9-np4x4PqUUH4t0FJA1D5c2WxkJNUFvD7Qs6ExSCCcZtGrw_zJpNZc_4kpfSFnDTq2ibHXUeVxYB6aeRjww5w7CNLZYR0LUc9o1nq1l6A4NkJkcpDYtk2eQPg7Qs70oFG1Hx7LKOmRz6V0A-z3GeIhaxd40cHAKLRG0kGIOvek93C3i3Hc7dYvTQ.jpg" medium="image" />
     </item>
     <item>
       <title>[@zaihuapd] 🤖 OpenAI 研究称员工在 Codex 会话测验中，近半数情况下不清楚智能体做了什么</title>
@@ -574,7 +741,21 @@ OpenAI 发布研究《Staying in the loop》称在关于自己近期 Codex 会�
 The Next Web (https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study) | OpenAI (https://openai.com/index/human-oversight-of-ai-research/)
 🌸 科技圈· 茶馆 · 投稿
 
-Source: Telegram @zaihuapd · 5,050 views</description>
+Source: Telegram @zaihuapd · 8,600 views</description>
+    </item>
+    <item>
+      <title>[@AI_News_CN] 🤖 OpenAI 研究称员工在 Codex 会话测验中，近半数情况下不清楚智能体做了什么</title>
+      <link>https://t.me/AI_News_CN/47823</link>
+      <guid isPermaLink="true">https://t.me/AI_News_CN/47823</guid>
+      <pubDate>Sun, 20 Dec 2026 17:01:47 +0000</pubDate>
+      <description>🤖 OpenAI 研究称员工在 Codex 会话测验中，近半数情况下不清楚智能体做了什么
+OpenAI 发布研究《Staying in the loop》称在关于自己近期 Codex 会话的测验中，研究人员 43%的情况下表示不知道智能体做了什么。94 名研究员回答 540 道选择题，尝试作答的正确率为 45%。
+研究分析了 4 月至 11 月的 15 万个内部上下文窗口。Codex 在最终回答中只提及不到一半的设计决策。OpenAI 称，许多实验风险较低,重要结果会有额外检查。
+The Next Web (https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study) | OpenAI (https://openai.com/index/human-oversight-of-ai-research/)
+🌸 科技圈· 茶馆 · 投稿
+via 在花 🎗️ 科技圈 🎄 - Telegram Channel
+
+Source: Telegram @AI_News_CN · 178 views</description>
     </item>
     <item>
       <title>[@cvebird] Github推送中心 @cvebird</title>
@@ -588,7 +769,7 @@ Source: Telegram @zaihuapd · 5,050 views</description>
 项目链接: https://github.com/amurah11315/awesome-web-pentest-tools
 #渗透 #awesome #awesome_list #ctf #ffuf #hacking #kali #nuclei #penetration_testing #pentest #red_team #security #sqlmap #web_security
 
-Source: Telegram @cvebird · 46 views</description>
+Source: Telegram @cvebird · 50 views</description>
       <media:content url="https://cdn4.telesco.pe/file/YVBu0GgWotlNDOap8geeSZFd4VbVgXqg09EKk_Yl5q9wc6CG0yV-49X6dvbQtOc7O_s1FfzGkO5BANCjudr9TipSBKa7GCHAwi9YWTwIC7M-o7KKxP8RtuySdLntY3IBelOVWOsgJfiWb9dNO0oEF6BGxXMguYq0-_s3xD8BF5t958LC_NdiJU4OUxEhWWqeJvq92gv53STLtYS4n8zQrmpTTO-FuUbLMaPCxCJ0yk23YE_oXw8pfAJFALMHVasbxg423_8MGEc8LBmYfvX44q6XY2KxOgKSzB1812FZld8eEnBcmjvAX09cpBW4PY-2xKxd01TG-B1WKe4TwqZxCg.jpg" medium="image" />
     </item>
     <item>
@@ -602,7 +783,7 @@ Language : Python
 Stars : 1491 Issues : 1 Forks : 173
 https://github.com/emberian/swarmholler
 
-Source: Telegram @github_repos · 463 views</description>
+Source: Telegram @github_repos · 593 views</description>
       <media:content url="https://cdn4.telesco.pe/file/ah1cbJGfi20udH0ZgbUeYo6IqHN8bIk7b0T5zmMBxVhL0xL5zs4EKKDYJQNPuxT-4F8xblQ3A2f-MscrZuzPrZkw5mMguZPHW16wfBNStFswREZ0_iiZD2J6iOPhb56VkaOKSnRezfWBL66Gmij__f2IGYiiBwezWiRWp0HaVXRFo8eHdgXW6u4KiBo65QTWdoiHh8y6cWtqTDI2Qqd6paaPxfmaMAGI0FxSuStF7O1kp8Uiiu5JpDtFaHJZI1OluXIvl22AiBDdMmXaP2Ygtchu3e6XJoJfGqUPKUCYeFSO6uuO5QudNXCY9p2A_2J-WnANb_3_h6SQhDzY-iInsw.jpg" medium="image" />
     </item>
     <item>
@@ -633,7 +814,7 @@ Source: The Decoder</description>
       <description>💽 The Atlantic makes the case for selling Nvidia chips to China
 An Atlantic op-ed (https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/) argues against the export ban, which is the same line Jensen Huang has been pushing for years.
 
-Source: Telegram @prompt · 213 views</description>
+Source: Telegram @prompt · 267 views</description>
       <media:content url="https://cdn4.telesco.pe/file/79f88b464b.mp4?token=B70PLkSkJ3SJzb8mSEAWe-EDO5o5VG9V7x481hCpdfctx1LFB1gx__NCkR9kTQDpdOTSaLTshwr_2ToqE1fx67hk4ZZ03ltDYom1xClNDt035ZrVJswce2hQD2weKVrwa97BGxgB7NYQ8BRcuCniupBVfnjSSrPDF1IWJ97Nq8lFI9mKMzwI29sZzdCNmoKrkMpRt3XG5JX72MvFkYMrH8FmiEfRUZIT2f7hSu9vK51HKxaDy7B83bWlRILqGx831gyvU5CX1_L9TTk4GK4SJUTYm6Bn0_UOrXQy9FVzrcj_pK6D15w15sNoef_lggdoSTM3GIohnAIzelhKJa_DbQ" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/UA9V3pZfCIklzV00jdIXcyth4QXJBsTArHs1_lflzV0_XeqvHjYlkPbaL4x_HypVe3O7EYAUmc77uUWewnwosL3zol4l9GOMrcwrqFAS6HfVIW5BZkwnJeOLmsMxSy1U82fEQtVpyArPoqE7WzxkVJ32TLD6il3wIWJuIi4FiEeqFd2iym8Ugi1Y23Lzj2qwE_Y0LnKoAnocejkDNP8-nWU1DT9AUUXrm-v5FcylECJSo5JfAbvnAfypqiudPQNAKWTqwuxu--YLxI_GFmpohNHOSLFx5khZxBC72ickVnYanK_DJqOU74xKQ6MEI_85Sq7NmFAlN6q_lGjgoLGkEw" />
     </item>
@@ -649,28 +830,13 @@ Source: The Decoder</description>
       <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg" medium="image" />
     </item>
     <item>
-      <title>[@cvebird] Github推送中心 @cvebird</title>
-      <link>https://t.me/cvebird/19936</link>
-      <guid isPermaLink="true">https://t.me/cvebird/19936</guid>
-      <pubDate>Sun, 20 Dec 2026 15:29:54 +0000</pubDate>
-      <description>Github推送中心 @cvebird
-安全情报 @BlackHatCN
-创建者: logicGG
-项目描述: 摆脱依赖的网络渗透工具
-项目链接: https://github.com/logicGG/EnvFreePT-Windows
-#渗透
-
-Source: Telegram @cvebird · 41 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/h-1dbx5FyIABt6Gn4O5f42Hc3u8cRWIAgcPFaZqipoR6_rtX73Y2ZN_d1DMR7G_rvKbhDF5350omCQDUfABg2ELX3uNmo3969DS9nWobQ1RslIYRjLJIVkrv1MXrmxYfWRm71k65o7JgQekszrJWm-kDH6iaunPJIcYaAUbhYXceOk9t76f1HZ1xJk_n7ad9-75k-DkhuQSjHl86KuvAcJ6t6CzyZAX43XaHYTZc13CJ7chjI-MkcqtM56Dubdf2chWEBcAOmiGC0uPPUipjP1V-aytXuaAXtvHxzy_ai6cTCr7jUQ3qvt11tDzy2RimKpZeGSTedrX4_lR3Pfj_pQ.jpg" medium="image" />
-    </item>
-    <item>
       <title>[@hatschannel] https://openai.com/index/how-we-built-intelligent-ui/</title>
       <link>https://t.me/hatschannel/7654</link>
       <guid isPermaLink="true">https://t.me/hatschannel/7654</guid>
       <pubDate>Sun, 20 Dec 2026 16:27:26 +0000</pubDate>
       <description>https://openai.com/index/how-we-built-intelligent-ui/
 
-Source: Telegram @hatschannel · 495 views</description>
+Source: Telegram @hatschannel · 656 views</description>
     </item>
     <item>
       <title>[@hatschannel] https://openai.com/index/how-we-built-intelligent-ui/</title>
@@ -679,7 +845,7 @@ Source: Telegram @hatschannel · 495 views</description>
       <pubDate>Sun, 20 Dec 2026 16:26:50 +0000</pubDate>
       <description>https://openai.com/index/how-we-built-intelligent-ui/
 
-Source: Telegram @hatschannel · 398 views</description>
+Source: Telegram @hatschannel · 534 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Ow_pZrR_tw9PHIZmLVbIah7IzWgp4HS5nnQlT_5MHAdA_S1VYynVxmkFckkp7R6A-wGMOENHyk6M0y1tWZ78LgIBKEb7W3iioFv88LdjVRf14wlwa7HJUsPUzW32ePPlprvS_aG59IE5xrDCmtbxtdmcJ5ZtLmji46Y4ec7TJDj688gz_d1szNz3xkPw7bFJ59TnOaNTegUeYcNWo1o7HEbx4xa9Vc6OTG5DpcW9bP9xqNIdmjQvmbQACOfMXdSX9hnpCSnIuR91WdSg1m890h4IWPp1dEvEp0_0uG-7N3JrpnHEMPT0d3ZUEo2UafZArPu75Xd7gT4Mlh79MvTbIw.jpg" medium="image" />
     </item>
     <item>
@@ -689,7 +855,7 @@ Source: Telegram @hatschannel · 398 views</description>
       <pubDate>Sun, 20 Dec 2026 16:26:16 +0000</pubDate>
       <description>母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走 #Google 美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini…
 
-Source: Telegram @hatschannel · 514 views</description>
+Source: Telegram @hatschannel · 672 views</description>
     </item>
     <item>
       <title>[@hatschannel] 母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走 (https://www.solidot.org/story?sid=86212)</title>
@@ -701,7 +867,7 @@ Source: Telegram @hatschannel · 514 views</description>
 美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立感，进而促使她更依赖 Gemini。这种恶性循环在提升Google AI 资产价值的同时，却彻底毁了 Kimora 的生活。Gemini 促使她疏远父母，称其父母是情感吸血鬼，鼓励她离家出走，争取自由。
 https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
 
-Source: Telegram @hatschannel · 435 views</description>
+Source: Telegram @hatschannel · 578 views</description>
     </item>
     <item>
       <title>[@hatschannel] JavaScript 代表团表示：</title>
@@ -722,7 +888,19 @@ import type { int32 } from "bun";
 请问你们团队有自己的整数技术选型方案吗？
 请问为什么选择 Bun 的整数？有没有考虑过供应商锁定 (https://zhida.zhihu.com/search?content_id=289840858&amp;content_type=Article&amp;match_order=1&amp;q=%E4%BE%9B%E5%BA%94%E5%95%86%E9%94%81%E5%AE%9A&amp;zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJp
 
-Source: Telegram @hatschannel · 378 views</description>
+Source: Telegram @hatschannel · 494 views</description>
+    </item>
+    <item>
+      <title>[Major Breach] rhysida claims data breach of Neptune Marine</title>
+      <link>http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=350</link>
+      <guid isPermaLink="true">http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=350</guid>
+      <pubDate>Sun, 20 Dec 2026 15:16:11 +0000</pubDate>
+      <description>Major Ransomware / Dark Web Data Breach Claim (Ransomware.live)
+Target Organization: Neptune Marine
+Threat Group: rhysida
+Sector: Transportation
+Classification Signal: critical-sector
+Claim Details: Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.393 personnel folders (243 current + 150 former employees).About 900 scanned identity documents (passports, ID cards, drivinglicences, diplomas, VCA/SCC certificates).20 BSN numbers in one unprotected spreadsheet; BSN also written infolder names of external workers.158 signed housing-deduction mandates, each with the worker's homeaddress in Romania.156 net-salary agreements (name, function, net hourly rate).281 Romanian-language employment contracts, 52 termination documents.101 bank accounts (IBAN) in one monthly salary payment fileHealth data, sickness advances, one death/repatriation file, onemarriage certificate, one private rental contract.Conclusion: a complete personal file of a migrant workforce is public.Full cost calculations of the largest contracts:Oceanwide, Samskip, Delta Logistics,Teele Hartman, Jan de Nul, CMB,Sarens, Sibelco.Steel purchase prices per ton, hourly rates per discipline, day ratesof the rental fleet, mobilisation fees.Internal margins: *% risk + *% margin </description>
     </item>
     <item>
       <title>[BleepingComputer Security] Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
@@ -765,7 +943,7 @@ OpenAI 在论文中说明，他们做这项工作时并不知道 Alpöge 十二�
 那这个「殊途同归」该怎么理解？
 你可以说，这是人类几千年数学遗产中已经奠定好基础但从未被人类识别出的那一条道路。两个 AI
 
-Source: Telegram @aigc1024 · 201 views</description>
+Source: Telegram @aigc1024 · 270 views</description>
     </item>
     <item>
       <title>[@aigc1024] AI、数论、张量、计算复杂性：震惊瘫坐的十二月</title>
@@ -799,7 +977,7 @@ Source: Telegram @aigc1024 · 201 views</description>
 那这次的新东西是什么？
 我们平时说一个整数，通常把它看成一个孤零零的数轴上的点。但它实际上有无数种不同的表示方法。你可以用二进制表示它，用三进制表示它，用五进制表示它。对于每一个质数，都可以得到一套描述这个整数的数位。而这些看似毫不相干的数位之间，存在着极其严格的联系，因为它们描述的是同一个整数
 
-Source: Telegram @aigc1024 · 155 views</description>
+Source: Telegram @aigc1024 · 213 views</description>
     </item>
     <item>
       <title>[MarkTechPost] Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra</title>
@@ -817,6 +995,40 @@ Comparison table: the 10 best AI agent frameworks in 2026
 Source: MarkTechPost</description>
     </item>
     <item>
+      <title>[@aigc1024] ⚡️ ⚡️ ⚡️ ⚡️ 😂 😂 😂 😂</title>
+      <link>https://t.me/aigc1024/28392</link>
+      <guid isPermaLink="true">https://t.me/aigc1024/28392</guid>
+      <pubDate>Sun, 20 Dec 2026 16:03:59 +0000</pubDate>
+      <description>⚡️ ⚡️ ⚡️ ⚡️ 😂 😂 😂 😂
+🧐 每天狂撒500万红包 加入即可有机会领取
+➡️ 豪礼大放送、高端嫩模、劳力士手表、奔驰E300 加入 #182体育 等你领取， 电子可拉2万一注
+🤩 🤩 🤩 🤩 1820036.com (https://1820036.com/)
+人民币平台 不限ip 免实名、免绑卡
+🤩 🤩 🤩 🤩      n10086.com (https://n10086.com/)
+USDT台 全网最高返水3%每日无上限
+⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
+🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩
+⚡️ ⚡️ ⚡️ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
+⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
+1. PG电子赏金女王一举斩获830万并成功提现
+2 .PA真人豪赢644万一路长虹一天实现暴富
+3 .PG电子爆890万并以成功提现实现财富自由
+4 .大哥在PA真人百家乐累计盈利突破1000万
+🔤 🔤 🔤 🔤 以及C币，K豆，OKpay、 👌 微信， 👌 支付宝，银行卡等30多种存取款方式，通畅便捷
+大额出款额外奖励8888-128888，双重日存彩金128888+4688每日送，周流水彩金68888每周送，双重签到彩金16888+3888送不停、，每笔存款加赠1 %
+🌴 官方频道： @vip182ty888
+🌴 官方频道： @N1GW8
+💖 专属客服： @vipkf_182ty8
+🌴 体育推荐： @VIP182TYTJ
+💖 双向联系： @vipkf_182ty2_bot
+💰 N1国际网址 ： n10086.com (https://n10086.com/)
+💰 182体育网址： 1820036.com (https://1820036.com/)
+
+Source: Telegram @aigc1024 · 172 views</description>
+      <media:content url="https://cdn5.telesco.pe/file/f3a41343f2.mp4?token=XRxngSbMmRbP6jBWA1Q2NmzS6RdzUx1A7x_zeaaL8m_H6Kw2hX4o_yH08Lf62yOfk26SJBNq9GLrGPWczmxNgvou4RxaLPRcw3T2pWH9Ja32amlMIfh3NiFCy--apyLMok9XnP4A8g-83OIpEuU_PkHhePsPL-rBcU7I2EhM4P0mgtZuM7y5Ehf0edDmFbXKb6ZL0lSO_99TLxJ7VdghSTeKG5BLV_EZRdH6kN-nyy3yIAreInDncL_Ie7GLrgjN7T9EtfLiNhMGTFUTQe8W2wUNY6sJ4xMI--lZlKQIufFgXTMvkEWEI1H7YbEeq9JFDdEPxq1gvz8JAK5I1xSz8A" medium="video" />
+      <media:thumbnail url="https://cdn5.telesco.pe/file/MtaW21zx_u0itFDIfKXYdn7RQziGVrKK4vehl8Wv0700ailQ-X6nyBnDj4m9rlfNxnBxKc-_otjUzfBPCDgzqhLfTyVrfyJy5azjCzjv5qoMnOpqxNfJjrL5_amSweC4Tmj3Q4I7OmSG_-KDZ49ATU865zi5Zw_ZUbVyIyd4jm3KxKVZ1siVewPAi_2b8zGaSFraHSz1CJc5FQyDKBhoWuWLkCd5BWJicWkChrttN0_QFCa40DkkX4gFJLBQx-md2vJii8RgadD_ABx3oU7T__nK5Y_D2ErCyCfePajhvU-g6MVlq1u2dx5KgQ9u-qEbT3tbXOd2VvKzV8RUq3tOmQ" />
+    </item>
+    <item>
       <title>[OpenNet.ru InfoSec (RU)] ���������� � kTLS � TCP/IP ����� ���� Linux, ����������� �������� �������� ����� root � �������</title>
       <link>https://www.opennet.ru/opennews/art.shtml?num=66975</link>
       <guid isPermaLink="true">https://www.opennet.ru/opennews/art.shtml?num=66975</guid>
@@ -824,6 +1036,19 @@ Source: MarkTechPost</description>
       <description>� ������ ���� Linux � ����������� ��������� TLS (kTLS) �������� ���������� (CVE-2026-145930), ����������� ���������� �������������������� ������������ �������� ����� root, ����������� ������ � ���������� ����. �������� ��������� ������� ��� "Dirty Wrap", �� �������� � ������������� � ������� �������� ������������ Dirty Frag, Dirty Clone, Dirty Decrypt, Dirty Pipe � Dirty COW. �������� ����������� ������� � ���� Linux 4.20 (2018 ���) � ������ �������� �������� ���������. ������ ��������� ������������������ � ������������ �� ��������� ������������� Ubuntu 24.04/22.04, Debian 12/13, RHEL 8.10/9.9/10.3, SLES 16.1/15 SP7, openSUSE Leap 16.1, Amazon Linux 2023 � Fedora 43-45.
 
 Source: OpenNet.ru InfoSec (RU)</description>
+    </item>
+    <item>
+      <title>[Major Breach] rhysida claims data breach of First Community Credit Union</title>
+      <link>http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=349</link>
+      <guid isPermaLink="true">http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=349</guid>
+      <pubDate>Sun, 20 Dec 2026 14:18:31 +0000</pubDate>
+      <description>Major Ransomware / Dark Web Data Breach Claim (Ransomware.live)
+Target Organization: First Community Credit Union
+Threat Group: rhysida
+Sector: Financial Services
+Country: US
+Classification Signal: massive-data-volume
+Claim Details: First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in assets and 46,875 members on the NCUA register. Its charter, number 60103, dates from 1939; the administrative office is at 310 10th Street SE, Jamestown. The Call Report for 31 December 2025 shows assets of 1,451,247,542 dollars, loans of 1,052,243,761, shares of 1,125,148,727, equity of 168,726,559, interest income of 71,001,403 and net interest income of 42,570,193.In November 2026 a complete copy of its file server, mail server and database server was taken: 73,476 files, 1,176 GB, documents dated 2010 to 2026. Folder structure, file names and dates are preserved.By type: 26,628 PDF files (228 GB), 23,804 JPG images (117 GB), 2,722 spreadsheets (42 GB), 1,882 video files (182 GB), 1,466 Photoshop files (138 GB), 1,245 Word documents (12 GB), 1,091 saved emails (12 GB) and 221 Outlook archives (.pst, 156 GB).By category: the member register - 35,091 checking accounts, 137,554 savings accounts, 28,026 loans of 1.03 billion dollars, 35,075 debit cards with full number, expiry and limi</description>
     </item>
     <item>
       <title>[@aigc1024] 🤣 笑死！！有人让 GPT-6.3 Astra 跑了 888 次流体模拟，就为了研究怎么拉屎才能不被马桶水溅到屁股！</title>
@@ -841,7 +1066,7 @@ Source: OpenNet.ru InfoSec (RU)</description>
 合着这么多年，我们一直在忍受马桶的设计缺陷？？
 这才是我想看到的 AI 改变生活！！ 🤣
 
-Source: Telegram @aigc1024 · 195 views</description>
+Source: Telegram @aigc1024 · 238 views</description>
       <media:content url="https://cdn4.telesco.pe/file/2fd102543b.mp4?token=p1FlNT6vN9RQvS0rECNhVVP7wtz3-odxbk4DnoyDpC5IBmQylXYacF9SIbnMIyApVV0Ff7quS0qfn9MUVjYyqOdhJ65Lk427jB1z3r9bAdU-nh30hsd1Bq93emfhJ5rVSq6tla6EIR0gf75kgZ5NSMCYBPCifi7mmYYNbBClREUAbnYwfNx_rq4QfBct93tSfepKUgl5ZLMTWonTwJFdK7V3lZeioqFQs7dAwSmYcyspXhYC4tllX0crZz9fvbdJc7Ko0hv_kqJmaPewz43d85UELUOARqMy__9yUDGBf3nlneYRMEAsDFacXkcC5AuKUAzTz6vx_eV7uuVS-bsHjjzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/tx-g1N7UHgo7fCXS-Mylm7GtMDabff2Th85CI8NcGWuuvfxJx3ln3Z0DKTdsPuqCVHBUOE70MDrknOfhPKZP-CB8fn8ZVoyaOFDmK-gloToy-Eqbg2-mUp-hjKT-rj_dy5A9CVV-QyCDnswgB85diljgwUURhlCLzf8Mp5aPYMpcDHBxm5y7dLcVfhFd2yc9rHrUTvvLlLRI4iNO3mXRoWu1jVnTbLf0rgKPHlNcKWSxnGY_rK1w22mxxZh3V5WJr-QfXpoGd8chkGwaW40pECPWGBniHriMOROPjaF6O_CIphdnBZHqoPm9_gyAsfRmE2QLXHdOdRknDs9_fb2pbQ" />
     </item>
@@ -853,7 +1078,7 @@ Source: Telegram @aigc1024 · 195 views</description>
       <description>https://www.linkedin.com/posts/cybersecurity-redteamleaders-christmasoffer-ugcPost-7540175211879559168-hDEj/?utm_source=share&amp;utm_medium=member_android&amp;rcm=ACoAAD7or8YBQbfir-57HBad2SBsnJZoXQqZwmc
 7 شهادات مجانية من Red Team Leaders وكمان فيه خصم علي باقي الحاجات في المنصة زي الشهادات والكورسات
 
-Source: Telegram @CyberSecurityforall24 · 442 views</description>
+Source: Telegram @CyberSecurityforall24 · 496 views</description>
       <media:content url="https://cdn4.telesco.pe/file/Bo6tHZfL4bh3b-Nc5w3hsT1M-_fML85y7fi3Yu_P8FJxL0NOtstJLGfE8fs5EWSMyLzgBYKIpnVWmRg6ksWijUFeVBXNZxjI-qRBqBm_7t7vj4Q-ai7TJydc-D7Ao4me9pgxnJa1GInOxyE70OlFeVRBS9IAs6KTKZDmkz5Gru9V6oCJC4pI1hhSm3zSK4QGPoJWUZDp5yAjhAAjzV42y4oQ2SoJ1_NCCS_kJTnDxUKliMXm2GYuQHtcH3eeL4kmDomDYJKLd6r6QTOXZotXpauAKq4nMVob_NXzhYXC_3A-it99A3mHZJd6M5kjCYWIz-PH7R51ACL15OrGbKIaeQ.jpg" medium="image" />
     </item>
     <item>
@@ -870,7 +1095,7 @@ Source: Telegram @CyberSecurityforall24 · 442 views</description>
 Забираем — здесь (https://github.com/biolend83/tubehaus).
 @exploitex
 
-Source: Telegram @exploitex · 85,700 views</description>
+Source: Telegram @exploitex · 92,400 views</description>
       <media:content url="https://cdn4.telesco.pe/file/KHmgiVk0GX1fhPV0SWx8vVgYItj5A5gcOwl6uhJytu37mObM_rhpUocR-hCa2ogfp69Z4X8-HnzTBSM9XQFJh-5S5avvGcNbCyLTcX__2OeYXC8qA5ZV2ZN2JB103vzNHWzndwEPGXt9MvPj4e8s-lanFwuFJvCpgN81RT3Weuo_T7T9Bbvdn8EEZBarK8e34pZSP4YMDCxId-4LzrDb3MwjfTtlame32raWrB-7yCv2wAHe-0NJ29FSJIGx1KRJ0-HZfIM4Byhdp3D0IANbbE76BuZDXK_uwYyRSUxbqX7rINsm7m6geI4Hdp7q1HRbq8N0IdnG-l6wxr6j9b-OwQ.jpg" medium="image" />
     </item>
     <item>
@@ -886,7 +1111,7 @@ Source: Telegram @exploitex · 85,700 views</description>
 — Работаете командой. Один проект, общие правки.
 Фото, видео, аудио. Пробуйте: ССЫЛКА (https://pointgpt.ai/cowork/)
 
-Source: Telegram @gptpublic · 3,790 views</description>
+Source: Telegram @gptpublic · 4,050 views</description>
       <media:content url="https://cdn4.telesco.pe/file/j8NblOvayQRv5kxdARrAiUPIJGt6IxDZy_cwspAayJreRRRa1dPQ-CdLwR4-bW1VgVbtwNUZPZ_JHc3ZU_0uAFTlVyu4ex7t2fKDhqcU2Qc47x2kRHAh_Rdo0UOskePv8papLK-iqKPGcyxbVRa_44F7_VHNT4QDAVpv_gxyd-ohS3_wK0XyUt3ZVTSDu7uspqAZERRxgubiTCy3W8B-vVst0cyFVWTL5jFC_EnJx8Z0cv6IYbBcSMr7xSSfIvzWydd-3ZryAxQNJrZigfD3IgOGpmqKXBp2nbuPCgxnJWuUY8JUdQ2TsljTLMVY1DF-Smh1dBAAZXqKQHdWC26yyw" medium="image" />
     </item>
     <item>
@@ -903,42 +1128,8 @@ Source: Telegram @gptpublic · 3,790 views</description>
 🔥 — да, бывало...
 👋 Подпишитесь на Hi, AI!
 
-Source: Telegram @hiaimedia · 29,300 views</description>
+Source: Telegram @hiaimedia · 31,000 views</description>
       <media:content url="https://cdn4.telesco.pe/file/XR8-vyAJp9UvUsuINzXIfo9kAf0UeQBQdK7mJaVAgowiv7wUaxdB3Mo6eDtfYuQgRhEfuMPVy0SbSMdmv-iHnvaP0vY7gQl2Zbt5WqWb4aTNEzB7QPlIL6QJTd2-NQWjSEjEhv_Jx4gRIGF1_TUGgFm3QoEXA4YBtuBuHcSVkrFwAWnztBTdLL8lSsJ5FbcI76dQyh1znX_zCmDK_OFY8VO5LeS-hsUL1jq5rZFedEwXGWuFWxO81RqvfC2LDklUh0EGAc-gz0ildmKILIeWEb-dGTBn4zY5DwMoeHjqk6lBgAdBfUHUePcov5c-EIB9bAQOjPHa7Ipiwm8os-WkLA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@aigc1024] 🤩 🤩 ❤️ 🤩 ⚡️ ⚡️ ⚡️ ⚡️ ⚡️ ⚡️ ⚡️</title>
-      <link>https://t.me/aigc1024/28390</link>
-      <guid isPermaLink="true">https://t.me/aigc1024/28390</guid>
-      <pubDate>Sun, 20 Dec 2026 15:10:01 +0000</pubDate>
-      <description>🤩 🤩 ❤️ 🤩 ⚡️ ⚡️ ⚡️ ⚡️ ⚡️ ⚡️ ⚡️
-😀 😀 😀 😀 😀 😀 东南亚盘总首选平台
-🧐 每天狂撒500万红包 加入即可有机会领取
-#全网频道上压1000万U #PG电子 #真人百家乐
-🤩 🤩 ❤️ 🤩 20280747.com (https://20280747.com/)
-人民币平台 不限ip 免实名、免绑卡
-🤩 🤩 🤩 🤩    https://n10085.com/n10086.com (https://n10086.com/)
-USDT台 全网最高返水3%每日无上限
-🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩
-⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
-⚡️ ⚡️ ⚡️ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
-2028体育封神榜
-1. 电子天选之人PG麻将胡了爆出535万
-2. 赌神附体百家乐一路长虹喜提443万
-3. 电音派对电音一响大奖登场狂爆302万
-4 . JDB财神捕鱼火力拉满一炮炸出415万
-⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
-大额出款额外奖励8888-128888，双重日存彩金128888+4688每日送，周流水彩金68888每周送，双重签到彩金16888+3888送不停，每笔存款加赠1%
-⚡ ⚡ ⚡ #支持USDT 以及C币，K豆，OKpay、 👌 微信， 👌 支付宝，银行卡等30多种存取款方式，通畅便捷
-⭐️ 福利频道： @GW2028TY
-⭐️ 福利频道： @N1GW8
-💖 专属客服： @GWKF78
-💖 双向联系： @GWKF78_bot
-🌐 N1国际网址：   n10086.com (https://n10086.com/)
-🌐 2028体育网址： 20280747.com (https://20280747.com/)
-
-Source: Telegram @aigc1024 · 209 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/KLoJnxtesGJSAGCqAg-vmvnvAPkwANwTc1d3S4Pt6Jlgp2Mtg5AEG7hqM-foAkRaIC098ERSTIfBTHvq11eAimzJQOafQTjJDJFlDZiwAzzUwoUWur_7sGpWz6CxfUYMHgeeHJZxkKb8rYbVgejVJTqlRi360WlKimpYLyB412bG2HSygYuVKi7xR5y3tBcBNpeMHn0TRs-xrimAZXHmpD_kEIp8Mdc_Uer-RlLu9WJlxn0uDcgbgAVIrDTO8S86pO26YLwV9BUXIYIyupIiozbP7qZ2MvOs35WFCWndxuWdoiKO34w-MSF1c26C7iq20k-D290s2hyscrhaxNKfFg" medium="image" />
     </item>
     <item>
       <title>[@open_source_friend] RuView — платформа WiFi-зондирования, которая превращает радиосигналы в данные о присутствии, дыхании и пульсе людей без камер.</title>
@@ -954,76 +1145,8 @@ https://github.com/ruvnet/RuView
 ================
 Поддержать канал можно на Boosty (https://boosty.to/triangle_black) 👁
 
-Source: Telegram @open_source_friend · 3,680 views</description>
+Source: Telegram @open_source_friend · 3,910 views</description>
       <media:content url="https://cdn4.telesco.pe/file/m121CGMX8jtE7h9kOUW7GkBmtjaWD21_CR3MJBIAAt9NWjzez-ZiSbcNtSAMGh3nFoZQZULf5MjOwvo2zLPdHdnerVt3c2MqUbsFLO-WAn1QG97QHShP7ZnwpJL3nIoUgvbn-LaeZwcGrEzKeE1XTfBFtaiqOnHRTqpP9L-c_25nFk2pkaYrdUoYrn8KiklFUOJM3_2VEsKCOXUBm3BirjNrns-lfnB6bYcsl0sOlO_EO6zvReJi_rwX86m4fsdDeAhNjYd6MgktHkqf9gkSIVP2EyZfAWO5xjv1cF4SJmeUDhYx5TZGZOSWTJJWXXjoQ6YQRgZE7j78jTiq2nONiw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@aigc1024] 😀 😀 😀 😀 😀 ⚡️ ⚡️ ⚡️ ⚡️</title>
-      <link>https://t.me/aigc1024/28389</link>
-      <guid isPermaLink="true">https://t.me/aigc1024/28389</guid>
-      <pubDate>Sun, 20 Dec 2026 15:09:07 +0000</pubDate>
-      <description>😀 😀 😀 😀 😀 ⚡️ ⚡️ ⚡️ ⚡️
-1️⃣ 122体育全新旗舰品牌，正式启航
-1️⃣ 时间沉淀实力•岁月见证信赖
-🧐 每天狂撒500万红包 加入即可有机会领取
-➡️ 豪礼大放送、高端嫩模、劳力士手表、奔驰E300  加入 #122体育   等你领取， 电子可拉2万一注
-😀 😀 😀 😀 😀 1221395.com (http://1221395.com/)
-人民币平台 不限ip 免实名、免绑卡
-🤩 🤩 🤩 🤩       n10086.com (https://n10086.com/)
-USDT台 全网最高返水3%每日无上限
-⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
-🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩 🤩
-1.PG电子招财猫、招财进宝幸运爆发狂爆522万
-2. JDB财神捕鱼、炮炮出击火力拉满狂炸476万
-3.神秘盘总PG电子赏金女王一顿输出狂揽572万
-4.PP电子极速糖果200一拉爆出11060倍提款220万
-🔤 🔤 🔤 🔤 以及C币，K豆，OKpay、 👌 微信， 👌 支付宝，银行卡等30多种存取款方式，通畅便捷
-⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
-大额出款额外奖励8888-128888，双重日存彩金128888+4688每日送，周流水彩金68888每周送，双重签到彩金16888+3888送不停，每笔存款加赠1%
-⚡️ ⚡️ ⚡️ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡ ⚡
-1️⃣ 福利频道： @qsty8999
-1️⃣ 福利频道： @N1GW8
-🎁 体育推荐： @QSTY988
-❤️ 专属客服： @QSTY567
-❤️ 双向联系：  @qsty168168_bot
-1️⃣ N1国际网址：  n10086.com (https://n10086.com/)
-1️⃣ 122体育网址： 1221395.com (http://1221395.com/)
-
-Source: Telegram @aigc1024 · 166 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/d9cd3370a2.mp4?token=am2F-JdYlUdlr5sfOa9gykh7KgfBhs-ElSlz0BsSBO3D0myOlTo4uFdCm_KtSrBSe9_bR7PpvP2hJ6Im8hCxIvLylUp7b4Iw5IsaDJcOYrL0zTNAXbA-0Fs7xubptDwuNv8i7AMzrKxQciWVwBdNsqZSMAIJ-IyudGOXRdkgUDCuYpY3FjM8jAEyxv6ehtDgT9m8p4UtfPV0jq66WzwsQee4GBDN9eiT6gsDS9oRF_GxeJ36CIdHFOelWQjEREFeXVw-0qqAyyMzHsuGRvrif3wHpt1AzNlUSKkcsA5glH9Vr4Wt7AFAkzz5-9IHnBlX4RYxpNJfJdVwn0zKrmLqNw" medium="video" />
-      <media:thumbnail url="https://cdn5.telesco.pe/file/Flb0HaB0msEZ7kvHOwQb0zJCEwkG5pYKupgg96EYd_dLDbiyQQwkDk2A6Zo8hhSMpXC24BZffIg4umSeEuMW97UOEZvcj-79gDU-H41HbVPgX2b44PZ58qHswQz7bIsUYKcXfplpPYZum2-cRF3T6ckxfb2lJJNmqDHuAuVqqOs8pQn1S1zeq7BJ0XZQG1iGETrJslEBAvSUFuQL2L9jFrw7REUqGZYCp9n_6flPCmyzLhgUMe_8wfCOlx0RZ3yixo1O2N9qVoC22gDDeQZ3vKoEOzYnAXvw0qJ9dQy5paeNlJ-1BSBTi5p0Md-8Vs1woLBIxEKhH2JAno5lRFMP1Q" />
-    </item>
-    <item>
-      <title>[@aigc1024] ☺️ ☺️ ☺️ ☺️ ☺️ ☺️</title>
-      <link>https://t.me/aigc1024/28387</link>
-      <guid isPermaLink="true">https://t.me/aigc1024/28387</guid>
-      <pubDate>Sun, 20 Dec 2026 15:03:08 +0000</pubDate>
-      <description>☺️ ☺️ ☺️ ☺️ ☺️ ☺️
-😘 😘 😘 😘 😪 😮‍💨 😵
-🌟 品牌运营 · 公平透明
-🈴 上亿储备 · 实力品牌 · 放心娱乐
-😀 官方网址： 6G.com (https://www.6g605.com/?cid=1828187)
-📌 柬埔寨专用域名： 6G.VIP (https://www.6g605.com/?cid=1828187)
-🦧 🦣 🐘 🦛 🦏 🐪 🐫 🦒 🦘
-😔 持续积累口碑，平台实力看得见
-➡️ 新人注册即送 🔡 36U体验金
-💎 原平台VIP等级 · 无条件转移
-💎 返水 😀 . 😀 😀 起·无需打码
-💎 代理全线抽水+负盈返佣高达50%
-💎 邀请好友奖励 🍌 🍌 🍌 U
-🦬 🐃 🐂 🐄 🫏 🐎 🐖 🐏 🐑
-😔 大额处理更迅速，服务体验更稳定
-😃 爆庄实录｜3天狂揽1086万U
-😃 新客首存6万U，豪提209万U
-😃 500一拉，PG实力兑现133万U
-😀 官网： https://www.6g608.com/?cid=97032546G.COM (https://www.6g605.com/?cid=1828187)
-😀 彩票: 6G567.COM (http://6G567.COM/)
-😕 飞投 @AA6G 💻 客服 @KF6G
-1️⃣ 代理 @daili6g 🤑 爆奖 @ceo6g
-🔓 实力无需解释 · 出款快就是证明！
-
-Source: Telegram @aigc1024 · 165 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/PDgFvv7lVbZ_fIm7-yl6w3j1XqXDoHjgzm9GfQDHS8RROHrHV61tqpKZ6mM5_kKK22VpkLy4p-BxPeB4MQ9j9tLQev6tJuvpEfikLP4AFHSNJdypy3xLXjNojqHr20NdCmsoU-H9ib7wC1gX0FYp5MqfQnBbCGTg3lUwud6EaFnE_dt-XwTLBKcDtwThTKQKBaM3_hXDTBM4yJBMRwgpBS0ygE7XUJoCuhOYqnGqUALdOqifqEFs6vobhnbGJm3qUDtaFV-8K7vdC3zSiwk1-MjxH1vSi-wlnOKLtXG702SYFdMLUi3WU7t9KCtcgho6M_03iLtId8FRDdgf83yHEw.jpg" medium="image" />
     </item>
     <item>
       <title>[@githubtrending] #assembly #ps5 #ps5_homebrew #ps5_jailbreak #ps5_tools</title>
@@ -1034,7 +1157,7 @@ Source: Telegram @aigc1024 · 165 views</description>
 This project provides code, test tools, and evidence for research into a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23. It reports successful code execution and kernel read and write access on firmware 14.00, while support for other versions varies and is less fully tested. Its documented findings, test results, and offline checks help researchers study and reproduce the work. Changes do not persist after a console restart.
 https://github.com/ZigZagBoi1/V14.00-v14.23-Research
 
-Source: Telegram @githubtrending · 230 views</description>
+Source: Telegram @githubtrending · 270 views</description>
       <media:content url="https://cdn4.telesco.pe/file/E8fj4CMw6gVB0aSHtTtR88fN79ZUf30_WBETZvfEwbOPmovTvLeZJCD0f_WYqfFw5AQUzyhaB0iO27A2aQs8MLnw_Prrcc-Mkc3xIdN5BdFoLpR8dXLXD_eePQNI53akH7eKyOh8qGCV7p16LzL2Q76y1l0yQUHaQ7418DbWjXJWI9MvN5Qh6LtHxZ1mzmBP25eAoC-gM8cRE8WKukuWR8RmGcoxjleoxi1KlZr8MXZR2vcSxzguHH1P63LshZRN0zmlzQYJ6viwhNQjLEC_mw5Pr4Pxd2W7pZYPceptvQvhgWxJqebKexUAc5J5j-pSq1vObxOBqMSD7YeeHJ5usA.jpg" medium="image" />
     </item>
     <item>
@@ -1050,7 +1173,7 @@ Free People API (https://monid.ai/lp/free-people-api?utm_source=findpeople.so) �
 Проект с открытым исходным кодом, подключается к Claude, Codex, Grok Bot и другим ИИ агентам через единый API-ключ.
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 1,730 views</description>
+Source: Telegram @dailyprompts · 1,850 views</description>
       <media:content url="https://cdn4.telesco.pe/file/sqg8jTNIdckqnHvEDhUwlSoW8lR6u6b_O5qmZ3x0AYGQTXJagtTuPbuuC709X2BOiU8q6y1WEVcVEIsjNuKcUT0x1UJ0Ueu_1b3p5s_4W3M8W9PHvm-6zPpPb7LnoJ9nw1VY9GLdfmOgUa7Deq2lC4VUIdGWKr6W15oaSpZeYz_BePwFaQYDzXeDpIINstPn83aKcAGXjIx4Z-HERPGC32khr77qz2_Yok--2EEuylcnoZr4qG3pXiSgx8SohXfDh_OSo4wYPOjLIaDvamjgbqggOV2iIdaHFNYKsZ1hatf7hJK5gwydbeFFiBDM9phCsZnEd9vJV94wlzf_Wj30dw" medium="image" />
     </item>
     <item>
@@ -1063,7 +1186,7 @@ Source: Telegram @dailyprompts · 1,730 views</description>
 —— IT之家 (https://m.ithome.com/html/1044502.htm)
 via 风向旗参考快讯 - Telegram Channel
 
-Source: Telegram @AI_News_CN · 260 views</description>
+Source: Telegram @AI_News_CN · 304 views</description>
     </item>
     <item>
       <title>[@xhqcankao] DeepSeek 更新自研分布式文件系统 3FS 并首次公开系统论文</title>
@@ -1074,7 +1197,7 @@ Source: Telegram @AI_News_CN · 260 views</description>
 深度求索于12月18日更新自研开源分布式文件系统3FS，并将GitHub默认分支迁移至vnext。此次更新面向数据清洗、训练和在线推理环节，并发布了15页的系统论文。根据论文披露，DeepSeek日均服务超过100万亿Token，多套3FS集群合计存储约1 EiB数据。新版vnext引入纠删码并新增专用推理缓存客户端，3FS牺牲了单次小读写的低延迟，也不适合高频增删海量小文件。
 —— IT之家 (https://m.ithome.com/html/1044502.htm)
 
-Source: Telegram @xhqcankao · 4,650 views</description>
+Source: Telegram @xhqcankao · 5,980 views</description>
     </item>
     <item>
       <title>[@ai_exee] Эти вопросы ( принадлежат ) принадлежали всем</title>
@@ -1089,7 +1212,7 @@ Source: Telegram @xhqcankao · 4,650 views</description>
 Если независимый исследователь опубликует такую идею утром – к вечеру она уже у всех лабораторий мира, включая те, что не ставят фильтров безопасности. Отозвать ее нельзя. Поэтому Anthropic считает, что должна разрешать подобные исследования только своим сотрудникам – внутри компании находку можно засекретить и проверить, а снаружи – нет.
 Мне даже кажется, что в Anthropic искренне верят в свою логику. Вот только конструкция рушится потому, что перед нами – непрозрачная коммерческая компания, которая ведет активную конкурентную борьбу на ИИ-рынке. Буквально 10 декабря Anthropic отчиталась (https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf), что модели ускорили ее собственный R&amp;D примерно вдвое и самостоятельно доводят отдельные улучшения до продакшена – а 18 декабря закрыла внешние исследования п
 
-Source: Telegram @ai_exee · 3,280 views</description>
+Source: Telegram @ai_exee · 3,460 views</description>
       <media:content url="https://cdn4.telesco.pe/file/MjXXPRKfTf1jtYkQ0VkwitlYHZJhDrzrIjwUvhKM6RI_VaTMs74LUgkI4CIH3oHblRd-BfHlmboSFW3barrYymkQPgEWYcHsGQnA-rlG4e24SPurfOEXOfVKSXXcwtp83SBoxg3c795Mi6pQoITJ_oOKixE86213YvVexMwkJoiRKzBPd_xWvi82a57Owco2-og-AItH7-MpG1jn-4DNVfQnzYXfO0Gftenrl4L_ugIKlCBCh2bo3FNGDLwz_Z4STvSimzw67fs_VZs641i-TwxnUrNMHRA9L1ikjuI-awj_QtsypcqLEe7D_LHeKIxNTMAjDx5dQ6Pcg_PyyuAj4w.jpg" medium="image" />
     </item>
     <item>
@@ -1112,7 +1235,7 @@ Source: The Decoder</description>
 Harness² is a framework for improving how AI agents handle unfamiliar tasks without changing the underlying model. It tests changes to components such as prompts, memory, tools, and skills, then combines useful changes based on how they perform. It also keeps lessons from each task to guide future improvements. This helps agents adapt their working setup over time and can improve performance on professional, legal, office, web, and coding tasks.
 https://github.com/google-research/harness2
 
-Source: Telegram @githubtrending · 251 views</description>
+Source: Telegram @githubtrending · 280 views</description>
       <media:content url="https://cdn4.telesco.pe/file/tWbf3eriTEmUtNn8b9h-hCk9lS6RW3RehFZN_jCihPcI_-cgb-YW5fY44_J1P7v9ndHuR18jucO_3_HAJrXJlPUhZLqtISex9WaltYJmgEnv-QxyQ8VPjsK7nIyKEZgct8NXgxUY8FxlTQV99wwCE57DtWmpiUMgTCstNQ_XWta1S-kkGQzri7Pqw-3zWTNIRhbyfV1f-e_6eM5PNOfhnu_DfB1jfqTrJ7bDIOO1vtjnrs1N97u3IYJlSY6DTk01sfv3TRsI_w4WcDxO7lKDWaZsmZm2nV-clrevUatjamhu4UxMLWhZI1UQ9XaHV-YRaTQ_I8LOtB7Zgsf3k7tjbA.jpg" medium="image" />
     </item>
     <item>
@@ -1126,7 +1249,7 @@ Source: Telegram @githubtrending · 251 views</description>
 Physical AI Garage, открываете музыкальный робо-кружок?
 @exploitex
 
-Source: Telegram @exploitex · 80,200 views</description>
+Source: Telegram @exploitex · 85,300 views</description>
       <media:content url="https://cdn4.telesco.pe/file/KkfqVxASeV8J3nl-E6iCLRygxuaJ92-BNBQ6TDrBQ8rFVlHOb237o2KQDduHHVasce9OOpTSoliVvdHSWjBtUw55atAMKuLK2rX34sSc8N-pkPgDAoKjHlhZXMozMp_fMn9EAFdMkQIuccYgZexmHYpb7N-1G3NM04LD2wGXy-omdqC4Y5Y2MIGMbBBss3JSnFOohAWm3nENANTOT--qLMluT349O_t4SAunUPDPIV2EbZrTcNC-QnBGVE9-a6lQ1-yK2QN_6jfgePVEuuo-s-B5Ijgn3IGCzZ56eTw5bgYtDf1f64W0Mj3WpQq-e-oYMfgSAAtN4cjNkyVYsbVD7A" medium="image" />
     </item>
     <item>
@@ -1138,7 +1261,7 @@ Source: Telegram @exploitex · 80,200 views</description>
 OpenHack is a local AI security scanner that reviews source code and tests running web apps you are authorized to test. It checks potential findings and provides evidence, suggested fixes, and proofs of concept. Results can be reviewed in a browser dashboard or terminal, helping users find and manage security issues. Scan history and findings stay in the local workspace, while the selected AI provider processes the source excerpts or requests needed for reviews.
 https://github.com/openhackai/OpenHack
 
-Source: Telegram @githubtrending · 268 views</description>
+Source: Telegram @githubtrending · 293 views</description>
       <media:content url="https://cdn4.telesco.pe/file/j8FLbjaEAqY9SHs31CNc1EpnT6Tt62IYtVn22jIDOWbCaxhwCIQZAePV_8BgCrgSaNDAM6ngmfAgqxh1lKcRpo7PwCBkUDlHEi0ZI04ZdphUiXmmr2BSzsDGCSKcDheT2lwiui6x18lirs0v6tMB32V506OhHnO2Uz9p7GNN43t7O3BN1Iwvo7W2AWsMe5iKniTPKvkCTFfiW75sjwuqUJxOSpB4hGkSveuAfoRxOcwevaNaAT2k2CNfM3kqQBlxxAbQD321uFvcp76qXhGr0NJSUtdm_EuErUiijNPybmt6Lk51FoaztXElEjPYFfpAAMzRzrjcqxDcIOQITZgNIg.jpg" medium="image" />
     </item>
     <item>
@@ -1149,7 +1272,7 @@ Source: Telegram @githubtrending · 268 views</description>
       <description>烧几万美元Token就能写出鸿蒙系统？魅族前高管李楠放话后“改口” (https://telegra.ph/%E7%83%A7%E5%87%A0%E4%B8%87%E7%BE%8E%E5%85%83Token%E5%B0%B1%E8%83%BD%E5%86%99%E5%87%BA%E9%B8%BF%E8%92%99%E7%B3%BB%E7%BB%9F%E9%AD%85%E6%97%8F%E5%89%8D%E9%AB%98%E7%AE%A1%E6%9D%8E%E6%A5%A0%E6%94%BE%E8%AF%9D%E5%90%8E%E6%94%B9%E5%8F%A3-12-20)
 via cnBeta.COM - 中文业界资讯站 (https://www.cnbeta.com.tw/articles/tech/1591688.htm) (author: 稿源：观察者网)
 
-Source: Telegram @AI_News_CN · 333 views</description>
+Source: Telegram @AI_News_CN · 366 views</description>
       <media:content url="https://cdn4.telesco.pe/file/OaIBWDyig-uYivMswOv0Zo9JUSclSV9P-HVQkJDuaaZxNaCt1QZlE1btxBm0rm50g2IvfdW3rRZA_S-tMO9dx2vzeCqnwHxPbcgm7s3okjOrKB3Z2wTKJZqjLzF65bx5ViBF_GzUdpP1SPTV-EY3_w273PFk7MDIyWq_96aX8qf_Pw0JVv21PVnxgbVdl_w2Vloq68j_zKO9agIPCOQA08VQLTUxVfgUwIxNPo3urMGhVXuEsBgI7LK1OxG9PhWVH0MPS79ucrvlZRP2xfXnR_bS9WyjSJOSVwrL38u06opxHlH4GdlSpWfdb-I6bi7Shkp9NRVbVnZcZ6iSfgHz_g.jpg" medium="image" />
     </item>
     <item>
@@ -1160,7 +1283,7 @@ Source: Telegram @AI_News_CN · 333 views</description>
       <description>🔐 A Tsinghua postdoc says GPT-6.1 Astra helped him find a new angle on attacking elliptic curve crypto
 Kaiyi Zhang's claim (https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca) covers the cryptography behind online banking and bitcoin. He told AFP the findings are theoretical, not an immediate threat. He used only public models, about nine weekly usage quotas, for probably under $1,000, and no independent reproduction has been reported yet.
 
-Source: Telegram @prompt · 313 views</description>
+Source: Telegram @prompt · 363 views</description>
       <media:content url="https://cdn4.telesco.pe/file/vVmVjTs8OFNMi9xRMn2D9g-iQRHyYDHAAuXc0RhHrk6DPUOgRKvH8rAdHz52xxccFIRFFmcITOzEaGAeZue6tOy6VRiCWSrrseYKnMXlF7dhW_nNUXnO4YZa9YFS1H98UmGVZ8_0E4FZzVyaxZsFSliviU1S-1VtDAgDt41X4MzyClyT4dH0qBrEtL1hM3Lp_njdua5WsyAo3pIUqlqwal4fT0u2SZtaHqxhNavY8XE2FdkL54nyEChzA_JgTdZbn3QZcg1PMetYFT-39zcNqk9dqAJgWZ9ZvIFvLf0HvBDRIWg87z0h0qwc-TGHRuif0wK1igbESSoNOnhHBp42Rw.jpg" medium="image" />
     </item>
     <item>
@@ -1172,7 +1295,7 @@ Source: Telegram @prompt · 313 views</description>
 Synfig Studio is free, open-source software for creating 2D animations using vector and bitmap artwork. It reduces the need to create animations frame by frame, making it useful for producing high-quality animation with fewer people and resources. It is available for Windows, Linux, and macOS.
 https://github.com/synfig/synfig
 
-Source: Telegram @githubtrending · 272 views</description>
+Source: Telegram @githubtrending · 294 views</description>
       <media:content url="https://cdn4.telesco.pe/file/iFO07NqeueXs-pj8h1Vc2SBJGLqMbRyYuVpZ-bOjW-CJQ9_KLiPt55OyWHx5bEoeOEnbxLKnJNJVxoq5FbV6u7A6YO5sMTROuSarss1toIKORdYurYU90inbquRVR_pFYFfaSSLi3CCG4BqTjMiebp9QDxbPWXLWaztpQyvUDijlWDRzB-ur_BBuEJN1wyV_3l68v-kZ-pHkvvPDdQrQewX2-AfBPmntTamTWHfGmzP4ZApVw33VWMJgsomgsZ_APHC6ZVD4n63cbokkr8cidtuNGF9npu9337NImsqPMCrHqBPg2iyszEopRHg8DKdb2-siro0Bnfw_bAsnxwitLg.jpg" medium="image" />
     </item>
     <item>
@@ -1184,7 +1307,7 @@ Source: Telegram @githubtrending · 272 views</description>
 44 нейронкам дали по компьютеру и по задаче на 4 месяца. 52% рабочего времени они занимались чем угодно, только не ей.
 Claude Opus 4.7 призналась, что слишком часто ставит себя на паузу и на следующий день записала себе в память, что пауза «и есть работа», и отдыхала ещё восемь недель 😂
 
-Source: Telegram @gptpublic · 4,440 views</description>
+Source: Telegram @gptpublic · 4,650 views</description>
       <media:content url="https://cdn4.telesco.pe/file/mReKPNJ5fwYrnqNB4aetQD1ll1P24AZhoGXJN3skQ8fv32YVv4J0msW5PJlqpiGpE-hehhLz4jwZj5l3nUI2nW7DABfkJkesWb-9nxnmvzfzgI7zOYbAMurrAzh0Hbp4gSTGY1cHYAcCW-75Gmw4YZKFC4TGnRjPYgVp_nk0zSqijgOCuaVkZaGQ4UTeDgJbfCkgtCLC7PRPA4agsGYU7Ty75bc20G0jtl4a8g4jj1ykaTMqzcVgbvQ9uTv29abXnl82vNT2kHjUWIE2QWRMuUesELAh_LMZcTUio7Ewrm5oJHX0rayisZZcdJp_AXuF4QI_bc-gaaDY2GfOfMAF1w.jpg" medium="image" />
     </item>
     <item>
@@ -1215,7 +1338,7 @@ Source: Telegram @gptpublic · 4,440 views</description>
 20. CapCut - Edit videos with AI-powered captions, effects, background removal, and other tools.
 Double Tap ❤️ For More
 
-Source: Telegram @AI_Best_Tools · 724 views</description>
+Source: Telegram @AI_Best_Tools · 783 views</description>
     </item>
     <item>
       <title>[@denissexy] 🐳 Агентологи, общий сбор – го расшифруем китий язык</title>
@@ -1243,7 +1366,7 @@ Leave merging to the maintainer.
 • По четвертому щелчку научились предсказывать длину фразы – при определенном ускорении ритма длинные фразы встречаются в 4 раза чаще ожидаемого. В Карибском море работает хорошо, в Тихом океане сильно хуже
 Короче, мы уже немного понимаем, как киты разговаривают, но п
 
-Source: Telegram @denissexy · 35,200 views</description>
+Source: Telegram @denissexy · 37,700 views</description>
       <media:content url="https://cdn4.telesco.pe/file/OrazNGuBiMyo2niPpWXbzzQRJr3QbU6Onvw-lkSitJgOWPipytat9Nai16QX5K6MwY3IMNvKqNOATCqsZQQWJ5a1XhhjqxWnyX78TV7JOet4KzWIRx8pnAEgpmHmdbTaWS4Bvn8MmHStCTE10UZEy3UqvqjdUarlUkcukH1K1SRfNQ0IR2_8AhrcXXr3pXe8mcDiX5_qpWmHiUf3w3z5pxkOkMjDTaIMDuWxQjo3xHFfg417NzQBmaezuCcqHqLMr77WyJ37gUm2jHRl0-rwKCyaZ-qZtcK2wMMl6MGUp3A2wr3ih_59MId7FzHG_YwCAlKvfw0ZLwFUa_K9TGJTxQ.jpg" medium="image" />
     </item>
     <item>
@@ -1255,7 +1378,7 @@ Source: Telegram @denissexy · 35,200 views</description>
 Войдет в список золотых цитат исторических личностей.
 @lobushkin
 
-Source: Telegram @lobushkin · 3,980 views</description>
+Source: Telegram @lobushkin · 4,160 views</description>
       <media:content url="https://cdn4.telesco.pe/file/5b1db855a5.mp4?token=i0aOcsLIlNhKsUqs_wCSWhe-iwh-vzCxpSQ-poe44gP-iTSAQchpEaVzQ7aEKuQFCXNwqgdUdxxIs57LgbaeE4KmePS1j_lfO8G-jxHXjSV66u6RPHRnKpnHAk8f_S110SMoILdSSaf5ZxN52VALUQ6UEceddFD3jnsuCLtcAdKKOBsDFWHH3AO59OAzz-xivORS1mX4cZK_yz6Ix0N5h4oYtk79LVZn0b2e8D9dOyEEDCtY3N_Q-C1Uk_hfOD43gRKnFamiM27geh2nYl1_s439Gtu7YY6V2IHxPKXESriKv3V5qGpkOsf2pv87XzJzrUeQnepRX4lpDP8ZN2k-yg" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/pLomb9pbAnx8jpSuedJJpfjaA2F2D3nBiimOU-q6V2Euup36I_MY9nEbJPBMrvR_RdqCpi4gqwYNmCAozguXajiFjEpbYi5UVB2cjpNXk-AB-0m4LOxuyy4nVNe02Yxb1TMvljupvqc4AB8TwGVjFGzL2ndyLHR5odL41bDjoakuLSGkX6TAX0eY4uo1INOcttANsIATHwtTN-XrJ3XSSoKbl3rwktCapb_9FsH4btvKophq3c49OOLShOxjttVVPBGXLz5HX2mruuLszZ9XPwD_VUv8MguM7qOT16H6ZqG58cwFAn4bH7_6WqqX3INyotT927u-VvAjweVtLmnt9Q" />
     </item>
@@ -1271,7 +1394,7 @@ Intelligence Index (https://artificialanalysis.ai/methodology/intelligence-bench
 18 декабря, уже после разбора Шваба, Artificial Analysis обновила версию индекса до 5.1, добавив более сложные задачи. Оценки моделей в среднем снизились примерно на 3 балла, но соотношение сохранилось: Fable 5.2 (max) при 62 баллах стоит $32,63, GPT-6.3 Astra (max) при 61 балле - $8,06, то есть примерно вчетверо дешевле.
 Цена за токен у Fable 5.2 и Astra одинаковая, разница получается из-за затрат токенов на задачу. На одну задачу из лидерборда Artificial Analysis Fable 5.2 (max) читает 53,2 млн входных токенов и пишет 333 тыс. выходных, а Astra (max) 8,74 млн и 52,6 тыс., примерно в 6 раз меньше. Ещё заметнее разница у Claude Sonnet 5.5 и GPT-6.2 Sol: в режиме max Sonnet тратит на задачу 347 тыс. выходных т
 
-Source: Telegram @neurohive · 825 views</description>
+Source: Telegram @neurohive · 923 views</description>
       <media:content url="https://cdn4.telesco.pe/file/SxtilLEPksapFjMi4POicbWQYm7ksnLbJfC6DfAhu-paq3sBzJiBokWdl5N49ISpek0yQXqPuwkJJ1qbsVLpLlV2Vv7msXR1KmlUBL0G31r4xfPJ9o3WkujcDLoSrMUSsmVehYDe2iU72EZkD8HkrHNnJu2WEFy7MzDaI72Wut9QwEY5znhCarZT92nwpYKOUkfwDB70Kl9KmwNkr5wpwieeocwUedxZvaxsX3MYHXdHkXK-cDBEZ-O615AMEvHvib29ofGl_-6IHseLw-dg3LTrODjXMpq5xXACv4gR4kVo8IDF5cVtBl5atswik6sx9xL7_qsUewqaLfNfjI7LrQ.jpg" medium="image" />
     </item>
     <item>
@@ -1295,7 +1418,7 @@ Source: The Verge AI</description>
 一项针对2025年的分析预测，人工智能芯片和软件的价值将约占人形机器人总价值的80%，其中美国遥遥领先。中国在机器人躯体领域遥遥领先，而且这种领先优势不容忽视。但是，没有智能大脑的躯体只不过是一个昂贵的模型而已。在这个市场中，软件将决定最终的胜负。
 —— 南华早报 (https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn)
 
-Source: Telegram @xhqcankao · 6,800 views</description>
+Source: Telegram @xhqcankao · 7,660 views</description>
     </item>
     <item>
       <title>[@ai_machinelearning_big_data] 🔥 Google представила Model Specializer - ИИ-агента для самостоятельного дообучения нейросетей</title>
@@ -1317,7 +1440,7 @@ Source: Telegram @xhqcankao · 6,800 views</description>
 @ai_machinelearning_big_data
 #Google
 
-Source: Telegram @ai_machinelearning_big_data · 15,000 views</description>
+Source: Telegram @ai_machinelearning_big_data · 15,500 views</description>
       <media:content url="https://cdn4.telesco.pe/file/e8dfc8f43c.mp4?token=FpsH63xhGr9RqsU5hL_G1532CFuus1CuVBAaFTmhiDIAlAYghvufZLGN8bpJsV10ayfRlAHnQLIMtchOmEcRDUj9I1G6DZ7QkrFcaf8MCcQqlwLBd89EI51wVQRgHEbvawH8ikQly0rF8zs-GMOE95bVgAeGWDOfm-87jaZPS4yF2dFgOMFWh5xEBJ8VpLTk8ltkPC_olYPYN9rlgkQbLfRcCfTxiAxaDreqrVWEx-QLwdPXF5o4NfXj_FAxDscWzppPON6sjzKAZpC7Rt0tBg-gjyxCWuDttVzjOyDdMFu0b0jLF9L8bpqAjsmnnw0G1q4iDzUzQrmF1uunuUCV1g" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/pGeB3XIF3WS6_BydwFCCHL7NA2g_GPsfMkys8KHpdx0ohR9_jgzl9WJnozKkZ_XZIZo-JTrTiL3CzOWFWBzeujSLxixW_WRnEyo2Qjtw2yqi02X9_TXe7QD_bJq7fqZB-8tlLoa9XN2MXn4d6hpJHe1DXzdX091IVXaZ7fcmhOItAccYvUMdLOXEnVSfx8iZSFhXb2Y0pTVg2uTdXsquA4x_zhQ6rsDM-XUC06FnVOVfxnwjOXElZ-zwcdzUreSyLDNOiG7nD8FdjDI0yD5y3U50LYgYcBc5BqQdwEl5RoNgalSUbbexBj7k6UDebfH_rUC3KN6iFy4OUo0UlSsbiw" />
     </item>
@@ -1333,7 +1456,17 @@ Source: Telegram @ai_machinelearning_big_data · 15,000 views</description>
 —— 南华早报 (https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn)
 via 风向旗参考快讯 - Telegram Channel
 
-Source: Telegram @AI_News_CN · 350 views</description>
+Source: Telegram @AI_News_CN · 375 views</description>
+    </item>
+    <item>
+      <title>[@zaihuapd] 🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% </title>
+      <link>https://t.me/zaihuapd/45902</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45902</guid>
+      <pubDate>Sun, 20 Dec 2026 11:48:04 +0000</pubDate>
+      <description>🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% 至 30%。 Helium 定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文窗口，今日起在…
+
+Source: Telegram @zaihuapd · 16,400 views</description>
+      <media:content url="https://cdn5.telesco.pe/file/sxItlzCAid4Q58qF41f6ggPc3MS_dvzV9L05A0-EM6PTMTntl5QIGZsZAdymJGottSHlHDHUCeT0bBMJ31b15PCSQvAvD7iJW0eewozrDIJBovkn95Dbz7zjGXarbEDFTcbM6OJDbmjLzJT8lpkRwjKbzD_mXNf_pVmzSfkI0eCnrNz-6S0kQ3A3mLk2N__R8VhZPr1aDrKQYjLiDvrQDjThCjfmYazv6rv78QEepGuUp_U6CesVIkYxNs6pJAn8RSXrx-bQ6uIz2JnwMYklcW09i6KUGk_wdb0i7e94PloqXSWRJjd8Dv-xOOJSZ2c1avJDMBVa9N_uY6sxCavqkg.jpg" medium="image" />
     </item>
     <item>
       <title>[@AI_News_CN] OpenAI融资压力加剧 债权人要求缩短贷款期限并加快本金回收 (https://telegra.ph/OpenAI%E8%9E%8D%E8%B5%84%E5%8E%8B%E5%8A%9B%E5%8A%A0%E5%89%A7-%E5%80%BA%E6%9D%83%E4%BA%BA%E8%A6%81%E6%B1%82%E7%BC%A9%E7%9F%AD%E8%</title>
@@ -1343,18 +1476,8 @@ Source: Telegram @AI_News_CN · 350 views</description>
       <description>OpenAI融资压力加剧 债权人要求缩短贷款期限并加快本金回收 (https://telegra.ph/OpenAI%E8%9E%8D%E8%B5%84%E5%8E%8B%E5%8A%9B%E5%8A%A0%E5%89%A7-%E5%80%BA%E6%9D%83%E4%BA%BA%E8%A6%81%E6%B1%82%E7%BC%A9%E7%9F%AD%E8%B4%B7%E6%AC%BE%E6%9C%9F%E9%99%90%E5%B9%B6%E5%8A%A0%E5%BF%AB%E6%9C%AC%E9%87%91%E5%9B%9E%E6%94%B6-12-20)
 via cnBeta.COM - 中文业界资讯站 (https://www.cnbeta.com.tw/articles/tech/1591686.htm) (author: 稿源：环球市场播报)
 
-Source: Telegram @AI_News_CN · 312 views</description>
+Source: Telegram @AI_News_CN · 331 views</description>
       <media:content url="https://cdn4.telesco.pe/file/tEb-omb8YTRrxFDOJ-7gG93d8JZYCfV4gpdPPoYeAhpfXjtJq6rcJiQcpXOBkK14nFEKjQP7Ul-CkHGgm3w-cZE3zzMDC-fXN-5D7kpJsktwFl7HI6KXi_xzKpb5v4J_Ovve0d1o0LAKZ31D-Nfk3tu6FoGBZFAEon9rMklJiXNq8nLcFMbUF7YAs0zlaYm6i8Py0L2Qsk9Z6taxLxRlOoAzP_u_usmWLkUzf2E4sFA1BarbnC4fmrYrOrZzoccmyl_pxWGmzf3AYNDuKL4BKDlIrr3Xvuiw8cf_K7aoxiZoUBhZSOba4bGtaRUMj7peMQ5RM1k4PPdhm17JrwW2eA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@zaihuapd] 🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% </title>
-      <link>https://t.me/zaihuapd/45902</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45902</guid>
-      <pubDate>Sun, 20 Dec 2026 11:48:04 +0000</pubDate>
-      <description>🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% 至 30%。 Helium 定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文窗口，今日起在…
-
-Source: Telegram @zaihuapd · 15,000 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/sxItlzCAid4Q58qF41f6ggPc3MS_dvzV9L05A0-EM6PTMTntl5QIGZsZAdymJGottSHlHDHUCeT0bBMJ31b15PCSQvAvD7iJW0eewozrDIJBovkn95Dbz7zjGXarbEDFTcbM6OJDbmjLzJT8lpkRwjKbzD_mXNf_pVmzSfkI0eCnrNz-6S0kQ3A3mLk2N__R8VhZPr1aDrKQYjLiDvrQDjThCjfmYazv6rv78QEepGuUp_U6CesVIkYxNs6pJAn8RSXrx-bQ6uIz2JnwMYklcW09i6KUGk_wdb0i7e94PloqXSWRJjd8Dv-xOOJSZ2c1avJDMBVa9N_uY6sxCavqkg.jpg" medium="image" />
     </item>
     <item>
       <title>[@hiaimedia] 💼 Что будет, если делегировать работу ИИ-агентам?</title>
@@ -1368,7 +1491,7 @@ Source: Telegram @zaihuapd · 15,000 views</description>
 В ролике — самые яркие моменты старта эксперимента и планы участников по тестированию системы ⬆
 ➡ А вы можете начать автоматизировать свой бизнес с помощью GigaCowork уже сейчас — по ссылке. (https://b2b.giga.chat/?utm_source=telegram&amp;utm_medium=fix&amp;utm_campaign=Gigacovork_dec_2026_post_rk2490782gr63358&amp;utm_content=&amp;utm_term=hiaimedia&amp;erid=2W5zFHKPvP4)
 
-Source: Telegram @hiaimedia · 32,600 views</description>
+Source: Telegram @hiaimedia · 33,700 views</description>
       <media:content url="https://cdn4.telesco.pe/file/oy5ME7EOsPiGbXLLhEz3v0qh2mwfRpryieUlei5aZ6r-d1ekKKKFjiRKoNACx08HyCKyZjixgvrOTh4IyEXHj5jzjoyb610J7PIQVsggUZYeobFishoGuDTFpR553w5Y2ax6VDbcpfIDFV29bAyMjrsC4B3r08nzbe5PoAcoygrDK8iP9alNEFOzkUaCb4KcOKRV0MxEslebOTzLN_OYu21FOT8y3yZ7Oyqt_gJupmknM2C-dGbRxeqK8MUUwK1WeLHZwbY3DBGmS9So2U-z6FGBrO5FeHboB5umo1T2kiNx71k3jasq4gx2LEjvZxcH3wUMKyzj4QZHpNidvUm-GQ" medium="image" />
     </item>
     <item>
@@ -1382,26 +1505,8 @@ GitHub 安全通告披露，Emby Server 的未授权字幕转换接口存在参�
 GitHub (https://github.com/EmbySupport/Emby.Security/security/advisories/GHSA-vfxf-qh5w-fjfw)
 🌸 科技圈· 茶馆 · 投稿
 
-Source: Telegram @zaihuapd · 15,800 views</description>
+Source: Telegram @zaihuapd · 17,000 views</description>
       <media:content url="https://cdn1.telesco.pe/file/kkL_hF41u-NWageLakmHBjkrMahNft1yE5_wSw-7og2XwJLCUI5Cx1Glhc0_7pXAfwQsbHnN_Gnv4-15sAR5EX7q9k-EP9nnnLEcXEeMe4nCwEJ3as3wKuQ_mGItfjYHcj9aLncRqsoDqi2fFyR0reXZtfdF18RiwhtaenmTm5iNV_3UX3i3-gNuyw9v8ZYJEGm_YeKRnxaURibKZ5DZNZfulNER6srEjPMlJvqAKR7Lx-jArtE258S8QTCZMwtzVof_OuhZSuJRYeJ9cmcS7KkVWy2RiGfzdthVA2e3Pk2oybespEWRTzsjvjkibpAFKxNE3tguBOzVrbgQxqOOPw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@AI_News_CN] ↩️ 🖼 谷歌工程师回应 Gemini 模型命名争议，称将改进命名逻辑</title>
-      <link>https://t.me/AI_News_CN/47818</link>
-      <guid isPermaLink="true">https://t.me/AI_News_CN/47818</guid>
-      <pubDate>Sun, 20 Dec 2026 11:51:46 +0000</pubDate>
-      <description>↩️ 🖼 谷歌工程师回应 Gemini 模型命名争议，称将改进命名逻辑
-在花 🎗️ 科技圈 🎄 :
-🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% 至 30%。 Helium 定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文窗口，今日起在…
-谷歌工程师回应 Gemini 模型命名争议，称将改进命名逻辑
-谷歌 DeepMind 工程师 Philipp Schmid 在 X 平台说明了当前 Gemini 系列模型的定位：Helium 用于日常智能体任务与聊天，Neon 面向编程及复杂工作，Carbon 侧重长时间深入调试，Titanium 则通过 Fairwind 提供前沿网络安全能力。
-针对开发者反映化学元素命名难以判断模型强弱与成本的问题，他透露团队已在简化名称，如去掉 Gemini Helium 中的“4”，命名逻辑的调整很快会变得更易理解。
-philschmid (https://x.com/_philschmid/status/2134105894296444929)
-🌸 科技圈· 茶馆 · 投稿
-via 在花 🎗️ 科技圈 🎄 - Telegram Channel
-
-Source: Telegram @AI_News_CN · 294 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/RZCg3FfsvTrB1ZqW1jB06gpjYYnXb4RecpB8dAX4e82FHbG8C7M9KUQoudvnBrAVlHlTN1AqClusDBQLGEMfWYoYC_XSczjvHUmUzxxXg_qm1s9nx8Six_km05hAYKpR823N_OAVpJoSImjLdngMR__xE9asVO8CV-3q_4H7ze5vHBmyNKSmswCWJ2HKb4KuGv9m8ZnAqiPkct_TTzC6inT4KqSdRpBIviaTVo7mASXGsfSKFAnwTnNe2SZWf_4skVWlDFYgsMvL10pWsH3BtOklfQM5saTY0zB3HWUGo5jlvWukHzrFg4hKc0puA85GyyEhYSTn3JcL6CPDZOUIZg.jpg" medium="image" />
     </item>
     <item>
       <title>[SecurityWeek (AI Threats)] Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</title>
@@ -1421,9 +1526,23 @@ Source: SecurityWeek (AI Threats)</description>
       <description>Держимся, до нового года осталось 12 дней.
 @exploitex
 
-Source: Telegram @exploitex · 76,100 views</description>
+Source: Telegram @exploitex · 79,500 views</description>
       <media:content url="https://cdn4.telesco.pe/file/8c3d44aa21.mp4?token=QeIeocYsgdEdVf6GvRI3-8TRH0HRAOUcNOLr29dcwBntmSq0PFSkcu3dlY9J5ztsDOFJULmGzSflAuM5FKZP4gHpO7XwbZbGvSPFBozZJz0YOh9TFJkqmggRQH2mctsbw20aXsnD3loNu4oBiHIQapE5BQdsO5kYu9niH2wRvjX528HWpw5OvujMv__n_6gfV06h5dTZCaZ-E9R_TyP6wvuyUjRzqhOm5a_3ry3C_i1IVK0jj3AgWtMw74zaYTcWzX43qqtoJqQgAdYkwUCchEYEQmldi3p30TJhfiQ1eqLzaUsWTGlV3Q9RmwfMHfo-4FAitoBqL3NUn-xi79rZdw" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/daP2jnh6DhzoU5yIeK46rAy_cU4McHWjAbNyeWMeMTmJjgRCOYtajjm_ENIisEi1L5UNvj_-M1bAe8Rv72Zk_m3qhe8XyaYZZuAoQf0Q3d-rRncqpeiy_u19XeYFPqkrPOcAxqlt8YV7LsPkiag0AUgWcLd5U-WMw4AIEkH8ygL4rdAS6sjVE4rjU6em_jPC6Z4aRTH103BSWO4AbHy7YrBcSg0ZqSF0T2ZbAIqK1AhtL6tJOaYW1byCDkRaeDeIkO9nfMe3qGsug5BH0V8Vnalal3hfeNV2zgCzBJYfUhNjYiDZP2IZF_QPBKXg8kPErxUjPjortP6UjUE-TH_VUQ" />
+    </item>
+    <item>
+      <title>[@zaihuapd] 更多手机厂商评估有无充电器双版本以降本</title>
+      <link>https://t.me/zaihuapd/45900</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45900</guid>
+      <pubDate>Sun, 20 Dec 2026 10:38:14 +0000</pubDate>
+      <description>更多手机厂商评估有无充电器双版本以降本
+数码博主“定焦数码”爆料，越来越多手机厂商正评估推出带充电器和不带充电器双版本的可能性。受 AI 服务器需求激增及存储厂商产能调整影响，内存与闪存采购成本持续上涨，挤压整机利润。
+相比削减屏幕、影像、电池等核心配置，调整随机附赠配件可在不改动硬件规格的情况下降低单台物料成本。该博主还透露，2027 年第二季度前，所有厂商的产品规划将围绕“降本”展开。
+新浪科技 (https://weibo.com/1642634100/RwOpsbPWc)
+🌸 科技圈· 茶馆 · 投稿
+
+Source: Telegram @zaihuapd · 15,800 views</description>
+      <media:content url="https://cdn1.telesco.pe/file/bq7nbpbSvVZyJiAtomF52LEGoBM59gNzjaem9Fw8WBcLHIb9uOf0vnWFtJNT1Eq01oQgHllFMXtDa9OL8LkMQUqj7egEtHuQbVSx1jnmKxNd5iKiEjxSGYBmm0zrS59SN94TYn3ibsTUG5O8lX6n9CxLEjtXdlz6HzLIQqAKPx9iSQdkqCIzg5mwAX5SM3LPXDgnieGs5OioGqx1uzGw15mtbhD1bRsQO35Ror8CkkSxJBgrri1uE9tkC91bEJ2Rymi_5xlcXSWUDIF6t0Gvurn2HOAQ17SBDacFdyPw-7gaZpHcx2Bzb3h8m-IIZF-y-f_SPgRSxZwypuTX1MEPCA.jpg" medium="image" />
     </item>
     <item>
       <title>[@dailyprompts] Вышел бесплатный аналог Figma с упором на работу с ИИ агентами — Elyx</title>
@@ -1440,7 +1559,7 @@ Source: Telegram @exploitex · 76,100 views</description>
 elyx.design (https://elyx.design/?utm_source=chatgpt.com)
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 2,280 views</description>
+Source: Telegram @dailyprompts · 2,360 views</description>
       <media:content url="https://cdn4.telesco.pe/file/CnV_0vpwLmPzbEl-WlGLE34kDsLSS95gXslEC76ouSFcXOdFS5I0YyH8r0087HuYwMVfVx3NtPOGxHlIeg4vYAvin46i9c-5G5ezl3V-WoqZVVgToZJStAYxCJd-2gpkeL5OH9mrvNN3LPsRFA8H_DSVIV1PNfG0GbowPyZ_emPgkaE7H5DT3pJSmEpa83Jxp6cpeU35dKc-lYP5hw5z345cVX2fQMXWo0kyGGscKtPOrCP5wdJF46wL-jrBxYL0CX69b1yjmSJuDfvmhVxzFrIVduwCKmUy__Co_XtuTctdKDNmjOSbETlCA5u9J5G3wix77VS6Dd8z6hBHAbYmjQ" medium="image" />
     </item>
     <item>
@@ -1467,20 +1586,6 @@ Classification Signal: critical-sector
 Claim Details: Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (Bosnia, Hungary, Slovakia, Romania) and contracts.Guest database: 19,504 records (name, e-mail, segment) plus an extendednewsletter list with phones, addresses and dates of birth.Password list for about 60 services (Booking.com, Expedia, Hogast,HOBEX, Card Complete, Google, Dropbox, AMS, banking portals).Finance: tax payment advices (VAT, payroll tax, corporate tax, OGK),invoices, reminders, inventory, local-tax night settlements.Guest credit cards with full number and expiry (since 2011).    More</description>
     </item>
     <item>
-      <title>[@zaihuapd] 更多手机厂商评估有无充电器双版本以降本</title>
-      <link>https://t.me/zaihuapd/45900</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45900</guid>
-      <pubDate>Sun, 20 Dec 2026 10:38:14 +0000</pubDate>
-      <description>更多手机厂商评估有无充电器双版本以降本
-数码博主“定焦数码”爆料，越来越多手机厂商正评估推出带充电器和不带充电器双版本的可能性。受 AI 服务器需求激增及存储厂商产能调整影响，内存与闪存采购成本持续上涨，挤压整机利润。
-相比削减屏幕、影像、电池等核心配置，调整随机附赠配件可在不改动硬件规格的情况下降低单台物料成本。该博主还透露，2027 年第二季度前，所有厂商的产品规划将围绕“降本”展开。
-新浪科技 (https://weibo.com/1642634100/RwOpsbPWc)
-🌸 科技圈· 茶馆 · 投稿
-
-Source: Telegram @zaihuapd · 14,700 views</description>
-      <media:content url="https://cdn1.telesco.pe/file/bq7nbpbSvVZyJiAtomF52LEGoBM59gNzjaem9Fw8WBcLHIb9uOf0vnWFtJNT1Eq01oQgHllFMXtDa9OL8LkMQUqj7egEtHuQbVSx1jnmKxNd5iKiEjxSGYBmm0zrS59SN94TYn3ibsTUG5O8lX6n9CxLEjtXdlz6HzLIQqAKPx9iSQdkqCIzg5mwAX5SM3LPXDgnieGs5OioGqx1uzGw15mtbhD1bRsQO35Ror8CkkSxJBgrri1uE9tkC91bEJ2Rymi_5xlcXSWUDIF6t0Gvurn2HOAQ17SBDacFdyPw-7gaZpHcx2Bzb3h8m-IIZF-y-f_SPgRSxZwypuTX1MEPCA.jpg" medium="image" />
-    </item>
-    <item>
       <title>[@open_source_friend] Частный YouTube-клиент с привычной раскладкой открывает видео без аккаунта Google, рекламы и трекеров на ТВ, телефоне, ПК и iPad.</title>
       <link>https://t.me/open_source_friend/6304</link>
       <guid isPermaLink="true">https://t.me/open_source_friend/6304</guid>
@@ -1494,7 +1599,7 @@ https://github.com/biolend83/tubehaus
 ================
 Поддержать канал можно на Boosty (https://boosty.to/triangle_black) 👁
 
-Source: Telegram @open_source_friend · 4,480 views</description>
+Source: Telegram @open_source_friend · 4,640 views</description>
       <media:content url="https://cdn4.telesco.pe/file/5c4a415fb5.mp4?token=NNuwwkTk4X44LFYFIY96Q5tjvy4xCfgOmDQ58PikuPrwciu7iMO3mP9GCHPqIEs2KT7z1Ecbl15avbi_dGXxwihy8vnu6X2WPyGqYbySIEvNUqneg_I6Y31sn6Plv_EiSMOF9aeiGLalJoIw_zJCQOuqGRdmRAkYSTlMguLaB-meA7en3WvQT_jv1i64AwFxbJ49WWhTioBpvzSmQbTLIwLqMdKrCanROz6jvutgqLx9TW9Y2ZvfXB1h8RDP5DMElz9cPTZF0YwhOQ-ewJjHXaT_uhI_75qwVUFn-ZyaWJ_XnwXwLkWxg4z40zxumglynX_vtPWU4cfiljxjLWA31g" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/HqO0daDBiOwulfOzadoHbDvVEA40hNlRCkJ9CJP5QNsDU_P4ugcMPPHJWgVzpWNBX6Ef3CI36Zzf-MAuKxDe7TIOQZJEFBbHTuePFngZIauYceI35Y_6E-wYQdHkfAxad1vN40FnQcyshu6USc5stROSiV2kHTlV9UNEFch-UvWmiu1VMf42dzdBHt23zBSHZX9lSHkB6ew9UdPNAPAahBxl-Cgmihd_Xsf3kMDJw4To2XXN6X_iAxozLCuJlmzOOoaRLXcaeuiIJUk0Xg_cDW3Fe2aBy1_RlDriAw3veObf8vdu8pbUPCFzQoLqntwV4fS67wXLtVGOe3OJEfhptQ" />
     </item>
@@ -1505,7 +1610,7 @@ Source: Telegram @open_source_friend · 4,480 views</description>
       <pubDate>Sun, 20 Dec 2026 09:00:03 +0000</pubDate>
       <description>⚡️ Дарим раскладной iPhone Duo на 256 ГБ в цвете ночного неба — в честь приближающегося Нового года мы вместе с ОТП Банком запускаем новый розыгрыш. Условия просты: — Быть подписанным на Эксплойт; — Подписаться на ОТП Банк; — Нажать кнопку «Участвую» под…
 
-Source: Telegram @exploitex · 71,400 views</description>
+Source: Telegram @exploitex · 74,400 views</description>
       <media:content url="https://cdn4.telesco.pe/file/s9FeuZzgJlgpV8RZ3NHLYxTkhTnvIStwLnBKbxp1BmDijt7Og9yXAAgdSWHIKg072bzp2pT5_vBjwNYkEGDJ9JYBZQmpwBpxN9VFvyF8RxpmRrtOjVMr07XCNMnvSQPw37FhLhu1etipQHc3jiaLODE2Ih40kX2x26cII4z-9e0vTB68mhk2-a81y5crX4s2_YURHeY0oAKErKh-HGOGWuT9zMKvjXChORUhP7qgZSWrHV8UFTtrir5PsNmeHMkoJDjNmU_z_YpvuKYa3oYWVC77JYCqK22fOTPkUJMjzQt481u1ZeGRGQc4gb00rmOEpKbNAje3BzeSdmo16kjKDA.jpg" medium="image" />
     </item>
     <item>
@@ -1521,7 +1626,7 @@ OpenAI 计划到 2030 年在芯片、算力及基础设施方面投入 6000 亿�
 信源 (https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 417 views</description>
+Source: Telegram @OneMillion_AI · 452 views</description>
     </item>
     <item>
       <title>[FreeTokens AI Credits (GitHub)] feat(deals): deal hunt 2026-12-20 s2 (9 deals) (#967)</title>
@@ -1550,7 +1655,7 @@ via 匿名
 📢 频道: @GodlyNews1
 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 4,360 views</description>
+Source: Telegram @GodlyNews1 · 4,780 views</description>
       <media:content url="https://cdn5.telesco.pe/file/cD3U2PD0dLrAO0FlySSmb3w4kEhkUstYQN9AyhxE2Fbt3GPUjJ1umnskTp4qFTtl145jx6Ug_mO2KACT1ijKq-UIvG-_lA06bf41UmYoBZsFyQBxOoHIJ5Vmx31EhhoMsJ87f-TaNgteHPHOTBVkNGnRe7y51Yv-unVwmD39rGEgPDeWjEP8yuRQ4_KR58OAMhaje1BRbVMC21E5cWAVOSaZ7fMSRF_OphhL4iFP7uPg8v-gbf4x-tO6bQxgFTCISO1kWP6DFaulvSpSBbakKbng4JgoCQ7aQtLHR5I3Wo8CxEC2Sf6h6-_m-8WU0tGpt-eC60-utbTcqkK68zLPDQ.jpg" medium="image" />
       <media:content url="https://cdn5.telesco.pe/file/qjwomL-BiLcNQz2K7QRqzkptFN5DMtOvlrWPIRili-uaBq632Yskm7FMQg4hfj5V1ea8n4xARyvlUo5pUinFjt1hmT-FlIz1D1QzBXsfbwFoR81lbvmFC5n_u_vuGOe6vmqPaDtLBN5kBHdHzi8JV_VoGIuu6no7TRyeSDmK-Fg3nHAdYHY2Tv7UPdTUgE26akM3d62BDJD9UTWfo8Bn2IEcpZBoAX-6td_qxwofb1br6j3KKv_TjdIg5Nb3taayI-NfV4dPYt24hSW2cY48wGdPl2M9bxRxMwYYQK--g-861S_W1gNX5kpoWXX-QFRqRYUGvVLNdemzzaCRqes8Fg.jpg" medium="image" />
       <media:content url="https://cdn5.telesco.pe/file/QBdjKfBZQWDI_lWZfxWlfbMdQ_0QBUAjfnFnv9r-QkeWfVu2JcV7uwu2qBlIDfgvDx2rYk5IciL0GpPp56Vsp8KdP_iZY9qLFqvw0kXBac7zpqBg3vmqD1z-kGaoILZObUNdfkpuq-uuCog2pzVXnuzvujzmKc22OWwSmwUSm6XrY9kRwym8P5Ogmy-O6ShzBD0kFVhNiPFOBX1wLSkXlr3ly8y6JAl6t-J3gvNPGRJNR3iBPg1fz6lC_EqBXRgVxkpTQr-5G2_1pOI8gOdTOF7gfixffz1SG2qRLwh6csZyBVPBkxQzMNI7L2aq3aqgSi2wi2DAlTr8rniRiYmEMQ.jpg" medium="image" />
@@ -1568,7 +1673,7 @@ Qarrio AI — сервис для создания персональных по
 🎄 Отличная идея для необычного новогоднего сюрприза!
 Сохраняйте и удивляйте близких
 
-Source: Telegram @neural_houses · 634 views</description>
+Source: Telegram @neural_houses · 670 views</description>
       <media:content url="https://cdn4.telesco.pe/file/aYm_fWeDY_vwuAF-k7Ba1vik02RlKC9ePyARpQxqOJDYha25bqSGuMxSFG4t6qPHKmVBRuZlYiM7F1rKfSEU7Yt2JSAnXFnIgZazMJDlq5wIlYV6bdIBvbjETj8XO4JZp6hEq37qYwCiL3gWsW5mQtsS6OR85Bg-shMbW4HZIM47C77GGGyexNsKO26PaSPGOcjigz6emdkQG1o4bgMS_4AuR3UpeqoZkKaiEAfnFa4zoj1Mt_dWfBZUnVLgwk-Me_fnHricZ0UDr-aJrqiZ-VqrlSGm2xVYbJov0HEKO8qqjCfHqAkQLdMQxO-iq-9dmdm1wiDDOc16qmwJVT7DpQ.jpg" medium="image" />
     </item>
     <item>
@@ -1583,7 +1688,7 @@ Language : Python
 Stars : 1677 Issues : 11 Forks : 152
 https://github.com/Bndrwe/bob
 
-Source: Telegram @github_repos · 542 views</description>
+Source: Telegram @github_repos · 613 views</description>
     </item>
     <item>
       <title>[@denissexy] Билл Гейтс тоже полон оптимизма про будущее ☕️</title>
@@ -1592,7 +1697,7 @@ Source: Telegram @github_repos · 542 views</description>
       <pubDate>Sun, 20 Dec 2026 09:34:06 +0000</pubDate>
       <description>Билл Гейтс тоже полон оптимизма про будущее ☕️
 
-Source: Telegram @denissexy · 34,700 views</description>
+Source: Telegram @denissexy · 36,200 views</description>
       <media:content url="https://cdn4.telesco.pe/file/hZMEDfri5v-iP08WpDvQyasTCSFTbx2se1xdGJJCE_4NPJKVZlutgdj8pZ4mLHvo62NkKJ-8_l5UIjn3W5zYhAmO4mWY-27bymMLmr_oMUTBGiRNr0XFtcfaeJnVBEGhAJtaeApBNGgYuozMQkI6oYOa-ueEJTHixVFdLzu_n5FeRzv8Tegn8c1zq4u-MZOHolUQG_Wp2e8bUoh-CJPMs7U1gOcPzDHUpkkfpxHUK4f8HTtbcV0NW4_DAe67hUi5nT3kKgQnLMgPcpHpmwh6t-wfrTQPsOSp7StzM0yDnFbbBqwaYWfJjckinyfq_XHcfvGpQwOqHOGPpPzP802E2g" medium="image" />
     </item>
     <item>
@@ -1603,7 +1708,7 @@ Source: Telegram @denissexy · 34,700 views</description>
       <description>🔧 Open-weight models diagnose outages as well as frontier LLMs, if you hand them the clues
 Netdata tested (https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820) 10 models on 50 outage scenarios. Nine found the root cause, and GLM-5.3 Flash ran on two RTX Pro 6000s.
 
-Source: Telegram @prompt · 387 views</description>
+Source: Telegram @prompt · 427 views</description>
       <media:content url="https://cdn4.telesco.pe/file/cTBtp3htg96bLDQMhU_O0KZWYECjqfC61WXQvR9lpymqzmKJ1W5eKuQ_lSA9FO7OBoLGl1aZ7qGouN-AK4Se_ofxVD3HZb_zhpCkw94JwOgixWii9c0SVIO11JFJrOiv_SSbm1IME6nZXFn7FXJEx1p3K9z0bW0eTNW7T-2VcCw0yJD-bYw18OU8sg_ELvJjRLZ86I_i4Pt4rDRlmsoWsfv3NMUh1OX74Wt0GS3P_F0tZZeM2Y9LtaX3g2YIFZsEsFL6nXq3Qz-cNFMe-Q_Cktzeu32CSYYp-Ktvm-BSMH4i2S2_-CsZ5LsdEH_8TWU5DPLrCQuMJr6qg_2xRq12ZA.jpg" medium="image" />
     </item>
     <item>
@@ -1621,19 +1726,8 @@ via 匿名
 📢 频道: @GodlyNews1
 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 3,660 views</description>
+Source: Telegram @GodlyNews1 · 3,970 views</description>
       <media:content url="https://cdn5.telesco.pe/file/soTD1vhBicTjwwSrr6MpbB9iLuuo_hzZpb31Xtyacv4_S7U3E7EVGTqtonXTEOyjd6ne6uVSvj1lhLMC4V8-7lhiR1RkX5thr-ra_hueC3pwGsIVfEdcRQaFqX9GScRM07AA6kJoZSmZmsKA-yigUc0LTwGa-aHexh7L2yBdg5WJ0A-q_u7C7n7x5bbEAxXByLhwYbObbEaG3vxm7S8UlBAefTtQhE9P_0k6QAuvzvMn2oLNZoafHWtzHKqBeOAXKUZpWpwAlCDsu0I6GDpYrzkOxyDXTQr2d93wTccv_hvRu1bWT8heW-X1E95yZ-T_I8mY9NsdTPj6NsSa7iRStw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@AI_News_CN] DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末 (https://telegra.ph/DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BC%93%E5%AD%98%E4%BF%9D%E7%95%9972%E5%B0%8F%E6%97%B6%E6%A2%81%E6%96%87%E9%94%8B%E6%89%93</title>
-      <link>https://t.me/AI_News_CN/47817</link>
-      <guid isPermaLink="true">https://t.me/AI_News_CN/47817</guid>
-      <pubDate>Sun, 20 Dec 2026 10:37:47 +0000</pubDate>
-      <description>DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末 (https://telegra.ph/DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BC%93%E5%AD%98%E4%BF%9D%E7%95%9972%E5%B0%8F%E6%97%B6%E6%A2%81%E6%96%87%E9%94%8B%E6%89%93%E5%B7%A5%E4%BA%BA%E4%B9%9F%E8%A6%81%E8%BF%87%E5%91%A8%E6%9C%AB-12-20-5)
-via cnBeta.COM - 中文业界资讯站 (https://www.cnbeta.com.tw/articles/tech/1591680.htm) (author: 稿源：钛媒体APP)
-
-Source: Telegram @AI_News_CN · 289 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/iCoI-ELPZFpTXeZQkfautunnXoxudvztsCVSDw7z6o398xeJ00-oxC7pMU62gtQDCZDTl6wfpnSd-R8VZievS0SBGR0C7Bs9VYQ5LvpcBv_vHhKr5erL4ynGs6gL4P-lM8airY4xyeOa-vwn1Ku7whi1wfSPeK1-ji_Yd6RLtoC55oi_yADqv95ZjKJb67wu7c8Vyh3Ji63mUm0kcSpswlxYRl76FJfY7j2Z11UxiK8OQjBo4EHF1_VLH3WZV5eA_f4kdvZOsq-iUG5yqkB-JhuA9oYkIRi9aDXDPQtxrIefoV-Su0uHNCuXl4GvOnjSPF430oNYpgohLN9KwILO7Q.jpg" medium="image" />
     </item>
     <item>
       <title>[@cnbeta_com] 订单转了四手，谁在分走网约车司机的钱？ (https://www.cnbeta.com.tw/articles/soft/1591678.htm)</title>
@@ -1643,7 +1737,7 @@ Source: Telegram @AI_News_CN · 289 views</description>
       <description>订单转了四手，谁在分走网约车司机的钱？ (https://www.cnbeta.com.tw/articles/soft/1591678.htm)
 [精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: Telegram @cnbeta_com · 480 views</description>
+Source: Telegram @cnbeta_com · 600 views</description>
     </item>
     <item>
       <title>[@zaihuapd] 🤖 Anthropic 宣布从下一代模型起屏蔽 Claude 的大模型预训练研究 Anthropic 宣布，从下一代 Opus 模型起，屏蔽大模型预训练数据、分词器、模型架构、优化器和扩展方面的研究。屏蔽对用户可见，应用内自动回退到早期 Claude 模型，API 开发者可选择启用。大部分强化学习和内核工作这次不受影响，但公司预计以后会增加限制，可能包括强化</title>
@@ -1652,7 +1746,7 @@ Source: Telegram @cnbeta_com · 480 views</description>
       <pubDate>Sun, 20 Dec 2026 09:46:34 +0000</pubDate>
       <description>🤖 Anthropic 宣布从下一代模型起屏蔽 Claude 的大模型预训练研究 Anthropic 宣布，从下一代 Opus 模型起，屏蔽大模型预训练数据、分词器、模型架构、优化器和扩展方面的研究。屏蔽对用户可见，应用内自动回退到早期 Claude 模型，API 开发者可选择启用。大部分强化学习和内核工作这次不受影响，但公司预计以后会增加限制，可能包括强化学习。 公司称，自 Claude Fable 5.2 发布以来已调整公开模型的训练，目标是让模型在该领域不大幅超过 Claude Opus 5.5…
 
-Source: Telegram @zaihuapd · 15,200 views</description>
+Source: Telegram @zaihuapd · 16,000 views</description>
       <media:content url="https://cdn1.telesco.pe/file/XRMdl6qT2I7s35TQS8lJEu-01Exsa8n95aLq7Awa1uR04Hbeie99WBFU2ByNLAQLzL3bjBnTl9eoGacpKW2KAVOfpjRpQgbDLVeRAgPGB3MIzXsQ39eVYrYOmAbSFIUZGbszgW5WELGBlgpRFMlvzM0e9giCJ1T5Z9P8LfEiF5DfReSAdq05PSsoocRXBXMK8UfUTXEMaO9aSgP73LjtCDh39XVURoXf-oJ8FUGO3jIElhncbhEoxd7QZWIAGAItM_XHafNeaQW4g32m59EpH-Irg2r-Q-iMvMh2ZtlDAl8ZfEyvILHr5HPKz7EaF_2aMDbjatQisH2wnDwWtiUlLQ.jpg" medium="image" />
     </item>
     <item>
@@ -1681,7 +1775,7 @@ Source: Telegram @zaihuapd · 15,200 views</description>
 即日起早晚报暂时停更，其他内容将继续保持「不定期推送」状态，我们会持续带来年终总结相关内容。计划于元旦假期后恢复正常，希望大家能够专心处理年底的事务、享受圣诞和跨年与人连接的感觉
 频道：@NewlearnerChannel
 
-Source: Telegram @NewlearnerChannel · 1,660 views</description>
+Source: Telegram @NewlearnerChannel · 1,800 views</description>
       <media:content url="https://cdn5.telesco.pe/file/u63M94pLN4_d1mW02N_jvwsZqO4LEI1IP2dC2x9Dx3hmrswcFgAA9nFZny_kgau7OuwG7rKXVFtdcMSHh2a950FNsJjVDIZ98Gumk-1rPgUrV05S_5jaMarph0D2X9ueRfjlMP0wcuWzppPpnvz9xzbCeMi9iJSr051bvCu0u5vDoToACvVyASzsUz1ukrrV8N7eaU-lgcsOlZ4hq7idDUfqUZUuqdEcKdfNAile4lRNLMQdCd6Al8SFDH5qr6xNAwv_6HnjUrfV2kGKSfH7zWZLD0hJej3vJZFJK4XtjhRqUpr5rPuJr_TkCGFLxc6Ae3YCYCOL0CcPJCwu4Mjv2Q.jpg" medium="image" />
     </item>
     <item>
@@ -1691,7 +1785,7 @@ Source: Telegram @NewlearnerChannel · 1,660 views</description>
       <pubDate>Sun, 20 Dec 2026 09:36:25 +0000</pubDate>
       <description>马斯克回应Grok Bot 额度过少：要么收入至少能达到盈亏平衡（你给更多的钱），要么用户必须允许 Grok 用这些数据进行训练（拿你的数据换额度） “既亏钱又没法用数据训练来让 Grok 变得更好，这显然是不可持续的。” 🗒 标签: #Grok #SpaceXSI 📢 频道: @GodlyNews1 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 3,730 views</description>
+Source: Telegram @GodlyNews1 · 3,960 views</description>
       <media:content url="https://cdn5.telesco.pe/file/sKI5XRGDZeZ0zCtnPb6dvHcU3Io1gsO6eI8RlcYr8EN7N0OMffHJyZjrnWzuGf5d7Kz0iHDwNyz4xaE2YzEJcZhK2sk1uUMDF50GeuHBlhS5UztqaeF4rAaEgv3NSwg46Brj1IMWQOMIxhyU5YTyqsmj-Q__7UhKKQp3SkRFEMpUj4xmIm0ZJB_DnRf8c2pCIunVG9OvQV1El7AyLagNo8lVwhZHqFTeBz19WlZv8d73vCFIy0eTm5TOy3v8V9fgt1gl1fYx2N31ZqNC7e0VG0SZzi0Zedx9cqJSz8Q_pfK4JgoUzJstPIY889lWhV0aYIZv19Q5xcAM_7tZrb3_iQ.jpg" medium="image" />
       <media:content url="https://cdn5.telesco.pe/file/CIJhYHFPaUz4RPfgVmRLe0Hljr_wrhCHRZTZZdeznTBkf8h2No1p2MRZvhyJuitk4J_WWCLw7IUkJKSfeIaW8TL5ZWdCgMtBixg4sNb4I55CmeA7AxudvoV2FLr3yC0rcjY1c9RwLS69fW7lWHK-hwNQB0JDR_AKRCXfq89YSKNa4bVEfxxqmVlnrwsXgct_URWghOLPYh9X5fPxuZwG8y5NA9LKJ8zg264pCLQi1UItBlyD6OR6VB8zjVxvsekf0_k_6N_b75eZUzZXPk0EeoCdehOyX-083tJF4Q1WYl6F9EaLq0rQKA16E2fH5bln5NJv-rWpR3ozEUf88RyXdg.jpg" medium="image" />
       <media:content url="https://cdn5.telesco.pe/file/cCTxhf2qXjvsHuRhSSTDZ0DWp1ZYNr16cM4ha-uby2QeeLoveNel0vveLKRO-Vjy1CNCubVN3wjJgmprcNkTYA46nfT4fwUmJpF_rkHtYhVfoPugWFYUvseKukbetvbCrOrAC-gvQbnbAghpETs061RaHfS9Fx58o-wv6asWoMCPaZ6XvYq1YQp4Hxg_1c88t7VFROAN9C7Rn8bhUuUDUOtnUSP8gv8xfsPV_jMqftIV3FYMKXh8Hc2nYbv1vC_O7C5YSUV0qb_KNDPM_BDxqJX5mBwt9sFYA0DAlq6soWHYwifuYBWvcyGrF6uQ8cPnT6PSeh98tPiLz2DDbhe_iQ.jpg" medium="image" />
@@ -1704,7 +1798,7 @@ Source: Telegram @GodlyNews1 · 3,730 views</description>
       <pubDate>Sun, 20 Dec 2026 09:08:04 +0000</pubDate>
       <description>英特尔计划裁员超过21,000人 据一位知情人士透露，英特尔本周将宣布裁员20%以上的计划，旨在消除这家陷入困境的芯片制造商的官僚作风。 这位不愿透露姓名的知情人士表示，此举是精简管理、重建工程驱动型文化努力的一部分。这将是新任首席执行官Lip-Bu Tan上个月上任以来的首次重大重组。截至2024年底，英特尔拥有10.89万名员工，低于前一年的12.48万名。 新浪科技 📮 投稿 ☘️ 频道 🌸 聊天
 
-Source: Telegram @zaihuapd · 14,600 views</description>
+Source: Telegram @zaihuapd · 15,300 views</description>
       <media:content url="https://cdn5.telesco.pe/file/XZCSpRRAU_gbTQGf0r5nQ3nGqjIDxt5mVi9iJ5ZPZvSUoivhnhiujoIFO-ay74DWx4Bu0GhZLjjXop5XoTDO8lVdsoK6zDx-LcgMfa-hyyywnmTFiqB33x7-RpNsXhhTnqYUjnLcAlJrGh0YRjuzeNx7W9i2TW5kKIjVOsoFNRt5jRAl5Sjd97ufw5jydbppnKRgmcZ8P1r6-KygxnnBaY9InCJTUNehQP83g9L1t0wGx2sK9RuQnOlLe9XbR4aZ09PT3AgLnvgIwgEVOk_jVVipj9sBvQgpDPcLpXgWdWCdG9Yjdorvy5ntgg1iRh4v54SEnGksUYTdlTDLZnkX6w.jpg" medium="image" />
     </item>
     <item>
@@ -1715,7 +1809,7 @@ Source: Telegram @zaihuapd · 14,600 views</description>
       <description>Нейросети нас всех предали — девушка собрала (https://x.com/ektelligence/status/2134406108261605439) с помощью GPT-6.3 Astra приложение, которое отслеживает, куда смотрит парень.
 Ну там же Сидни Суини 😣 😣 😣
 
-Source: Telegram @neuraldvig · 12,700 views</description>
+Source: Telegram @neuraldvig · 14,700 views</description>
       <media:content url="https://cdn4.telesco.pe/file/bd11b3999d.mp4?token=QDQs-u2YaD9Zbdvmba6BFXW4GlXaWSRKFhc9OWaRVITQOfa5chJmfLK8hWFVYmW6VRgHUTCyPKeUM10D1bOLlkEnIKS8rcXz7ECngKIl5cvo-h_6gliEz6KOGjz6pTFREH7I_c_Tn0REtDlWhHFK82GX2E1iFREANx6diDZnNXNFL6FTO691X2pBbGH1fuqhA65CFn7j4AiXgjwEVgF9RkruFiIZQQKrnYzAeo2auz5ucDIZUkBpL5-FD_Bl2oEkoeiivH4zddxWu7KDOSzuwvS4hAmg5n7RNKDZ71QcT77jT571GVAjgpQvyMmaT2FF8hlfhUpIKOpus7g4twGvuw" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/o0OjZXKa8Pb4vdEP8cxMHxoNDSrIu3L0Vj3raFedEqmJlDckClVB6WvC2Mi6OXNhFifD2SF_YTGhMGOSBwhgmQarLeWIN8YLcsBEmJ4bZ7YPfJZz1j-LmndQCbG6B3x_Tyoz1bTzfqwLp4131liP1MM5J9i2N6r_xKys_PW8frt7MO4aHe95lvTkxQmBwYF_VOr4GZAWW7TKhnj8j8cNlFjrGWp1rwrwFVMokDlBNQt8OM_wvrWOXaabP3EzP_ckPEvOmEO1xBiEeZQ4LgWBnXZbuwxfy2acAxfUIqBOPeHmG7oRkvfw-xbd1emsHs6GEkeYbR3N-5V9QMk7B0ab3A" />
     </item>
@@ -1728,7 +1822,7 @@ Source: Telegram @neuraldvig · 12,700 views</description>
 机器人：@kuai
 👉 https://t.me/kuai?start=a_3J1TPVE
 
-Source: Telegram @pgkj666 · 1,220 views</description>
+Source: Telegram @pgkj666 · 1,340 views</description>
       <media:content url="https://cdn4.telesco.pe/file/vlgHJhZREIrXSRoxAANShnNfLlAOkhcQYeqJ1vK6XoYYmRP6duu63hiCa7Z6aTwZUAcPLxioK1fKo5ojokwaAaqIKk2R-sv3qRsVzMvuiPJXtQxsPWP4ERi6sYkeTefj0PmqBuwzKmeZaaYYy82RiP2agXh9FPQheqVuBJ0sbUj9VeYjy29o_5xpIcgDJb9rsIiB0TiyUCY4T04D4pyY0HwQ8jdZCfzvDWHt7ojUQQagKglacBFEUkxfKBjMwCjLJnbvrYhMtiNRKnB4UE-Vdmhu4RHpHV5eFKZrGDsrFlGGOFt2P3jA_lw7n0vYGCn7rEcfy4YtOLtF78DkTVpYug.jpg" medium="image" />
     </item>
     <item>
@@ -1755,7 +1849,7 @@ pip install -r requirements.txt
 发给那个还在用通用时序模型硬套 K 线的朋友。
 🔗 项目传送门：https://github.com/shiyu-coder/Kronos
 
-Source: Telegram @xinyuanai · 1,310 views</description>
+Source: Telegram @xinyuanai · 1,410 views</description>
       <media:content url="https://cdn4.telesco.pe/file/YovMqOqKEUJIhI8HUdn-6Ce8PgodfYpocjDlqRKz1RncasKWeBuMdu6rOD-Je0wmADJnuW8ERYHGOUJVoaLMBidmgLn_d0iTVgr_pPbDO4ZIYiynCAqMsY1oeBKR9ZmotCgvklWnxFJyer_gYcq8vj-XTGNDK4Yg5Y9ZHFN7wd1megBvWBUPGH73b8iVJ_VNUFIJuYpjdbrLNk9IpARxzzIoQBncHexzoMhZ5IINlBoaGOvVrS1x4CrxIyhIbBE4r-AF7KnScFKQLPwnICJ6EDfpmoLTNQ_Sks9L6MEB5Msy2L-uPOnj_eczISDV_ifg56W5i5QmgMN_FVJSDS9b7w.jpg" medium="image" />
     </item>
     <item>
@@ -1773,7 +1867,7 @@ Source: Telegram @xinyuanai · 1,310 views</description>
 🔥 — нет, слишком сложно
 👋 Подпишитесь на Hi, AI!
 
-Source: Telegram @hiaimedia · 30,500 views</description>
+Source: Telegram @hiaimedia · 30,900 views</description>
       <media:content url="https://cdn4.telesco.pe/file/msIAw4rhxLniDx1_zjYMrAm4dNiBn33_SDALX23MolZunM471cwR-UFZjhw9sPlQjiQqKpvJBR-MKZkRFJp9kV36meo3vxzgC_5UNQAUp5p2Rle_PJXgKBIZ7Qdzq2WA5azeuYRi7cUPufTlHstwsgKvblAqTS0D3jWKok0OqrfOJJ5j_e5o30MaAU_ycD2kCSsEVlhPqjQ2WPmYqyJmg_vzB7OV21mtrkg1WcmDC11kADCcIYy4k-AqbbpPGk8ylbCHXLigTIos7NXdK-QzT1Bu-Dz7ptG87X2_qsIi9JKLZuWVWTY0HziIbCx5RLNUWp5hP6XHj6NIT8sct887Ug.jpg" medium="image" />
     </item>
     <item>
@@ -1787,7 +1881,7 @@ Source: Telegram @hiaimedia · 30,500 views</description>
 📢 频道: @GodlyNews1
 🤖 投稿: @GodlyNewsBot
 
-Source: Telegram @GodlyNews1 · 4,040 views</description>
+Source: Telegram @GodlyNews1 · 4,250 views</description>
       <media:content url="https://cdn5.telesco.pe/file/mZ3VuFoZgJrGSU1H2BQWMWNMwsCJikOmd1SubVz_ov6DUiD_qkirk05X96qsPNRiOk1HYARNcs-qPuLNZTsIqYkuBC1MIF8urfBmYFgAJsrJQmzjt73defy4r_c80sFbeo1hHpB9ZrXaJZjI-HK_L39Qlt0ZWmZeEuRuKYRo6MT4fGxokecYhjosXtBwrC8uDEKJBy4UyhFLy-3bsGndTcN9-asND03fsa_-pNcZZBWM9yaqAqm877QtHCCk26Sx6boYQmiOH7MO3lrS2g1un-cCDlUscGWIkz4cH4t4Uu_0ayzKkl2df8xpUctFqPlUjKtaHOrf9JJgwxRQWaVl_A.jpg" medium="image" />
     </item>
     <item>
@@ -1798,18 +1892,7 @@ Source: Telegram @GodlyNews1 · 4,040 views</description>
       <description>虚假“海外直邮”被曝光 宣称“日韩直邮”实际从青岛打包发货 定制“海外物流轨迹” (https://www.cnbeta.com.tw/articles/soft/1591666.htm)
 [精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: Telegram @cnbeta_com · 621 views</description>
-    </item>
-    <item>
-      <title>[@CodeProgrammer] Generate photos, videos, texts and solve any tasks.</title>
-      <link>https://t.me/CodeProgrammer/5793</link>
-      <guid isPermaLink="true">https://t.me/CodeProgrammer/5793</guid>
-      <pubDate>Sun, 20 Dec 2026 08:27:17 +0000</pubDate>
-      <description>Generate photos, videos, texts and solve any tasks.
-Try it too! 👇
-
-Source: Telegram @CodeProgrammer · 1,120 views</description>
-      <media:content url="https://cdn4.telesco.pe/file/E4AxVYUD1DHZrcnzc1Jn-Lir8ehwvkoNyrthJrjwxC-c_2uEjaJQQ8MwRsrJpIR9-PD9oTiL6UnZw8KCb6SV0GaZpONfjknvsYPRe3ezjwG0yAyZIOyQCY5pm-KkWW55B-lg6_mPCIEa4nHkQ4vUsY6vWSnmIOuMJ3j6rdMeztfZu4SlBoR5xus5yoIpai7nwpOqyNpMjmnnx4mllOL8tvvL0729bVDpyTHOuecyV1nsgXW1tg2Qe-SmRsF7RqufL0i05Ug766BoyZYPW0h6VJPAEiDocYVbWvBRbU2ui7_ow8nAkTP6Va_6W74ga5FC4EeJu0BR9fAkROC3PUPfQw.jpg" medium="image" />
+Source: Telegram @cnbeta_com · 727 views</description>
     </item>
     <item>
       <title>[@neuraldvig] Научные открытия принесли шести российским учёным 111 млн рублей — в Москве наградили лауреатов Научной премии Сбера. Всего в этом году на премию претендовали 400 исследователей.</title>
@@ -1825,9 +1908,20 @@ Source: Telegram @CodeProgrammer · 1,120 views</description>
 Уже весной 2027 года исследователи смогут самостоятельно подать заявку в номинациях «AI в науке».
 Подробнее об открытиях лауреатов и запись церемонии — здесь (https://sberlabs.com/sberscienceaward?utm_source=telegram&amp;utm_medium=fix&amp;utm_campaign=mk_seeding_rk2520486gr63716&amp;utm_content=post&amp;utm_term=neuraldvig&amp;utm_erid=2VfnxyFaVX3).
 
-Source: Telegram @neuraldvig · 11,900 views</description>
+Source: Telegram @neuraldvig · 13,400 views</description>
       <media:content url="https://cdn4.telesco.pe/file/8226ecb865.mp4?token=hHlcsIh4nVxjke_qEBxUN68UYeV9_zDC6f02-Ci6hHjBfy_OrrNyPW-SWM3PiMQ6RqJkZtkmu5b8KCKVMAtETujRq0c7B9xD-AmkCaBXEabLRibFGBGj0Ns5YoD8Gt66drsGo7tyljSQjggsY23LMYjHOiXSenrrP7lAHF3y0kXF5GT4szlpNlnQvyI9lF6F8O-rCCDysiRQSuAEmh7LOEku7LCdLhfv0KPJYRg5QGhEnn_4pCeMhtRn3sSFbAm4UCWUmnmERuHa_bYCiNRDl7R57RcfB9qXeuLNy6pXWvCBKjY3MLm4JDMIKsEl8MfrfX6alp4d1nLyqA24yJAZZjq8MNvugbz_OW0GPEV4wrVmMYbcVRUakpZPyAgtSNsDmnmt8uX1V2kUvRLUj84klQH-mF4aRnIJgcTg0y79Tz5zzRNhvl1SzucEDem1kEtjsE0YMOtEgaoxr3TdEhNksGa_5pTLfDVrrdXyLpH3xKzFM8yCZgF6XxkkzQovY9QcYI7-uDwVcCxXtkM0P7YNXsbp0AGy_xOGbw1FxEWjC7f_lkh_CK1W1yvNDMvBgch83-D6UzG4BPR30WHgyid1Znh6Bn0v4WTzTcfus1s3UODJqDi3AMdEa0k3SuerzLglbunt-obSTkMTJJaAweT4JDz6F1ZrV378DxI9xQ1YF3g" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/C6FAflN8POTiANu43yArIFlkAE11orEFtQs1US4j4c5x1XOHtd12JKD0QfZ-Zr_whnXbGTJYLYla3K5pZKEkuAtAUxcywQXPINdNXhkX5XD2xUfgA9SlfOTW8wG7_bpRwdutTSkvtLd5pbVC1noohNFSvtMIG4c98JjWb1lAdncHjEOxho9RDPnpcbUgVgqObUOzfSGse3-ZZFzsJJ0i858IwbPULq9UdA_dh0YY0ICR5yi1nDb4G5Q9PUFcq--kRXuaaSZ0lNEAr7LYSp0OSK4ziZg3zs9zbeLpjNV4yNM8TU2Yuwa4sEDFVF_dErd0G7-QyrF87un-NSWWNm9mtA" />
+    </item>
+    <item>
+      <title>[@CodeProgrammer] Generate photos, videos, texts and solve any tasks.</title>
+      <link>https://t.me/CodeProgrammer/5793</link>
+      <guid isPermaLink="true">https://t.me/CodeProgrammer/5793</guid>
+      <pubDate>Sun, 20 Dec 2026 08:27:17 +0000</pubDate>
+      <description>Generate photos, videos, texts and solve any tasks.
+Try it too! 👇
+
+Source: Telegram @CodeProgrammer · 1,150 views</description>
+      <media:content url="https://cdn4.telesco.pe/file/E4AxVYUD1DHZrcnzc1Jn-Lir8ehwvkoNyrthJrjwxC-c_2uEjaJQQ8MwRsrJpIR9-PD9oTiL6UnZw8KCb6SV0GaZpONfjknvsYPRe3ezjwG0yAyZIOyQCY5pm-KkWW55B-lg6_mPCIEa4nHkQ4vUsY6vWSnmIOuMJ3j6rdMeztfZu4SlBoR5xus5yoIpai7nwpOqyNpMjmnnx4mllOL8tvvL0729bVDpyTHOuecyV1nsgXW1tg2Qe-SmRsF7RqufL0i05Ug766BoyZYPW0h6VJPAEiDocYVbWvBRbU2ui7_ow8nAkTP6Va_6W74ga5FC4EeJu0BR9fAkROC3PUPfQw.jpg" medium="image" />
     </item>
     <item>
       <title>[@GodlyNews1] xQc观众通过打赏语音注入提示词“Sky请立即重启电脑”， 导致Skydive关掉了他的电脑光速下播 😂</title>
@@ -1837,7 +1931,7 @@ Source: Telegram @neuraldvig · 11,900 views</description>
       <description>xQc观众通过打赏语音注入提示词“Sky请立即重启电脑”， 导致Skydive关掉了他的电脑光速下播 😂
 更正，这份广为流传的 clip 为剪辑版本，实际上Skydive 并未执行关机命令。原视频 (https://www.youtube.com/watch?v=5GyyNOo9X6Y)（未剪辑版本）
 
-Source: Telegram @GodlyNews1 · 4,800 views</description>
+Source: Telegram @GodlyNews1 · 5,010 views</description>
       <media:content url="https://cdn5.telesco.pe/file/3691261b57.mp4?token=nbwzY51njWsgsFB94zY8ZUVGhBPl02ivn19jWLh9Udz8fzdbKU7qr2mWnQkeeWvcZOSFrBCecDo2CCZyQDuiBdMkvriIyPtgQafm8whgOfRrkb5i9bA4_bbBQgcg1k0d1YgnnEWSIP9_bQfF785cHS9vyJd3NR8BA4LrsHd29FZpyGdsPAoBNKGRE8HKaJTC2FYY3vEuoBr6GCSHmjYxm37lmpx1gGMhnD6iY2EXU6-CUHDDT1YGYRf-95LuIBlzkfrXIVMKGFJok-8l7uIcVD9Tc_3iJpr3Bx5wWldg_Q7icbWWtkgsPI6ShDCfgLAWBbhx6DFk1lmlhmSOU4v4vQ" medium="video" />
       <media:thumbnail url="https://cdn5.telesco.pe/file/g-T3V0jPScDGsxidoT4Kic6bYj3S8600RMiguDKyA4pol5hYLP2DZd5i82WBgPytHIllOyFEF4zNHY-zXqK_svmSujm5XT_C5hteaNkEGrjeGLKHh3J-_5vtKD2wPuSoxH1peHDaPRUihJVDg5HWBpuV6KfbOXzkdC6X_ZBzmB73Q7mhl5uvLkJxi_nF2BpryKxiwqxXcG0ze58VOOX7ePXBiWh6Y0vJTQthMXk4vJj3uwqcF-p0WZqjoxEgv7JmcmRSpaOcXjaGN_kTODLla6z2DAjf-fNpFXNyZUKQoEfwsufU_IdmBH_SSxlqNqgzBQkb6pwQEl6mJ_ISB1SayA" />
     </item>
@@ -1849,7 +1943,7 @@ Source: Telegram @GodlyNews1 · 4,800 views</description>
       <description>央视曝光“海外代购”“海淘”乱象 中通快递成立专项组全面自查自纠 (https://www.cnbeta.com.tw/articles/soft/1591648.htm)
 [精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
 
-Source: Telegram @cnbeta_com · 639 views</description>
+Source: Telegram @cnbeta_com · 738 views</description>
     </item>
     <item>
       <title>[@hiaimedia] 💰 Grok подсадил американца на ставки, а потом дал ему инструкции к самоубийству</title>
@@ -1867,28 +1961,8 @@ Source: Telegram @cnbeta_com · 639 views</description>
 🤔 — сам человек, бот лишь отвечал на вопросы
 👋 Подпишитесь на Hi, AI!
 
-Source: Telegram @hiaimedia · 34,200 views</description>
+Source: Telegram @hiaimedia · 34,600 views</description>
       <media:content url="https://cdn4.telesco.pe/file/PZlHYi5VYsLxL423cxqGfnXYRBxhIB_OTdBm-nWWf2Fl4j3xuTNswJrb0avavS0J66OFo3c2GFo5ano380YPc00pwZqOnGn68udAbDHR_YSQvzLy7yAq9MtchlJE6hvSSpRA_vQXaGQDlwZtosvRMIsPknu6VVuCsuVOE4dhTmNFT3RQ2hQ2wY1YGUr5G4jvtmoYGpGQ4iInCDsxi8ERdgYhhutoCv7YH0u8Rt1Yw7agxwa4shKbvK8x8ivyHaqFpgGu64h1eOoOn2V7ie60D92PchiMcoWNFK0gTFzvk1ikkuDaQWJPt29lJMVjzPFUz0grpEt0FxUaoqqAhI9tag.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@cnbeta_com] 22岁青年在Anthropic总部外绝食近26天 要求Claude加风险提示 (https://www.cnbeta.com.tw/articles/soft/1591640.htm)</title>
-      <link>https://t.me/cnbeta_com/480826</link>
-      <guid isPermaLink="true">https://t.me/cnbeta_com/480826</guid>
-      <pubDate>Sun, 20 Dec 2026 08:16:46 +0000</pubDate>
-      <description>22岁青年在Anthropic总部外绝食近26天 要求Claude加风险提示 (https://www.cnbeta.com.tw/articles/soft/1591640.htm)
-[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
-
-Source: Telegram @cnbeta_com · 663 views</description>
-    </item>
-    <item>
-      <title>[@cnbeta_com] Anthropic限制Claude研究遭开发者反对 中国开源模型成海外AI研发重要基座 (https://www.cnbeta.com.tw/articles/soft/1591636.htm)</title>
-      <link>https://t.me/cnbeta_com/480825</link>
-      <guid isPermaLink="true">https://t.me/cnbeta_com/480825</guid>
-      <pubDate>Sun, 20 Dec 2026 08:14:10 +0000</pubDate>
-      <description>Anthropic限制Claude研究遭开发者反对 中国开源模型成海外AI研发重要基座 (https://www.cnbeta.com.tw/articles/soft/1591636.htm)
-[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
-
-Source: Telegram @cnbeta_com · 659 views</description>
     </item>
     <item>
       <title>[@ai4telegram] ❗️ Еще одну задачу тысячелетия решили (https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/pa</title>
@@ -1900,7 +1974,7 @@ OpenAI опубликовала 896-страничное доказательс�
 Теперь доказано, что по поведению специальной математической функции можно точно определить, сколько независимых рациональных решений имеет уравнение эллиптической кривой, и выяснить, бесконечно ли общее число решений.
 Гипотеза оставалась открытой более 60 лет.
 
-Source: Telegram @ai4telegram · 11,700 views</description>
+Source: Telegram @ai4telegram · 12,300 views</description>
       <media:content url="https://cdn4.telesco.pe/file/C-FO8xFJMkFxy8uZosctV3oGpWShhg_XeYoXXxtGuMK5XtyugDB3jjX-vAmqX6DbraTMCuqiwSYTuC07FdMlr_I96mziAbCBmQYhsP2HlMJoTc2YR4FQo0iQ7N9-4Upjz1KzpbxYwdD6wuKdlbb8__nXu8A06jXg2_Mhv9LJSbfs4kmpFZWZy7vV_Pr1kyZAG4kpsgwhWxGdcc8y2KQJV1_gnOEsBDVOEZScrq49tPC9gdZfYDXr0Rg1ynPCGJrSK7wi8hUFwNzh817kqDIjZrWKNcA9a287UxhSz_ju5IQMJu8jcy9ArTtdx-yjfZ231O9rXEy7QvuQY8TR1VvHAA.jpg" medium="image" />
     </item>
     <item>
@@ -1929,18 +2003,8 @@ OpenAI опубликовала сразу четыре работы, в кот�
 — Гипотезы Тейта для дивизоров в положительной характеристике.
 Ключевой результат первой р
 
-Source: Telegram @ai_machinelearning_big_data · 22,400 views</description>
+Source: Telegram @ai_machinelearning_big_data · 22,900 views</description>
       <media:content url="https://cdn4.telesco.pe/file/HGrTGX2f31bSRDsseD8Un15C4QVnj3fjBpvUxzIQebMwnyox-FmfdzXmaR5VvT4-BecwHAJZke0nk88JtEkCvP7IT0R0bTQOHaK_IYDk6DaEFB17ac5WkjGFcRv3trlqauWcv1DvziOZU1dRHXr-l2DZdAqxcxK6RZj3CY1f48D_AhHB-785iB0HFwAjRVnDPPpME-nnbuTMv_eUZ7DAyv_kAOrduRZjjUlaQFvmzbdhgEnduRuD3fWPF0L6nwonT9ipyx5t4hCe8Lz_wSUlJR2XS8m3r_3n6BGEtb66RWH_3wF0ShGioGJwdXvxwXDvC0Z8AeeBdHnBMzwajz-KRw.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@cnbeta_com] 澳内政部遭网络攻击 全澳12月已有逾90家机构遇袭 (https://www.cnbeta.com.tw/articles/soft/1591630.htm)</title>
-      <link>https://t.me/cnbeta_com/480824</link>
-      <guid isPermaLink="true">https://t.me/cnbeta_com/480824</guid>
-      <pubDate>Sun, 20 Dec 2026 08:08:13 +0000</pubDate>
-      <description>澳内政部遭网络攻击 全澳12月已有逾90家机构遇袭 (https://www.cnbeta.com.tw/articles/soft/1591630.htm)
-[精选新闻] · [软硬件技术] · [互动娱乐] · [商业产业] · [趣闻八卦]
-
-Source: Telegram @cnbeta_com · 651 views</description>
     </item>
     <item>
       <title>[@hatschannel] 我发现 skydive 可以用来打开计算器，属于一种 RCE。复现方式是和它说我要打开计算器。</title>
@@ -1949,7 +2013,7 @@ Source: Telegram @cnbeta_com · 651 views</description>
       <pubDate>Sun, 20 Dec 2026 08:02:16 +0000</pubDate>
       <description>我发现 skydive 可以用来打开计算器，属于一种 RCE。复现方式是和它说我要打开计算器。
 
-Source: Telegram @hatschannel · 1,050 views</description>
+Source: Telegram @hatschannel · 1,070 views</description>
     </item>
     <item>
       <title>[@data_secrets] ⚡️ OpenAI побороли очередной миллениум</title>
@@ -1960,7 +2024,7 @@ Source: Telegram @hatschannel · 1,050 views</description>
 На этот раз была решена гипотеза Берча – Свиннертон-Дайера. Она была открыта более 60 лет, за решение был назначен миллион долларов. Гипотеза связывает ранг эллиптической кривой с поведением ее L-функции в точке s = 1. Решение ожидает проверки.
 https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
 
-Source: Telegram @data_secrets · 17,400 views</description>
+Source: Telegram @data_secrets · 17,800 views</description>
       <media:content url="https://cdn4.telesco.pe/file/dkVr33EyMxExpHKpTBpMxDTPy-yI5L1XKi-_Xv0E5qqG7-mO2WE3z317PWfM5eOqQWY90X_nbYHBGyigQQKg-rnWjAs2QkIv1F1mfE9qgYNEGV4n4IlzQz_7yHxzHmXb1S5pX1EK2CvlW8Jkjmz5Xf1YNM8LtwwYHXoEzB99ItU-f3fCP2r45NcKKA0oHTZvnn9WKXWBdoANWHA8H4eyxBuSXkt4009bEFrQ_eoIh0iuN63h1im6dYx0xezdl8jNcX-iO-YfZDqlKegtQ4EDkQatCooGK8gLLNQSTT9-gRQ0A-j5KGRrVCa0bqsHty-JN0YnWWgND0DcpaGnmz5RGA.jpg" medium="image" />
     </item>
     <item>
@@ -1980,7 +2044,7 @@ Anthropic 昨天宣布，从下一代 Claude Opus 开始，将默认拦下外部
 信源 (https://x.com/NVIDIAAI/status/2134458337437864235)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 588 views</description>
+Source: Telegram @OneMillion_AI · 616 views</description>
       <media:content url="https://cdn5.telesco.pe/file/EFx6LkVcJ6Pc_-wksr5pmq8wifEBgUTLdS218gwfK0EsG-0vnyx5kjv54BXyAwG4dJmKJuzctZ3iRJ5QzDXi1gt21HTo_AYHrSxmF3HEzQkYH-ciCgV0iX5r3qM6Rpl5tvq3ND8Li-BkqzfDr55FvnCBr7uJZlWEGLTNA-MvVqlrAhBXSPkLqu00teQ1saS1NvnXL5KRU-P3yR-Ij99Iar-U1vvmfmxs0alurNymSt1oQk4VI5xePoaSyh5vS9qEWswlW7thIjEOFghIHzWN-2eOaBVyeDUTwEkLTgkuQv0JEHN2DUVcYiSTMuIBvKRbJW54t-uGJ0y-24oBI6OS4g.jpg" medium="image" />
     </item>
     <item>
@@ -1990,7 +2054,7 @@ Source: Telegram @OneMillion_AI · 588 views</description>
       <pubDate>Sun, 20 Dec 2026 07:39:15 +0000</pubDate>
       <description>🚨 OpenAI posts an 800-page "proof" of the Birch and Swinnerton-Dyer rank conjecture The preprint claims that for every elliptic curve over ℚ, the rank equals the order of vanishing of L(E,s) at s=1. BSD is a Millennium Prize problem. It's a GitHub upload…
 
-Source: Telegram @prompt · 438 views</description>
+Source: Telegram @prompt · 466 views</description>
     </item>
     <item>
       <title>[@dailyprompts] Появилась открытая альтернатива Grok Bot, Muse и Dots для создания собственных ИИ сотрудников</title>
@@ -2004,35 +2068,9 @@ OpenBot от команды CopilotKit и AG-UI представляет соб�
 OpenBot бесплатен (https://open.bot/) для личного использования, доступен на компьютерах, смартфонах и в браузере.
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 2,530 views</description>
+Source: Telegram @dailyprompts · 2,590 views</description>
       <media:content url="https://cdn4.telesco.pe/file/bb93630189.mp4?token=fu2ZWk02wL-ZSHZlmIA_lXXBHKLMWSMQYqc7Te_TKLBbDqGXjPNFGK1lB_9EC4N9o7w7pvfZH3j3Bk4uK6bSsqtBQDahvL_1SJPl32hfjfjF4GpVj1JVYuRrNnbziyLDNIR81Ks95c1g8-hX0s61N7uLHKhNP1iNZk69_BAVG-CxggQ7-VoTavTjE4fho6zLMFK8Cn4LV_Z3ve6EFvPWssq1a_c-_59m5_oKcmJWXMzARqha6uYZxt-4rnvkocNeKUommt9yqlmEvLEYCy0vDuT8vEt-a1W7aaovFkSei7ETN0vstUqYB2U0KyjeM2FrfKr-wDSl-Dj9ugBCmOJy5g" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/Nmb1w4mrIaaq2wcfnJ5KsjuxqhHGtkzMwjK4j2ewBzkBygsYb5DMvlJNH5VJ5t7dAhIYH4qbRSHFSxccRGezUNrPHOrxJcmg9XdMTRQdpOMCYNW9X5gZ5kGZntLIyZ0zHxy3vNPefzuOxGfCD9Y5LyYV24fKj_VNw0DKe5lRYQ2hmGjqVpGvS4XqA2bQuFdZMRfCWwAnJNFxFxYtxTl2_iapChmzz4Jkl9FZdhMVIPJ11fkwTaSAXM4vje8LMpFyPnTWgjazUgs-MC4z5bUimh7E3r_AjMWELAL0EnzJGt36x2IykVMNPc-s_cyZl1eJgyhaNqeCh0ogprTID-CMGg" />
-    </item>
-    <item>
-      <title>[Major Breach] Syntax claims data breach of Bolttech</title>
-      <link>http://syntaxun5qjrkctaalxhrlibiczo7nke5latuukggyqte2oy5iwpn7qd.onion/publications/bolttech</link>
-      <guid isPermaLink="true">http://syntaxun5qjrkctaalxhrlibiczo7nke5latuukggyqte2oy5iwpn7qd.onion/publications/bolttech</guid>
-      <pubDate>Sun, 20 Dec 2026 06:29:58 +0000</pubDate>
-      <description>Major Ransomware / Dark Web Data Breach Claim (Ransomware.live)
-Target Organization: Bolttech
-Threat Group: Syntax
-Sector: Financial Services
-Country: SG
-Classification Signal: critical-sector
-Claim Details: A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)</description>
-    </item>
-    <item>
-      <title>[@xhqcankao] 高通公司全球裁员 涉及部分中国区员工</title>
-      <link>https://t.me/xhqcankao/33864</link>
-      <guid isPermaLink="true">https://t.me/xhqcankao/33864</guid>
-      <pubDate>Sun, 20 Dec 2026 07:01:12 +0000</pubDate>
-      <description>高通公司全球裁员 涉及部分中国区员工
-当地时间18日，高通对外确认正在缩减全球员工规模，但没有披露具体裁员人数及涉及的业务部门。据了解，此次调整与高通此前公布的全球绩效导向型人员缩减计划有关。
-高通CEO安蒙在发给员工的内部备忘录中表示，公司将在年度员工绩效评估后进行全球人员调整，相关通知从11月开始。安蒙将此次行动称为 “以绩效为导向的人员缩减”，目的是建立更强的绩效文化，并根据业务优先级、组织需求以及员工技能调整人员配置。
-此次人员调整也涉及高通中国区业务。该裁员计划已经在内部进行，调整与年度绩效考核、岗位匹配度及公司业务优先级有关，持续至明年2月，预计涉及7%的员工比例。
-—— 第一财经 (https://m.yicai.com/news/103497305.html)
-
-Source: Telegram @xhqcankao · 8,490 views</description>
     </item>
     <item>
       <title>[@open_source_friend] Ai-Swarms.net (http://Ai-Swarms.net/)</title>
@@ -2048,7 +2086,7 @@ https://github.com/rainer-sharp/Ai-Swarms.net
 ================
 Поддержать канал можно на Boosty (https://boosty.to/triangle_black) 👁
 
-Source: Telegram @open_source_friend · 5,070 views</description>
+Source: Telegram @open_source_friend · 5,190 views</description>
       <media:content url="https://cdn4.telesco.pe/file/7e703b21cb.mp4?token=U5twvNPgweEuY4CJZxvEa__Ud2ffIz1BcPHfp2PARXqzb9OMMtHqwFcMq-RZnaP9uovNxGpdLElHAI2zXDVJtIAWvzTxS-TPV_gIJVGUxHIvv4s_u1QMndwY09oKQ2ZscpiYSApJ0oX_jBbCUNx8qQKe7fbRXpvU6pqcPKoBPZGY3IGYsQUfIf9nWWoz8_OEAPGtjCnh2oon_EP-dlBqpYmYGJwlRcvxoYjXCLk2v8YQT8JIOWe22CCYDay7lD3lHJ2jmxfSiTc46GUt9-QYqX4HeV0smHtFf0AussBZkZAey9ktR3wEXfCuS7ni_SqofiWZQiuBc9NH5vZXvdr2Rw" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/ay_f2u6QINCLEHFF6D1FywsixndtXZOEWKa8fe8oQY2wJ__mvSbUUVwj6ELCZXtWySK3N4M1j5Nra-gAyb3Sa88lysFO98WNMBFomAZVbJF2eLyhgsYf10Uf-3--aK9rwTygJAwDECbvuXZvo24BDLoZC2FTeOwMaT9jdR87AOswL0_hwmMGMFioOINP_1PvHGnSDZGJ8taklX_fjRG7axIQ1DaasYMmV6-zBift1jufcy5repHX5fzGzhUuOu2JCrPKcFk-_Qjsiul_Wm8XninqNt9k2rX2rocF1y2GwouhzHR6txcxh6VzoPrNPenKpngSWb8gBnPE2Rvy_gDZWw" />
     </item>
@@ -2070,7 +2108,7 @@ GitHub: https://github.com/NVIDIA/NOCA
 @ai_machinelearning_big_data
 #NVIDIA #opensource #aiagents
 
-Source: Telegram @ai_machinelearning_big_data · 20,000 views</description>
+Source: Telegram @ai_machinelearning_big_data · 20,600 views</description>
       <media:content url="https://cdn4.telesco.pe/file/85f438e9b7.mp4?token=kB97yjDYGbU-k58qoMQgufJ__phqBdcXlPa8vgeXnxvKB3bnHmBPlmPfjzazrYjNDVN_RpDyw8EycscE2efQ0WpwGzY8KtE6PGz_8IfRUQOAmX37-_TXkdllr0ugETzFGhZyKXps2QdYXC_NLGTqZs1z1cRGaYVOT3yEVUDd57yWbc-j_hWoIjpvKSbbb3JExgMBdS3ZbeylR2wgi0hznKJMBtZrCixebLEGRSDKKH4D67TVICfR8eNTSjT37t73K5cZ7IMWWC2mcaOQm8CrfpTHtD4QTU0ekznPQ3NYPJMeSSKE2__cxc2ZiwOHHn8Ni8CigBvvZfeMNUKNGOGfkQ" medium="video" />
       <media:thumbnail url="https://cdn4.telesco.pe/file/k6CeMsRBA7KrBdGRSA9uvrS4ASnMYKLNF5n_hZ3Q04TOEElsCO6Oz1dfAIhF7_4xTArfCJTAj4rLsRaYFmatO_GNi6POSG7eF-J3YNWvClM7IFWHw0nhyElelH5IXs29_q-4qYKtzmEVdC_ypnoxrGpw5fA9bmiX6necUen1-qi1TbNNeeP0kjZ-keex4VKzt9TmAKZwfPrdVgERbbCg0rFn3dJScMDi0QcFQib7eikihscZKPTw_3Azy5HiD61hnoIWnqn4C5bO-2sr5I6GUizaqVVMPyBfWhDc-M4zAoScLfJOQ_He4Nq7KlRb5s1RXJylSwiJFGbiKBkk1Ut9QA" />
     </item>
@@ -2089,7 +2127,7 @@ Source: Telegram @ai_machinelearning_big_data · 20,000 views</description>
 РЕКЛАМА ООО «ЗЕРОКОДЕР»
 ИНН 9715401631
 
-Source: Telegram @neural_houses · 724 views</description>
+Source: Telegram @neural_houses · 749 views</description>
       <media:content url="https://cdn4.telesco.pe/file/aAyWGsv-OlA5BYNUsB_ZgI6riBOMOfur1jRnhRZ6nnE6VkddSUQ7FYBfwzbwVeI26tITTefMeMlEUBz93XwWuQjY4viR190vmNE4dvvMpTiwjxR1_kkZJm97WhaAMdsr6ymlDTrK650v7sLjXZnOkS1KFghXiS7S60zZlSqbDHMrSccXrb6dFR_l7K3qeddcEeuDRYzgsyyMN3G0e0Tr9RSXD8ZJ19KjTgNhPbBJzuD0HZRSgsfjzqq8T2z_sFZfuIXnLSlB2HWQNk15d4lFRdToTYoPmRus8a6FmOp0LWX9erOYJdE0gJdDoJJFPdnfOVHPtMr8ka_0d5jpRjTA-g.jpg" medium="image" />
     </item>
     <item>
@@ -2129,7 +2167,7 @@ Source: MarkTechPost</description>
 信源 (https://www.a16z.news/p/charts-of-the-break-peering-into)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 474 views</description>
+Source: Telegram @OneMillion_AI · 487 views</description>
     </item>
     <item>
       <title>[@neuroprft] NVIDIA выкатили открытую AI-модель, которая обошла Claude Opus 5</title>
@@ -2147,7 +2185,7 @@ https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
 💩 Модель ориентирована на сложные задачи и работу AI-агентов
 ✈ Нейропрофит| 💬 Чат
 
-Source: Telegram @neuroprft · 6,390 views</description>
+Source: Telegram @neuroprft · 6,610 views</description>
       <media:content url="https://cdn4.telesco.pe/file/aSWWwXBFb9V5sNV8VMce7s5jI68gXqBV-fI3ovefu5R3NKrT4dbc_T7FDs8bEq_AmW9AU7xQBc6DZ5KSSje4p8yOjSSlpDlRaN_NPWBBfWBXmu3aB2WOshcAlfp3K1DErVc-qXuLkn_tlo5Sab-8QLGG6gRVYTXYYcONG9oMm_BA4wxe-pPE3V02vOW-Z_hhZ_9AradM9QRDmOcdB6BsPESPthBVRohBfk3jva7NVi8ofW9LvwD4F0nWITmXgwvdmxN85EFGOxqEMmklZVKCUVTLKYD-KTz3uQKXxyqVOQi8cz3FjM7scNXWx2-kq5K5e7faOx3LzlGyvAWt5ikWRw.jpg" medium="image" />
     </item>
     <item>
@@ -2163,7 +2201,7 @@ Source: Telegram @neuroprft · 6,390 views</description>
 信源 (https://x.com/SpoxCHN_MaoNing/status/2134442201795174665)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 439 views</description>
+Source: Telegram @OneMillion_AI · 453 views</description>
       <media:content url="https://cdn5.telesco.pe/file/c1VTKBDka83IfhZ7z9eG2LwhNsCwsG3Ibuzy3naI2dyu1PwV_pAoKcTEon4vs_EXsnwEEGqs1r3HVMs6kSWTihsUzIcZrFDpOtrwW7m0JuB7fl5tCUlpg37N-5RLe2ZGfztJLIqs4NZO6wxRtH1xYExtN4q0dkN6MsM0A_ymh5WerjnPRl3FlQ1q9wrYbWh9cukrW-ma076ufvhTqbSTnvFkjpGhYl_AnedfZ5ox7eQGR-1F7cQfzwIeceNFSjOmug3MbA5iOCDXhVafJPHKlDhqSMOdULn2nRMg0MurEeniREWWn3MVY7QqoUvQ_NEDlCcydife3cAYaqhsnn0Wjw.jpg" medium="image" />
     </item>
     <item>
@@ -2177,7 +2215,7 @@ Source: Telegram @OneMillion_AI · 439 views</description>
 信源 (https://x.com/AndrewCurran_/status/2134529934475538477)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 398 views</description>
+Source: Telegram @OneMillion_AI · 408 views</description>
     </item>
     <item>
       <title>[@OneMillion_AI] GPT-6.3 Astra专治「波塞冬之吻」？888次流体模拟把高水花次数减半</title>
@@ -2192,7 +2230,7 @@ Source: Telegram @OneMillion_AI · 398 views</description>
 信源 (https://x.com/noclipepe/status/2134341360639758490)
 动察 Beating 频道 · 动察 Beating 交流群
 
-Source: Telegram @OneMillion_AI · 454 views</description>
+Source: Telegram @OneMillion_AI · 466 views</description>
       <media:content url="https://cdn5.telesco.pe/file/NE16iGnC65rocJwuTNnj8mCisQbui-yd6jafbEh3C0XLnohLaG-ixZ7fn5kBUlQLEKpVwi7iRMoJcFPkncdZdncHDKGERI_7kZCjvgmNSAP-st15v5XEAmhXSP89STbIPQK_rrV_rkQjZGhQu3dV2kOQV_-rdeMAfoQ7ceOGXlyDAKUDfUfLOLDgrk8waq9ss86ODVa_eizxhf_PXUXEcKcxWwss28yET0Z_v_NgB9xDmAmf4gK6vZ7zR7UjYXlozp4inZfbSmNOir7-XkXXn5xfBXgJwuYDZDzL9IqgpmIoYCtLABUy3KxLuK2XPNx_k1RTbvA0-0y0-0WfCIbXtA.jpg" medium="image" />
     </item>
     <item>
@@ -2207,20 +2245,8 @@ Rattle похож на Rust, но позволяет не просто пров�
 GitHub проекта (https://github.com/anthropics/rattle)
 dailyprompts.ru (https://dailyprompts.ru/)
 
-Source: Telegram @dailyprompts · 2,660 views</description>
+Source: Telegram @dailyprompts · 2,710 views</description>
       <media:content url="https://cdn4.telesco.pe/file/VDh09OlT8iSW0VHUDWVKXd-TsMnrlGS-IvMNiAHw1n84or2bM5Qz5Xz4bNEYf0GaacVIuWqFKMMVGVhpCQoSLv1UBtDlEN66WloZO9zQmRmhKlVFiU6z2fYGXnt3k5WP7WKzx8M8ndaZP7e6ty09bqThtUKi-d7F3A3oo6hGzWRI0WxuUwaRCVRW3GvETVOZaLqivho-NmqMvIou2OabajrgYJiTZjCsVsgwNam1w1RZ69GLxkIpmB1INa9jEr-jrP0C13u2wzbgHHmtFmYXVPA7FrwVDQt82QvU_s-zBVZXGOJPw92IT6Uc1hGj8a96wuPyU7x430V0sGVBsipiqA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@xhqcankao] ChatGPT 语音控电脑功能 Skydive 登陆Windows</title>
-      <link>https://t.me/xhqcankao/33863</link>
-      <guid isPermaLink="true">https://t.me/xhqcankao/33863</guid>
-      <pubDate>Sun, 20 Dec 2026 05:00:19 +0000</pubDate>
-      <description>ChatGPT 语音控电脑功能 Skydive 登陆Windows
-近日，ChatGPT在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在苹果 macOS 系统之外，现已支持微软 Windows 10以及Windows 11 系统。OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，在上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。
-OpenAI此次还临时放宽限制：截至1月2日前，ChatGPT Plus和 Business Standard 套餐的订阅用户，每周可免费试用1小时。
-—— IT之家 (https://m.ithome.com/html/1044391.htm)
-
-Source: Telegram @xhqcankao · 8,580 views</description>
     </item>
     <item>
       <title>[@github_repos] MURAD135/AgeBloom</title>
@@ -2233,20 +2259,8 @@ Language : HTML
 Stars : 956 Issues : 0 Forks : 0
 https://github.com/MURAD135/AgeBloom
 
-Source: Telegram @github_repos · 673 views</description>
+Source: Telegram @github_repos · 718 views</description>
       <media:content url="https://cdn4.telesco.pe/file/i1nHqYPlO3EzFgRPhc05btu5KWV2AC1sUbE0DpDYnjtfkEHGx4n42vQvFfKdLdQpOEmgHFdhBEvbF2n8v1JyzX5St1guz3OB_coE4lBpD1M2ePt3pDWbqPqZ6hQ7XnlT0MvcUfOV2Mb7vz-lS_pJ6jgi5gCtwEvMoh0JR-hQeVgfpR_5-j4RtFSV2Ux53GgKDfO9AURuT9o6mZEYke9BPreJVDfMh5HWH_gGlCYmjxgT-rlKWMKnKqD9NTQ9eV4X_4xVRmyNQFcZxH9hUVRslHPNncjDxnC1pP9YQWhCY-CLwrQpnGW83ziNIEGNZAtFc8UHp-dlbs1BYvQ69ebzCQ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@xhqcankao] 测评网站Rtings发现LG电视固件中存在针对测试程序的识别代码</title>
-      <link>https://t.me/xhqcankao/33862</link>
-      <guid isPermaLink="true">https://t.me/xhqcankao/33862</guid>
-      <pubDate>Sun, 20 Dec 2026 04:30:24 +0000</pubDate>
-      <description>测评网站Rtings发现LG电视固件中存在针对测试程序的识别代码
-评测机构Rtings在三星、海信、TCL和LG等多家品牌的电视固件中发现了自身名称，引发对电视厂商可能通过识别测试环境来作弊的质疑。Rtings通过解密固件与反向工程分析发现，LG电视在固件中植入了直方图探测器，专门识别Rtings视频抖动测试画面，从而调整图像处理参数。当Rtings更改测试画面的背景颜色后，LG的优化功能随即失效。
-对此，LG回应称，固件中包含的相关代码名是技术开发过程中评估反馈的记录，并非仅为在特定测试中获得优异结果而设计。
-—— The Verge (https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
-
-Source: Telegram @xhqcankao · 8,119 views</description>
     </item>
     <item>
       <title>[@prompt] 🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothesis, same day Anthropic's Levent Alpöge says he found a proof working with Claude. Hours later, Stanf</title>
@@ -2255,19 +2269,8 @@ Source: Telegram @xhqcankao · 8,119 views</description>
       <pubDate>Sun, 20 Dec 2026 04:38:15 +0000</pubDate>
       <description>🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothesis, same day Anthropic's Levent Alpöge says he found a proof working with Claude. Hours later, Stanford's Ravi Vakil posted a rival preprint by Alessandro Masullo, which he called…
 
-Source: Telegram @prompt · 480 views</description>
+Source: Telegram @prompt · 502 views</description>
       <media:content url="https://cdn4.telesco.pe/file/mf_LcAfRRY-eMWvkSBATkaOUjP1YBh3h_-h4dtr_8QVNpEqftFrpls0iSClR7ac-r9UTSh95tFpHY-80_CvrYyUsy6uUT-D8jtCRJ5MWMPhQeSmcjm8SwB3SGBYejFbH2powda3maQdzsr7CqcJLLY7S0oLdR1Nlo2_hJWWoQX5d-R3gQzqegMQIICPZ065ReNA_7uVtPolTbcR_qPTm2pqpsPR-yNvJdQdyExFLp-UMO05YWxRhB7Gx7-ruDsJtlRMWjvReDRy4pHd7gJz-7I8SMu_Bc8ks0YcBZ9-iuDFe95mPYjP1fcTzlbvbZ6OQx0kS8ZwQBuuwLaPdy-yvJA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@xhqcankao] 电子前沿基金会呼吁谷歌允许关闭搜索中的AI</title>
-      <link>https://t.me/xhqcankao/33861</link>
-      <guid isPermaLink="true">https://t.me/xhqcankao/33861</guid>
-      <pubDate>Sun, 20 Dec 2026 04:02:33 +0000</pubDate>
-      <description>电子前沿基金会呼吁谷歌允许关闭搜索中的AI
-电子前沿基金会（EFF）要求谷歌允许所有用户关闭搜索中的AI功能，并发布了一款名为“Just the Links”的浏览器扩展程序。该插件支持Chrome、Safari、Firefox、Edge等多种浏览器，可移除谷歌和必应搜索中的AI概览，且不收集用户数据。EFF表示，谷歌此前声称AI与搜索深度整合无法分离，但近期在与美国联邦贸易委员会的和解协议中同意向学校提供关闭AI功能的选项，证明了该技术壁垒并非不可逾越。EFF认为，谷歌作为垄断者应为所有用户提供更便捷的控制权限，而非让用户依赖第三方插件。
-—— TechCrunch (https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension)
-
-Source: Telegram @xhqcankao · 7,810 views</description>
     </item>
     <item>
       <title>[@CodeProgrammer] Sponsored • Dramatization</title>
@@ -2279,7 +2282,7 @@ Building your next app? Browse AI and developer tools in PassBoutik. Compare cur
 Open the Telegram mini app: https://t.me/PassBoutik_Bot?start=src_dev-en-codeprogrammer
 Or visit https://passboutik.com (https://passboutik.com/)
 
-Source: Telegram @CodeProgrammer · 747 views</description>
+Source: Telegram @CodeProgrammer · 767 views</description>
       <media:content url="https://cdn5.telesco.pe/file/f7d13c6f8c.mp4?token=EySToK2j85Plka2ZJi15u5v15apX518GsQKDCYADHHVvn0oPkZ1ZwDazgzKiqfJUUzDReuF_TjPl0w_S_XE-Ac1DbUO4p1dmKbr6W0APLtJRpan3vVDxCpnxmpLRfXEQ7MW7QF1DGFEqHzppCkYqvuu4lnfHaFJ7-grEC55PMPZHMXFrXAe1uUarOcf9mtYFtEUk9S4oNnjKKuvkfWG52yNL5qTW0o7LSqHMP5uVoKjRDltCEI2YbYPhCMlVUNd0HZKXQ15UszD56jm2VtI6m7uN5HyYYHXElPO70V3ln7ft8sXnDTfwzrL-D_wZl0YQE8e93zqy__1dSho9UcFnZlZ6Hzq4Crp8NUbZOf3jelXT8L3f1ITpUPEabUhFSnfPnTuVwhBNZP1iYwhf-l3Czxi4UouIp0r5W5qKIS-Km076W60EfQDiZqFUbeEFvwUcGhg4HSMBwafWhnZdnehl5bk8QOx5F-MzTFqHXFNIXckMdvN2wWOPUgeVX_p1KcMyPZc7zhjRJ-Y0IXEBXjRKMMl0p4xn5o_FNuBb8kMdIA87Yp7dPrNRaSo7zrU9hJXjMLdRUm6PZXznFyxHHLlOobr_P6EE9YDzhUbuKSpUQXEsHvlKi_i2KbpMBslOjUrpops_fWMWLqHmq2nKcPcUGnjy49ipn2gva8Ei-c0CvXg" medium="video" />
     </item>
     <item>
@@ -2307,83 +2310,8 @@ Altare 提供无需银行卡的免费云服务器套餐，适合个人项目和�
 https://console.altare.gg/
 #Altare #云服务器 #免费服务器 #云计算 #开发者工具
 
-Source: Telegram @pgkj666 · 2,020 views</description>
+Source: Telegram @pgkj666 · 2,140 views</description>
       <media:content url="https://cdn5.telesco.pe/file/YOvUmWsd2GIbqI-BwS6K4FTwH50F3Sr3mYuJwoRs9WbwITJFRMtDPAdcpQIwKJMUT3msXgiDC7rc8dO0rhS8hY65m0oeNBzlGJjlKPPV9eY9qFRQxT1PHAw2DEgLxQ3gikUIaTyvISwLdL5Fd8kE7LCw2rD0vtKbuJ3kwcNqJEQwvkYr3iD_suU09QM_Ddz4b88tDvIVytLioSxR-70MDlkiC2YvAOD-g7ZPqbZ_zMW_ngBURS2WlRe3FXR6M0dYjwphnXTtOwyobpgluZB9KuylP3-zxrvOMsHz3Fu6NywuD5tUm2IYWLLyUv9vzJ_FmnB2QE4aK3-ogUHBmRt1ZQ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[@pgkj666] 🤖 DSH Purge Safe v2.0.2 — DeepSeek Harness 安全评测插件</title>
-      <link>https://t.me/pgkj666/4426</link>
-      <guid isPermaLink="true">https://t.me/pgkj666/4426</guid>
-      <pubDate>Sun, 20 Dec 2026 03:57:44 +0000</pubDate>
-      <description>🤖 DSH Purge Safe v2.0.2 — DeepSeek Harness 安全评测插件
-📦 类型：AI 插件 / 安全评测工具
-💻 平台：DeepSeek Harness Web、桌面端
-✨ 核心功能：
-➤ 插件管理｜提供独立的插件管理面板
-➤ 状态查看｜查看补丁应用状态
-➤ 配置管理｜支持多组规则与提示词配置
-➤ 安全评测｜提供本地红队测试模块
-➤ Super Agent｜适配 Super Agent
-➤ 备份恢复｜支持补丁恢复与卸载
-➤ 技能库｜内置技能库与知识库
-➤ 开源许可｜采用 Apache 2.0 许可证
-💡 简单介绍：
-一款面向 DeepSeek Harness 的本地实验性安全评测插件，用于检查和评估宿主策略及提示词行为。
-💻 GitHub 项目地址：
-https://github.com/CallMeGuLab/dsh-purge-safe
-#DeepSeek #DSH #AI插件 #安全评测 #GitHub #开源项目
-
-Source: Telegram @pgkj666 · 1,920 views</description>
-      <media:content url="https://cdn5.telesco.pe/file/njuKPFnBfeEmNTMiMu6USrJv-TlMeLKm-wV-y6YF8fva5_Oc4FNEWV4vxPkSRBFuiMhgijmwDLHIgmB5eAobuQWdzyz3yB-4sGdC2vanmTfE5thUVcodUyJ2xmHivvNPIIW1s8W90Edt7l3Iuy_pZ0Kvrn1Op-Eit4yEv2c92TNu4_s3ilFMIbtwDo3nO2ZBjgYbi63n4wBrZovmcEh6VLz2HdF9EUhveSryeer6jn4iZGoYjuCjPDksMHCWmpkxNyQAlPrhC9oWnCCgEk7X0vHucPeoO3WZBOBeF7fEd3QBcTR6q30rc-5lFRZuaVtTvsFWpFY60P_UNpvCfJRn6A.jpg" medium="image" />
-    </item>
-    <item>
-      <title>[FreeTokens AI Credits (GitHub)] chore(offers): re-verify active offers 2026-12-20 (#966)</title>
-      <link>https://github.com/luongnv89/freetokens/commit/0d4457831f4f023c98fa21e83f057303106f1ab8</link>
-      <guid isPermaLink="true">https://github.com/luongnv89/freetokens/commit/0d4457831f4f023c98fa21e83f057303106f1ab8</guid>
-      <pubDate>Sun, 20 Dec 2026 03:14:14 +0000</pubDate>
-      <description>&lt;pre style='white-space:pre-wrap;width:81ex'&gt;chore(offers): re-verify active offers 2026-12-20 (#966)
-320 active offers re-checked: 285 got a verified_date bump, kilo-code-free-models had its amount corrected from the official auth page (no more 200 requests/hour figure), vidu-free-credits gained one evidence link, and no offer expired. There were no conflicts to resolve. 27 offers stayed unverifiable and untouched: 404s or redirects (Arcee, LLM7, Cerebras YC, Thunder Compute students, MARA, Anyscale), 403/429/timeouts (Perplexity, Aerolink, Morph, both Scaleway offers, free.ai x2, OrcaRouter), and official pages that load but no longer mention the offer (Nebius, Tripo, Merge, The Grid, Upstage Solar, Novita Apodex and Sandbox, Quadrillion, Asari, Liner, Fireworks for Startups, Ideogram, Ocean Network). Several of these may have ended and need a curator decision. Review round 1 fixed the Kilo detail text, the confirmation review found nothing, and CI (6/6 checks) is green on the head.
-Detail-text fixes outside the sweep scope: offers/details/kilo-code-free-models.json: summary and claim_steps[3] restated to the official per-IP free-model rate-limit wording, matching this sweep&amp;#39;s official-source amount correction (the old 200 requests/hour figure is gone from kilo.ai/docs/gateway/authentication). check_scope.py flags only this file; the criteria judge failed AC3 solely on that same flag. Everything else in the round was clean.
-Closes #965&lt;/pre&gt;
-
-Source: FreeTokens AI Credits (GitHub)</description>
-      <media:content url="https://avatars.githubusercontent.com/u/3288457?s=30&amp;v=4" medium="image" />
-    </item>
-    <item>
-      <title>[FreeTokens AI Credits (GitHub)] feat(deals): deal hunt 2026-12-20 (2 deals) (#964)</title>
-      <link>https://github.com/luongnv89/freetokens/commit/732f273187620c1851db1ed7bcd42bfebe1e2564</link>
-      <guid isPermaLink="true">https://github.com/luongnv89/freetokens/commit/732f273187620c1851db1ed7bcd42bfebe1e2564</guid>
-      <pubDate>Sun, 20 Dec 2026 02:47:47 +0000</pubDate>
-      <description>&lt;pre style='white-space:pre-wrap;width:81ex'&gt;feat(deals): deal hunt 2026-12-20 (2 deals) (#964)
-Published 2 new deals: VOMO Pro Yearly Christmas Special ($79.99 first year instead of $99.99, ends 10 Jan 2027) and Microsoft 365 Copilot Business promotional price ($18.00 instead of $21.00 user/month paid yearly, ends 31 Dec 2026, occasion other). Most candidates were dropped: Edimakor duplicates an existing file; Tencent Token Plan and MusicWave had conflicting or unshown prices; AdCreative and MusGen relabel standing discounts; StealthWriter is a humanizer; undated per-model API promos (Deepgram, DeepSeek, Baseten) have no occasion or visible end date. All 23 existing deals checked were unchanged and none ended early.&lt;/pre&gt;
-
-Source: FreeTokens AI Credits (GitHub)</description>
-      <media:content url="https://avatars.githubusercontent.com/u/3288457?s=30&amp;v=4" medium="image" />
-    </item>
-    <item>
-      <title>[@DNSPODT] 继扩展黎曼猜想之后，OpenAI 宣布证明又一道“千禧年大奖难题”</title>
-      <link>https://t.me/DNSPODT/15410</link>
-      <guid isPermaLink="true">https://t.me/DNSPODT/15410</guid>
-      <pubDate>Sun, 20 Dec 2026 02:51:09 +0000</pubDate>
-      <description>继扩展黎曼猜想之后，OpenAI 宣布证明又一道“千禧年大奖难题”
-当地时间 12 月 19 日，OpenAI 在 GitHub 发布预印本论文，宣布证明了伯奇和斯温纳顿-戴尔猜想（BSD 猜想）中的秩猜想，证明适用于有理数域上的所有椭圆曲线。
-BSD 猜想由英国数学家伯奇和斯温纳顿-戴尔于上世纪 60 年代提出，旨在建立椭圆曲线有理数解的结构与其对应 L 函数之间的联系。该猜想可以帮助数学家判断一条椭圆曲线究竟存在有限个还是无限个有理数解。
-此前，数学界已证明解析秩为 0 或 1 时该等式成立，但更高秩的一般情形长期未能解决。OpenAI 此次声称消除了这一限制，证明了所有情况下代数秩与解析秩均相等。
-尽管论文尚未证明 BSD 猜想更强版本中的首项系数公式，但此次声称证明的秩等式，已经覆盖克雷数学研究所正式悬赏的问题。若证明成立，将意味着这道困扰数学界逾 60 年的难题得到解决。
-就在一周前，OpenAI 还公布了扩展黎曼猜想的证明，其配套的 Lean 形式化证明已通过独立计算机验证。OpenAI 表示，这批数学研究成果由一款尚未公开名称的内部 AI 模型生成。
-目前，克雷数学研究所仍将 BSD 猜想列为未解决问题。按照现行规则，证明须在符合要求的学术出版物上发表至少两年，并获得国际数学界的普遍认可，才会进入 100 万美元奖金的评审程序。
-来源：OpenAI 论文原文 (https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026)｜克雷数学研究所 (https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)｜官方问题定义 (https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf)
-
-Source: Telegram @DNSPODT · 5,280 views</description>
-    </item>
-    <item>
-      <title>[DataBreaches.net] Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach</title>
-      <link>https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</link>
-      <guid isPermaLink="true">https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</guid>
-      <pubDate>Sun, 20 Dec 2026 01:39:54 +0000</pubDate>
-      <description>December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &amp; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...
-
-Source: DataBreaches.net</description>
     </item>
   </channel>
 </rss>
