@@ -32,7 +32,7 @@ TELEGRAM_CHANNELS = [
     "open_source_friend", "code_stars", "Ai_zon", "SkipCI", "thebugbountyhunter",
     "news4hack", "BlueRedTeam", "learnexploit", "theexploitlabx", "freecodecs",
     "ptescalator", "bizone_channel", "avleonovrus", "hexlet_ru", "habr_ai",
-    "YuKongA13579", "lsposed", "linux_do_channel",
+    "YuKongA13579", "lsposed", "linux_do_channel", "King_network7",
 ]
 
 SECURITY_TG_LOWER = {
@@ -53,6 +53,8 @@ REDDIT_SUBREDDITS = [
     "cybersecurity",
     "selfhosted",
     "Qoder",
+    "eFreebies",
+    "SideProject",
 ]
 
 # Top AI & Cybersecurity X accounts fetched for FREE via public RSS mirrors
@@ -167,6 +169,13 @@ RSS_FEEDS = [
     {'name': 'Troy Hunt (HIBP)', 'url': 'https://www.troyhunt.com/rss/', 'boost': 460},
     {'name': 'PoC-in-GitHub (nomi-sec)', 'url': 'https://github.com/nomi-sec/PoC-in-GitHub/commits.atom', 'boost': 510, 'cve_only': True},
     {'name': 'Nuclei Templates CVEs', 'url': 'https://github.com/projectdiscovery/nuclei-templates/commits/main/http/cves.atom', 'boost': 510, 'cve_only': True},
+    {'name': 'LINUX DO Top Topics', 'url': 'https://linux.do/top.rss', 'boost': 470},
+    {'name': 'LINUX DO Hot Topics', 'url': 'https://linux.do/hot.rss', 'boost': 460},
+    {'name': 'Free.com.tw (Free Tech & SaaS)', 'url': 'https://free.com.tw/feed/', 'boost': 460},
+    {'name': 'LowEndTalk Offers (VPS & Hosting)', 'url': 'https://lowendtalk.com/categories/offers/feed.rss', 'boost': 450},
+    {'name': 'OzBargain Freebies', 'url': 'https://www.ozbargain.com.au/freebies/feed', 'boost': 440},
+    {'name': 'TickCoupon Software Giveaways', 'url': 'https://giveaway.tickcoupon.com/feed/', 'boost': 450},
+    {'name': 'OneHack Latest (Freebies & Deals)', 'url': 'https://onehack.us/latest.rss', 'boost': 460},
 ]
 
 GITHUB_TRENDING_URLS = [
@@ -176,7 +185,7 @@ GITHUB_TRENDING_URLS = [
 
 MAX_AGE_HOURS = 36
 VIRAL_WINDOW_HOURS = 18
-MAX_OUTPUT_ITEMS = 165
+MAX_OUTPUT_ITEMS = 175
 
 STOPWORDS = {
     "the", "and", "for", "with", "from", "that", "this", "have", "your", "into",
@@ -914,9 +923,11 @@ def main():
 
     # 6b. Strip .onion links, ransomware claims, hacker arrests/bios & boost creative AI experiments
     blocked_re = re.compile(
-        r"\.onion\b|\b(rhysida|lockbit\d*|ransomhub|blackbasta|qilin|medusa|bianlian|dragonforce|claims data breach of|"
+        r"\.onion\b|(?:vless|vmess|trojan|ssr|hysteria2|tuic)://|\b(v2rayng|v2ray config|mtproto proxy|npvtunnel|http injector|"
+        r"rhysida|lockbit\d*|ransomhub|blackbasta|qilin|medusa|bianlian|dragonforce|claims data breach of|"
         r"arrest(?:ed|s)?|indict(?:ed|ment)|sentenc(?:ed|ing)|extradit(?:ed|ion)|pleads? guilty|convicted|jailed|"
         r"most wanted|interpol|europol|hacker profile|hacker bio|notorious hacker|teen hacker)\b|"
+        r"فیلترشکن رایگان|کانفیگ رایگان|پروکسی رایگان|فری نت|فری‌نت|"
         r"арестован\w*|задержан\w*|приговорен\w*|биография\w*|被捕|判刑|落网|通缉|黑客档案",
         re.I,
     )
@@ -955,7 +966,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester v2.3</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.4</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
         "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
@@ -986,7 +997,7 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest v2.3 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, Blocked={blocked_count}, "
+        f"Harvest v2.4 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, Blocked={blocked_count}, "
         f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, MajorBreaches={breach_count}, "
         f"ViralSurges={viral_count}, saved {len(items)} items to radar-harvest.xml"
     )
