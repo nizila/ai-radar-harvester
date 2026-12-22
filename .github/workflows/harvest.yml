@@ -1,4 +1,4 @@
-name: Unified Radar Harvester v2.4 (TG + 89 RSS/Freebies/Deals + 11 Reddit + X + Experiments)
+name: Unified Radar Harvester v2.5 (X ForYou & Viral Search + 79 TG + 91 RSS + 11 Reddit)
 
 on:
   schedule:
@@ -11,18 +11,26 @@ permissions:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 7
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run Unified Harvester v2.4
+      - name: Install X Discovery Client (twifork)
+        run: |
+          python -m pip install --upgrade pip -q
+          pip install -q "twifork[impersonate]" || pip install -q twikit
+      - name: Run Unified Harvester v2.5
+        env:
+          X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
+          X_CT0: ${{ secrets.X_CT0 }}
+          X_COOKIE_STRING: ${{ secrets.X_COOKIE_STRING }}
         run: python harvest.py
       - name: Commit radar-harvest.xml
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add radar-harvest.xml
-          git diff --staged --quiet || git commit -m "Update unified radar harvest v2.4"
+          git diff --staged --quiet || git commit -m "Update unified radar harvest v2.5"
           git push
