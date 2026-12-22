@@ -1,6 +1,9 @@
+import asyncio
 import concurrent.futures
 import html
 import json
+import os
+import random
 import re
 import time
 import urllib.parse
@@ -32,7 +35,7 @@ TELEGRAM_CHANNELS = [
     "open_source_friend", "code_stars", "Ai_zon", "SkipCI", "thebugbountyhunter",
     "news4hack", "BlueRedTeam", "learnexploit", "theexploitlabx", "freecodecs",
     "ptescalator", "bizone_channel", "avleonovrus", "hexlet_ru", "habr_ai",
-    "YuKongA13579", "lsposed", "linux_do_channel", "King_network7",
+    "YuKongA13579", "lsposed", "linux_do_channel", "King_network7", "avencoresyt",
 ]
 
 SECURITY_TG_LOWER = {
@@ -176,6 +179,8 @@ RSS_FEEDS = [
     {'name': 'OzBargain Freebies', 'url': 'https://www.ozbargain.com.au/freebies/feed', 'boost': 440},
     {'name': 'TickCoupon Software Giveaways', 'url': 'https://giveaway.tickcoupon.com/feed/', 'boost': 450},
     {'name': 'OneHack Latest (Freebies & Deals)', 'url': 'https://onehack.us/latest.rss', 'boost': 460},
+    {'name': '4PDA News & Mods (RU)', 'url': 'https://4pda.to/feed/', 'boost': 450},
+    {'name': 'XDA Developers', 'url': 'https://www.xda-developers.com/feed/', 'boost': 440},
 ]
 
 GITHUB_TRENDING_URLS = [
@@ -507,6 +512,232 @@ def fetch_x_account(user: str, mirror_tpl: str, cutoff: datetime):
             "score": 400.0,
         })
     return out[:4]
+
+
+
+
+X_DISCOVERY_QUERIES = [
+    '("github.com" OR "open source" OR "simulation" OR "built with AI") (AI OR LLM OR agent OR model) min_faves:200 -is:retweet',
+    '("free API" OR "free credits" OR "free tier" OR "1 year free" OR "open-weight" OR "just launched") (AI OR LLM OR Claude OR Gemini OR GPT OR DeepSeek OR Qwen) min_faves:150 -is:retweet',
+    '("CVE-2026" OR "0day" OR "zero-day" OR "PoC" OR "jailbreak" OR "prompt injection") (exploit OR RCE OR bypass OR github) min_faves:100 -is:retweet',
+]
+
+
+def parse_x_cookie_env() -> dict:
+    """Read X session cookies from X_AUTH_TOKEN + X_CT0 or X_COOKIE_STRING (JSON or header string)."""
+    auth_token = (os.environ.get("X_AUTH_TOKEN") or "").strip().strip('"').strip("'")
+    ct0 = (os.environ.get("X_CT0") or "").strip().strip('"').strip("'")
+    if auth_token and ct0:
+        return {"auth_token": auth_token, "ct0": ct0}
+
+    raw = (os.environ.get("X_COOKIE_STRING") or "").strip()
+    if not raw:
+        return {}
+    # Support JSON dict or Cookie-Editor JSON array
+    if raw.startswith("{") or raw.startswith("["):
+        try:
+            parsed = json.loads(raw)
+            if isinstance(parsed, dict):
+                a = str(parsed.get("auth_token") or "").strip()
+                c = str(parsed.get("ct0") or "").strip()
+                if a and c:
+                    return {"auth_token": a, "ct0": c}
+            elif isinstance(parsed, list):
+                kv = {}
+                for entry in parsed:
+                    if isinstance(entry, dict) and entry.get("name") in ("auth_token", "ct0"):
+                        kv[entry["name"]] = str(entry.get("value") or "").strip()
+                if kv.get("auth_token") and kv.get("ct0"):
+                    return {"auth_token": kv["auth_token"], "ct0": kv["ct0"]}
+        except Exception:
+            pass
+    # Support semicolon-separated Cookie header string: "auth_token=...; ct0=..."
+    kv = {}
+    for part in raw.split(";"):
+        if "=" in part:
+            k, v = part.split("=", 1)
+            k = k.strip()
+            if k in ("auth_token", "ct0"):
+                kv[k] = v.strip().strip('"').strip("'")
+    if kv.get("auth_token") and kv.get("ct0"):
+        return kv
+    return {}
+
+
+def _extract_tweet_media(tweet) -> tuple:
+    """Return (images: list[str], videos: list[str], poster: str) from a twikit/twifork Tweet object."""
+    images, videos = [], []
+    poster = ""
+    media_list = getattr(tweet, "media", None) or []
+    for m in media_list:
+        m_type = str(getattr(m, "type", "") or type(m).__name__).lower()
+        m_url = str(getattr(m, "media_url", "") or getattr(m, "media_url_https", "") or "").strip()
+        if "video" in m_type or "gif" in m_type:
+            best_mp4 = ""
+            best_br = -1
+            streams = getattr(m, "streams", None) or []
+            for st in streams:
+                su = str(getattr(st, "url", "") or "").strip()
+                ct = str(getattr(st, "content_type", "") or "").lower()
+                br = int(getattr(st, "bitrate", 0) or 0)
+                if su.startswith("http") and ("mp4" in ct or ".mp4" in su) and br >= best_br:
+                    best_mp4 = su
+                    best_br = br
+            if best_mp4 and best_mp4 not in videos:
+                videos.append(best_mp4)
+                if m_url.startswith("http") and not poster:
+                    poster = m_url
+            elif m_url.startswith("http") and m_url not in images:
+                images.append(m_url)
+        elif m_url.startswith("http") and m_url not in images:
+            images.append(m_url)
+    return images[:4], videos[:2], poster
+
+
+def _tweet_to_harvest_item(tweet, tag: str, cutoff: datetime, min_faves: int = 0):
+    """Convert a twikit/twifork Tweet object into a normalized harvester item dict."""
+    if not tweet or getattr(tweet, "retweeted_tweet", None) is not None:
+        return None
+    text = str(getattr(tweet, "full_text", None) or getattr(tweet, "text", "") or "").strip()
+    if len(text) < 40 or text.startswith("RT @"):
+        return None
+
+    # Expand shortened t.co links into real destination URLs so Worker extracts GitHub/article links cleanly
+    urls_meta = getattr(tweet, "urls", None) or []
+    expanded_urls = []
+    for uobj in urls_meta:
+        if isinstance(uobj, dict):
+            short_u = str(uobj.get("url") or "").strip()
+            exp_u = str(uobj.get("expanded_url") or "").strip()
+        else:
+            short_u = str(getattr(uobj, "url", "") or "").strip()
+            exp_u = str(getattr(uobj, "expanded_url", "") or "").strip()
+        if exp_u.startswith(("http://", "https://")):
+            if short_u:
+                text = text.replace(short_u, exp_u)
+            if not re.match(r"^https?://(?:www\.)?(?:x\.com|twitter\.com|t\.co)/", exp_u, re.I):
+                expanded_urls.append(exp_u)
+
+    dt = getattr(tweet, "created_at_datetime", None)
+    if dt is not None:
+        dt = dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    else:
+        dt = parse_any_date(str(getattr(tweet, "created_at", "") or ""))
+    if not dt or dt < cutoff:
+        return None
+
+    likes = int(getattr(tweet, "favorite_count", 0) or 0)
+    retweets = int(getattr(tweet, "retweet_count", 0) or 0)
+    raw_views = getattr(tweet, "view_count", 0)
+    try:
+        views = int(str(raw_views or "0").replace(",", ""))
+    except Exception:
+        views = 0
+
+    if min_faves and likes < min_faves and views < (min_faves * 100):
+        return None
+
+    user = getattr(tweet, "user", None)
+    screen_name = str(getattr(user, "screen_name", "") or "unknown").strip()
+    tweet_id = str(getattr(tweet, "id", "") or "").strip()
+    if not tweet_id:
+        return None
+
+    link = f"https://x.com/{screen_name}/status/{tweet_id}"
+    images, videos, poster = _extract_tweet_media(tweet)
+    if videos and len(videos) == 1 and not images:
+        pass
+    elif videos and len(videos) == 1 and poster and poster in images:
+        images = [im for im in images if im != poster]
+
+    clean_first = next((ln.strip() for ln in text.splitlines() if len(ln.strip()) >= 12), text[:160])
+    clean_first = re.sub(r"https?://\S+", "", clean_first).strip() or text[:160]
+    engagement_line = f"Source: X @{screen_name} ({tag}) · {likes:,} likes · {retweets:,} RTs"
+    if views > 0:
+        engagement_line += f" · {views:,} views"
+    extra_links = f"\nExternal Links: {', '.join(expanded_urls[:3])}" if expanded_urls else ""
+
+    return {
+        "title": f"[X @{screen_name}] {clean_first[:180]}",
+        "link": link,
+        "description": f"{text[:2000]}{extra_links}\n\n{engagement_line}",
+        "pubDate": dt,
+        "images": images,
+        "videos": videos,
+        "poster": poster,
+        "source_id": f"x:{screen_name.lower()}",
+        "score": 440.0 + min(likes, 10000) / 25.0 + min(retweets, 3000) / 15.0,
+    }
+
+
+async def _fetch_x_cookies_async(cookies: dict, cutoff: datetime) -> list:
+    from twikit import Client
+
+    try:
+        client = Client("en-US", impersonate="chrome124")
+    except TypeError:
+        client = Client("en-US")
+
+    client.set_cookies(cookies)
+
+    if hasattr(client, "is_logged_in"):
+        try:
+            ok = await client.is_logged_in()
+            if not ok:
+                print("[!] X session cookies expired or invalid; falling back to public RSS mirrors.")
+                return []
+        except Exception as err:
+            print(f"[!] X cookie login check warning ({err}); attempting timeline anyway...")
+
+    results = []
+    seen_ids = set()
+
+    # 1. Algorithmic "For You" suggestions timeline (discovers viral posts from ANY account!)
+    try:
+        timeline = await client.get_timeline(count=25)
+        for tw in timeline or []:
+            it = _tweet_to_harvest_item(tw, "ForYou", cutoff, min_faves=40)
+            if it and it["link"] not in seen_ids:
+                seen_ids.add(it["link"])
+                results.append(it)
+        print(f"[+] X ForYou timeline yielded {len(results)} fresh items.")
+    except Exception as err:
+        print(f"[!] X ForYou timeline error: {err}")
+
+    # 2. Global Viral Discovery Searches (3 high-signal queries, polite delay between calls)
+    for idx, q in enumerate(X_DISCOVERY_QUERIES, 1):
+        await asyncio.sleep(random.uniform(1.8, 3.0))
+        try:
+            tweets = await client.search_tweet(q, "Top", count=15)
+            added = 0
+            for tw in tweets or []:
+                it = _tweet_to_harvest_item(tw, f"Discover#{idx}", cutoff, min_faves=80)
+                if it and it["link"] not in seen_ids:
+                    seen_ids.add(it["link"])
+                    results.append(it)
+                    added += 1
+            print(f"[+] X Discovery query #{idx} yielded {added} fresh items.")
+        except Exception as err:
+            print(f"[!] X Discovery query #{idx} error: {err}")
+            if "429" in str(err) or "TooManyRequests" in type(err).__name__:
+                break
+
+    return results
+
+
+def fetch_x_via_cookies(cutoff: datetime) -> list:
+    """Safely run authenticated X ForYou + Viral Discovery if X cookies are configured in env."""
+    cookies = parse_x_cookie_env()
+    if not cookies:
+        return []
+    try:
+        return asyncio.run(_fetch_x_cookies_async(cookies, cutoff))
+    except ImportError:
+        print("[!] twifork/twikit not installed; skipping X cookie discovery.")
+        return []
+    except Exception as err:
+        print(f"[!] X cookie discovery failed ({err}); falling back to public mirrors.")
+        return []
 
 
 def fetch_rss_feed(feed: dict, cutoff: datetime):
@@ -906,14 +1137,15 @@ def main():
         for f in concurrent.futures.as_completed(futs):
             rd_count += _add_items(f.result())
 
-    # 4. Free X (Twitter) harvest via active public RSS mirror
-    x_count = 0
-    mirror = pick_working_x_mirror()
-    if mirror:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-            futs = [pool.submit(fetch_x_account, u, mirror, cutoff) for u in X_ACCOUNTS]
-            for f in concurrent.futures.as_completed(futs):
-                x_count += _add_items(f.result())
+    # 4. X (Twitter) Discovery: Cookie-based ForYou + Global Viral Search (falls back to public RSS mirrors if unset/expired)
+    x_count = _add_items(fetch_x_via_cookies(cutoff))
+    if x_count == 0:
+        mirror = pick_working_x_mirror()
+        if mirror:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+                futs = [pool.submit(fetch_x_account, u, mirror, cutoff) for u in X_ACCOUNTS]
+                for f in concurrent.futures.as_completed(futs):
+                    x_count += _add_items(f.result())
 
     # 5. GitHub Trending Daily
     gh_count = _add_items(fetch_github_trending(now))
@@ -966,7 +1198,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester v2.4</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.5</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
         "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
@@ -997,7 +1229,7 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest v2.4 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, Blocked={blocked_count}, "
+        f"Harvest v2.5 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, Blocked={blocked_count}, "
         f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, MajorBreaches={breach_count}, "
         f"ViralSurges={viral_count}, saved {len(items)} items to radar-harvest.xml"
     )
