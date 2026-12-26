@@ -1036,6 +1036,137 @@ def fetch_major_ransomware_leaks(cutoff: datetime):
     return out[:5]
 
 
+
+
+GOOGLE_NEWS_QUERIES = [
+    ("GNews AI Experiments", '("built with AI" OR "AI simulation" OR "fluid simulation" OR "made with AI") AI when:2d', 490.0),
+    ("GNews AI Models", '("open-weight" OR "new model" OR "launches") (DeepSeek OR Qwen OR Claude OR Gemini OR OpenAI OR Mistral OR Llama) when:2d', 440.0),
+    ("GNews Free AI & SaaS", '("free API" OR "free credits" OR "free tier" OR "1 year free") (AI OR LLM OR developer OR SaaS) when:2d', 470.0),
+    ("GNews 0day & CVE", '("CVE-2026" OR "zero-day" OR "PoC exploit" OR "prompt injection") (RCE OR vulnerability OR AI) when:2d', 460.0),
+]
+
+
+def fetch_google_news_query(label: str, query: str, boost: float, cutoff: datetime):
+    """Fetch targeted, real-time Google News RSS results (free, zero API keys)."""
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-US&gl=US&ceid=US:en"
+    try:
+        xml_txt = http_get(url, timeout=11, accept="application/rss+xml,application/xml,text/xml")
+    except Exception:
+        return []
+
+    blocks = re.findall(r"<item\b[\s\S]*?</item>", xml_txt, re.I)
+    out = []
+    for block in blocks[:12]:
+        t_m = re.search(r"<title\b[^>]*>([\s\S]*?)</title>", block, re.I)
+        raw_title = telegram_plain_text(re.sub(r"<!\[CDATA\[|\]\]>", "", t_m.group(1)) if t_m else "").replace("\n", " ").strip()
+        if len(raw_title) < 16:
+            continue
+        # Separate trailing " - Publisher" cleanly
+        publisher = ""
+        if " - " in raw_title:
+            parts = raw_title.rsplit(" - ", 1)
+            if len(parts[0]) >= 14 and len(parts[1]) <= 45:
+                raw_title, publisher = parts[0].strip(), parts[1].strip()
+
+        l_m = re.search(r"<link\b[^>]*>([\s\S]*?)</link>", block, re.I)
+        link = html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", l_m.group(1)).strip()) if l_m else ""
+        if not link.startswith(("http://", "https://")):
+            continue
+
+        dm = re.search(r"<pubDate\b[^>]*>([\s\S]*?)</pubDate>", block, re.I)
+        dt = parse_any_date(re.sub(r"<!\[CDATA\[|\]\]>", "", dm.group(1))) if dm else None
+        if not dt or dt < cutoff:
+            continue
+
+        sm = re.search(r"<description\b[^>]*>([\s\S]*?)</description>", block, re.I)
+        summary = telegram_plain_text(re.sub(r"<!\[CDATA\[|\]\]>", "", sm.group(1))) if sm else raw_title
+        src_note = f"{label} ({publisher})" if publisher else label
+
+        out.append({
+            "title": f"[{label}] {raw_title[:190]}",
+            "link": link,
+            "description": f"{summary[:1500]}\n\nSource: {src_note}",
+            "pubDate": dt,
+            "images": [],
+            "source_id": f"gnews:{re.sub(r'[^a-z0-9]', '', (publisher or label).lower())[:24]}",
+            "score": boost,
+        })
+        if len(out) >= 5:
+            break
+    return out
+
+
+def _extract_single_article_trafilatura(item: dict) -> bool:
+    """Use trafilatura (inspired by Thysrael/Horizon) to extract clean full article text for short web items."""
+    try:
+        import trafilatura
+    except ImportError:
+        return False
+
+    link = str(item.get("link") or "").strip()
+    if not link.startswith(("http://", "https://")):
+        return False
+    host = urllib.parse.urlparse(link).netloc.lower().removeprefix("www.")
+    # Skip social platforms, GitHub repos (Worker reads raw README.md), and Google News opaque redirects
+    skip_hosts = (
+        "t.me", "telegram.me", "x.com", "twitter.com", "reddit.com",
+        "github.com", "news.google.com", "youtube.com", "youtu.be",
+    )
+    if any(host == s or host.endswith(f".{s}") for s in skip_hosts):
+        return False
+    try:
+        raw_html = http_get(link, timeout=8, accept="text/html,application/xhtml+xml")
+        if not raw_html or len(raw_html) < 400:
+            return False
+        extracted = trafilatura.extract(
+            raw_html,
+            include_comments=False,
+            include_tables=True,
+            no_fallback=False,
+        )
+        if not extracted or len(extracted.strip()) < 260:
+            return False
+        clean_body = re.sub(r"\n{3,}", "\n\n", extracted.strip())[:2100]
+        base_desc = str(item.get("description") or "").strip()
+        item["description"] = f"{base_desc}\n\n--- Full Article (Trafilatura) ---\n{clean_body}"[:3400]
+        return True
+    except Exception:
+        return False
+
+
+def enrich_top_articles_trafilatura(items: list, max_enrich: int = 22) -> int:
+    """Pre-extract full article text concurrently for top web articles with short RSS summaries."""
+    try:
+        import trafilatura  # noqa: F401
+    except ImportError:
+        print("[!] trafilatura not installed; skipping full-article pre-extraction.")
+        return 0
+
+    candidates = []
+    for it in items:
+        desc = str(it.get("description") or "")
+        if len(desc) >= 800 or "--- Full Article (Trafilatura) ---" in desc:
+            continue
+        link = str(it.get("link") or "")
+        host = urllib.parse.urlparse(link).netloc.lower().removeprefix("www.")
+        if any(host == s or host.endswith(f".{s}") for s in ("t.me", "telegram.me", "x.com", "twitter.com", "reddit.com", "github.com", "news.google.com", "youtube.com")):
+            continue
+        candidates.append(it)
+        if len(candidates) >= max_enrich:
+            break
+
+    if not candidates:
+        return 0
+
+    enriched = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        futs = [pool.submit(_extract_single_article_trafilatura, it) for it in candidates]
+        for f in concurrent.futures.as_completed(futs):
+            if f.result():
+                enriched += 1
+    return enriched
+
+
 def extract_story_keys(item: dict):
     text = f"{item.get('title', '')} {item.get('description', '')[:500]}"
     cves = {c.upper() for c in re.findall(r"\bCVE-\d{4}-\d{4,7}\b", text, re.I)}
@@ -1150,6 +1281,13 @@ def main():
     # 5. GitHub Trending Daily
     gh_count = _add_items(fetch_github_trending(now))
 
+    # 5b. Targeted Google News RSS Topic Radar (free, no API key)
+    gnews_count = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        futs = [pool.submit(fetch_google_news_query, lbl, q, boost, cutoff) for lbl, q, boost in GOOGLE_NEWS_QUERIES]
+        for f in concurrent.futures.as_completed(futs):
+            gnews_count += _add_items(f.result())
+
     # 6. Dark-web ransomware victim leak radar intentionally disabled per user preference
     breach_count = 0
 
@@ -1193,12 +1331,15 @@ def main():
         reverse=True,
     )[:MAX_OUTPUT_ITEMS]
 
+    # 8. Pre-extract full clean article text for top web articles using Trafilatura (saves Cloudflare subrequests!)
+    trafilatura_count = enrich_top_articles_trafilatura(items, max_enrich=22)
+
     now_rfc = format_datetime(now)
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "  <channel>",
-        "    <title>Unified AI &amp; Security Radar Harvester v2.5</title>",
+        "    <title>Unified AI &amp; Security Radar Harvester v2.6</title>",
         "    <link>https://github.com/nizila/ai-radar-harvester</link>",
         "    <description>Concurrent 30-minute harvest of 77 Telegram channels, 82 RSS/PoC/Nuclei feeds, 9 Reddit communities, 16 X accounts, GitHub Trending, and Major Dark Web Breaches</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
@@ -1229,7 +1370,7 @@ def main():
 
     elapsed = time.time() - started
     print(
-        f"Harvest v2.5 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, Blocked={blocked_count}, "
+        f"Harvest v2.6 complete in {elapsed:.1f}s -> TG={tg_count}, RSS={rss_count}, GNews={gnews_count}, Trafilatura={trafilatura_count}, Blocked={blocked_count}, "
         f"Reddit={rd_count}, X={x_count}, GH_Trending={gh_count}, MajorBreaches={breach_count}, "
         f"ViralSurges={viral_count}, saved {len(items)} items to radar-harvest.xml"
     )
